@@ -63,6 +63,7 @@ Community, speels, toegankelijk, creatief, jong.
 ## Moodboard
 
 https://miro.com/app/board/uXjVEL7OGTQ=/?share_link_id=220732237352
+<img width="1332" height="575" alt="image" src="https://github.com/user-attachments/assets/408e3a51-39c4-4945-b3d0-3d5c8976ce8f" />
 
 ## Randvoorwaarden
 
