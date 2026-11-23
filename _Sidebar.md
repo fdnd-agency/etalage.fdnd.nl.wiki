@@ -3,7 +3,7 @@
   - [Datamodel](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Datamodel)
 - [Team Bralilo](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Bralilo)
 - [Team De Drie Beren ](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
-  - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debriefing3)
+  - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
 - [Team Kijosaat](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Kijosaat)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kijosaat-Debriefing)
 
