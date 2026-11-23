@@ -12,14 +12,14 @@ Design Brief | Teamopdracht Buitenruimte
 
 ---
 
-### 1. Achtergrond 
+### Achtergrond 
 
 FDND (Frontend Design & Development) is een tweejarige Associate degree-opleiding aan de Hogeschool van Amsterdam. De opleiding richt zich op het opleiden van frontend developers die websites en webapplicaties kunnen ontwerpen en ontwikkelen. FDND biedt onderwijs op het gebied van webdesign, frontend development, UX en digitale toegankelijkheid.
 
 
 ---
 
-### 2. Aanleiding
+### Aanleiding
 
 De huidige projectpagina van de studie FDND (onze opdrachtgever) is moeilijk te begrijpen en overzien voor hun mogelijke opdrachtgevers.
 
@@ -27,7 +27,7 @@ Onze opdrachtgever heeft een etalage-website nodig om projecten mooi en overzich
 
 ---
 
-### 3. Stakeholders
+### Stakeholders
 
 | Stakeholder | Belang |
 | :--- | :--- |
@@ -43,13 +43,13 @@ Contact op leggen met oude opdrachtgevers,
 
 ---
 
-### 4. Design Challenge
+### Design Challenge
 
 FDND wil de huidige projectetalage verbeteren, zodat zowel nieuwe als bestaande opdrachtgevers eenvoudig projecten kunnen ontdekken, de verhalen erachter begrijpen en een duidelijk beeld krijgen van wat FDND te bieden heeft.
 
 ---
 
-### 5. Taakverdeling
+### Taakverdeling
 | Teamlid | Verantwoordelijkheid |
 | :--- | :--- |
 | **Kioko** | Debrief - Responsive - VID - Concept - Content|
@@ -72,7 +72,7 @@ Progressive enhancement - is een strategie binnen webontwikkeling waarbij de bas
 
 ---
 
-### 6. Afbakening van het probleem
+### Afbakening van het probleem
 
 Wij willen een duidelijke en goed onderbouwde prototype maken van de overzichtspagina en de detail pagina, wij maken dit op figma en de onderbouwing via een design rationale. 
 
