@@ -1,9 +1,14 @@
 [Jaydey Faasen](https://github.com/jayfaasen), [Joanne Vleugels](https://github.com/joannevleugels), [Nicha van Emmerik](https://github.com/nichaela)
 
+|      Rol       | Naam    |
+| ---------------- | --------------- |
+| Kleur    | Jaydey Faasen     |
+| Compositie   | Joanne Vleugels    |
+| Typografie | Nicha van Emmerik |
 
 # Debriefing
 
-|      Rol       | Info     |
+|      Informatie      | -    |
 | ---------------- | --------------- |
 | Bedrijfsnaam     | FDND Agency     |
 | Contactpersoon   | Joost Faber     |
