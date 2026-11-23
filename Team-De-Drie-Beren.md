@@ -1,4 +1,4 @@
-[@jayfaasen](https://github.com/jayfaasen)
+[Jaydey Faasen](https://github.com/jayfaasen), [Joanne Vleugels](https://github.com/joannevleugels), [Nicha van Emmerik](https://github.com/nichaela)
 
 # Debriefing
 
