@@ -54,7 +54,7 @@ FDND wil de huidige projectetalage verbeteren, zodat zowel nieuwe als bestaande 
 | :--- | :--- |
 | **Kioko** | Debrief - Responsive - VID - Concept - Content|
 | **Joost** | Debrief - Typografie - VID |
-| **Rafae** | Debrief - VID - Animaties -UX|
+| **Safae** | Debrief - VID - Animaties -UX|
 | **Thijs** | Debrief - VID - Concept |
 
 Bij het design zijn deze dingen belangrijk:
