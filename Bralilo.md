@@ -3,6 +3,14 @@
 **Contactpersoon:** Joost Faber  
 [[j.faber@hva.nl](mailto:j.faber@hva.nl)](mailto:j.faber@hva.nl)
 
+**Docentbegeleider** Laura Benvenuti 
+
+**Teamleden** 
+Bregtje de Mes
+Raphael Ghisa 
+Loek Nieuwmeijer 
+Lisa Tendo 
+
 ---
 
 Aanvraag : 19 november  
