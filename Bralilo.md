@@ -6,12 +6,12 @@
 **Docentbegeleider** Laura Benvenuti 
 
 **Teamleden** 
-Bregtje de Mes
-Raphael Ghisa 
-Loek Nieuwmeijer 
-Lisa Tendo 
+### Bregtje de Mes
+### Raphael Ghisa
+### Loek Nieuwmeijer
+### Lisa Tendo
 
----
+ ---
 
 Aanvraag : 19 november  
 Datum terugkoppeling 23 November
