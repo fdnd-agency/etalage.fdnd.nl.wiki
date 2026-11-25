@@ -1,4 +1,4 @@
-Wiki FDND Etalage
+# Wiki FDND Etalage
 - [FDND](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki)
   - [Datamodel](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Datamodel)
   - [Testimonials](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Testimonials-projectpartners)
@@ -6,5 +6,7 @@ Wiki FDND Etalage
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
+  - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-onderzoek)
 - [Team Kijosaat](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Kijosaat)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kijosaat-Debriefing)
+
