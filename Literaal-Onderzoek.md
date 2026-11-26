@@ -1,5 +1,9 @@
 # Visueel Onderzoek
 
+## Stijlguide en Kleur
+
+## Compositie
+
 ## Typografie
 De aanleiding voor dit onderzoek naar typografie is om te kijken welke mogelijkheden we hebben om met typografie te spelen en de FDND Etalage een eigen uitstraling te geven, zonder dat dit ten koste gaat van de toegankelijkheid of de herkenbaarheid van FDND.
 
@@ -95,5 +99,7 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 - [Wakamai Fondue](https://wakamaifondue.com/)
 - W3C. [WCAG 2.2: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), [Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) en [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
+
+## Toegankelijkheid
 
 ## Compositie
