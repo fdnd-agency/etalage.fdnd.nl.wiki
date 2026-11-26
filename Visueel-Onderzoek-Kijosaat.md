@@ -2,7 +2,76 @@
 
 ## Stijlguide en Kleur
 
+Als het gaat om coderen is HSL beter dan HEX.
+HSL staat voor Hue, Saturation en Lightness.
+HSL -> hsl (220, 95%, 34%)
+HEX -> #03369e
+
+### Verschillende kleuren:
+Je hebt RGB en CMYK
+RGB staat voor Red, Greenen Blue
+CMYK staat voor Cyan, Magenta, Yellow en Key (zwart)
+RGB word gebruikt voor schermen terwijl CYMK word gebruikt voor drukwerkt.
+
+### Kleuren in CSS:
+HWB -> Hue, Whiteness en Blackness
+LAB -> Lightness, green to red en blue to yellow
+LCH -> Lightness, Chroma en Hue
+Display- p3 -> Bredere RGB display
+
+LCH en LAB zijn ontworpen om ons toegang te geven tot het volledige spectrum van het menselijk zicht op schermen.
+
+### Kleurenpalet:
+Kleurenpaletten bestaan uit primaire, accent en neutrale kleuren.
+Primaire kleuren:
+Meeste websites gebruiken vaak twee kleuren als primaire kleuren. Ze worden gebruikt voor bijvoorbeeld primary actions of active nevigation elements
+Deze kleuren bepalen de algemene look van een website.
+
+### Accent kleuren:
+Accent kleuren communiceren andere acties naar de gebruiker die de primaire kleuren niet doen. Ze worden bijvoorbeeld gebruikt voor highlights of verschillende semantische states.
+
+### Neutrale kleuren:
+Neutrale kleuren bestaan voornamelijk uit grijze kleuren. 
+Neutrale kleuren worden het vaakst gebruikt voor teksten, achtergronden, panels en
+formulierbesturingselement
+
+### Flipping the contrast:
+Inplaats van lichte teksten op een gesatureerde (donkere) achtergrond doen, het omgekeerde toepassen. Donkere kleuren als tekst en lichte kleuren als achtergrond.
+
+### Don’t rely on colour alone:
+Gebruik niet alleen kleuren op een verschil te laten zien. Contrasten kunnen hier heel handig in zijn. Dit maakt het ook meer toeganglijk voor mensen die kleurenblind zijn.
+
+<br>
+
 ## Compositie
+
+### Visuele hiërarchie:
+Grootte
+Positie
+Witruimte
+Kleur/contrast
+Animatie
+
+The dominant element is seen first and sets the context for what’s seen next. het dominante element is het vocal point en heeft het meeste visuele gewricht, zou de belangrijkste informatie moeten bevatten (of er dichtbij staan) en dat gelijk naar gebruikers communiceren, omdat er een kans is dat dit het enige is wat ze van de website zien.
+
+### Visual direction:
+Gutenberg diagram
+F-pattern layout
+Z-pattern layout
+
+Begin bij designen met te veel witruimte. Witruimte hoort weggehaald te worden, en niet toegevoegd te worden
+
+Lang, complexe formulieren worden in kleinere stappen opgedeeld voor een lichtere cognitieve load
+
+Haal onnodige styling weg
+
+Containers kunnen als grouperingsmethode worden gebruikt
+
+Gebruik spacing om dingen te groeperen en de interface simpel te houden
+
+Soms is spacing genoeg om groepen te creëren, en is het beter om containers weg te halen
+
+<br>
 
 ## Typografie
 De aanleiding voor dit onderzoek naar typografie is om te kijken welke mogelijkheden we hebben om met typografie te spelen en de FDND Etalage een eigen uitstraling te geven, zonder dat dit ten koste gaat van de toegankelijkheid of de herkenbaarheid van FDND.
@@ -88,8 +157,19 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 
 **Conclusie:** typografie kan de etalage een sterkere uitstraling geven zonder direct van lettertype te wisselen. Dit kan door het combineren van leesbaarheid, visuele hiërarchie, animaties en de variaties van Open Sans. We gaan de mogelijkheden in de ontwerpfase vergelijken en testen.
 
+<br>
 
-### Bronnen
+## Toegankelijkheid
+
+
+<br>
+
+## Compositie
+
+<br>
+
+## Bronnen
+### Typografie
 - FDND *Typografie in Web Design* Workshop/powerpoint
 - iA (2006) [*Web Design is 95% Typography*](https://ia.net/topics/the-web-is-all-about-typography-period)
 - Tim Brown (2011) [*More Meaningful Typography*](https://alistapart.com/article/more-meaningful-typography/)
@@ -99,6 +179,8 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 - [Wakamai Fondue](https://wakamaifondue.com/)
 - W3C. [WCAG 2.2: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), [Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) en [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
-## Toegankelijkheid
+### Toegankelijkheid
+ - ...
+ - 
 
-## Compositie
+### ...
