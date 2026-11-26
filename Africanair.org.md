@@ -57,13 +57,15 @@ Programma: FDND Agency
 Opleiding: FDND
 
 #### Team 
-...
+* Gijs Nagtegaal - https://github.com/GijsNagtegaal
+* Semih Demir - https://github.com/Hexterty46  
+* Maarten te Poele - https://github.com/MaartentePoele
 
 #### Doelen
 ...
 
 #### Resultaten
-Studenten van FDND implemnenteren het nieuwe design
+Studenten van FDND implemnenteren het nieuwe design in de frontend van het prototype
 
 #####
 Techstack: SvelteKit / Directus
