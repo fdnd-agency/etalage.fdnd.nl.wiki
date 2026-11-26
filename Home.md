@@ -10,6 +10,6 @@
 - [Team Kijosaat](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Kijosaat)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kijosaat-Debriefing)
   - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-Onderzoek-Kijosaat)
-  - [Visueel Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Visueel-Onderzoek)
+  - [Visueel Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Visueel-Onderzoek-Kijosaat)
 
 
