@@ -29,6 +29,8 @@ Bij het ontwerpen van een website is het belangrijk dat kleuren voor zoveel moge
 
 Contrast is het verschil tussen twee kleuren. Dit wordt bij digitale interfaces vaak uitgedrukt in een contrastverhouding, bijvoorbeeld 1:1 tot 21:1. Hoe groter het verschil in helderheid tussen twee kleuren, hoe hoger de contrastverhouding.
 
+<img width="344" height="204" alt="contrast" src="https://github.com/user-attachments/assets/c4bbcbf3-a2c0-4800-b45f-6b80f3be3222" />
+
 Volgens de WCAG 2.2 AA-richtlijnen gelden de volgende minimale contrastverhoudingen:
 
 - **4,5:1** voor normale tekst.
@@ -53,8 +55,11 @@ Combineer kleur daarom met andere visuele aanwijzingen, zoals:
 Dit geldt ook voor links en interactieve elementen. Maak bijvoorbeeld duidelijk dat tekst klikbaar is door deze te onderstrepen of op een andere manier herkenbaar te maken.
 
 ##### WCAG en APCA
+<img width="340" height="76" alt="APCAchecker" src="https://github.com/user-attachments/assets/06e62479-da2e-45c2-b374-2a9056a33283" />
 
 Naast de traditionele WCAG-contrastverhouding bestaat er ook een methode genaamd **Accessible Perceptual Contrast Algorithm (APCA)**. Deze methode kijkt op een andere manier naar contrast en houdt onder andere rekening met de combinatie van tekst- en achtergrondkleur.
+
+<img width="341" height="172" alt="contrastchecker" src="https://github.com/user-attachments/assets/bb8de39e-dc0b-4ec1-9574-4194d14647b9" />
 
 APCA is een interessante ontwikkeling, maar is geen vervanging voor de huidige WCAG 2.2 AA-criteria. De contrastmethode voor WCAG 3.0 is bovendien nog in ontwikkeling. Voor dit project is het daarom verstandig om de bestaande WCAG 2.2 AA-richtlijnen als uitgangspunt te nemen.
 
@@ -65,6 +70,8 @@ Een goed kleurenpalet zorgt voor herkenbaarheid, structuur en samenhang binnen e
 ##### Kleurgebruik bij interactieve elementen
 
 Naast het gebruik van kleuren voor de algemene uitstraling van een website, spelen kleuren ook een rol bij interactieve elementen. Denk hierbij aan knoppen, links, formulieren en navigatie-elementen.
+
+<img width="341" height="134" alt="forms" src="https://github.com/user-attachments/assets/b2de0d73-33e8-4f9c-9136-e3170b635c79" />
 
 Bij interactieve elementen kunnen verschillende kleurvariaties worden gebruikt om de status van een element duidelijk te maken. Voorbeelden hiervan zijn:
 
@@ -223,7 +230,7 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 - Interaction Design Foundation (IxDF). *Color in UX Design*. https://ixdf.org/literature/topics/color
 - Barker, M. (2021, 18 november). *A Guide To Modern CSS Colors With RGB, HSL, HWB, LAB And LCH*. Smashing Magazine. https://www.smashingmagazine.com/2021/11/guide-modern-css-colors/
 - Qamarjafari. (2025, 1 december). *The Ultimate Guide to Color and Color Psychology in UX/UI*. Medium. https://medium.com/@qamarjafari1717/the-ultimate-guide-to-color-and-color-psychology-in-ux-ui-2025-how-designers-use-color-to-5419f3283951
-- FDND. Aangeleverde informatie en beeldmateriaal over de oude en nieuwe huisstijl en het kleurenpalet (opdrachtgever).
+- FDND. Aangeleverde informatie en beeldmateriaal over de oude en nieuwe huisstijl en het kleurenpalet (Practical UI & Syleguide en kleur in websdesign).
 
 </details>
 
