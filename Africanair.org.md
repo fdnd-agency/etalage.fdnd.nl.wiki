@@ -4,7 +4,7 @@
 * [Live link](https://africanair.org/)
 * [Dev link](https://africanair-dev.netlify.app/)
 
-Opdrachtgever: KNMI
+Opdrachtgever: KNMI  
 Product Owner: Bas Meijling
 
 ## Over het project
@@ -19,7 +19,7 @@ Ontwerp en ontwikkel een tweede release van africanair.org die luchtkwaliteitsme
 
 ### Fase 1: Semester 1 - 2025 
 
-Programma: Buitenruimte
+Programma: Buitenruimte  
 Opleiding: CMD
 
 #### Team 
@@ -36,7 +36,7 @@ Techstack: Node.js / Express.js / MongoDB
 
 ### Fase 2: Semester 2 - 2026 
 
-Programma: FDND Agency
+Programma: FDND Agency  
 Opleiding: FDND
 
 #### Team 
@@ -53,7 +53,7 @@ Techstack: SvelteKit / Directus
 
 ### Fase 3: Semester 3 - 2026 
 
-Programma: FDND Agency
+Programma: FDND Agency  
 Opleiding: FDND
 
 #### Team 
