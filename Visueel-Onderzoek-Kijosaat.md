@@ -99,7 +99,6 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 - [Wakamai Fondue](https://wakamaifondue.com/)
 - W3C. [WCAG 2.2: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), [Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) en [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
-
 ## Toegankelijkheid
 
 ## Compositie
