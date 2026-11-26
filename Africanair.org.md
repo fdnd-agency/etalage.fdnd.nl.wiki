@@ -65,7 +65,7 @@ Opleiding: FDND
 ...
 
 #### Resultaten
-Studenten van FDND implemnenteren het nieuwe design in de frontend van het prototype
+Studenten van FDND implementeren het nieuwe design in de frontend van het prototype
 
 #####
 Techstack: SvelteKit / Directus
