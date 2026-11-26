@@ -95,9 +95,9 @@ Open Sans heeft 2 axes, waaronder weight en width.
 Hieronder mijn opdracht voor de `font-variation-settings`-animatie.
 
 
-<img width="778" height="364" alt="image" src="https://github.com/user-attachments/assets/afd972a4-68f5-453e-a100-806b469d5311" />
+<img width="389" height="182" alt="image" src="https://github.com/user-attachments/assets/afd972a4-68f5-453e-a100-806b469d5311" />
 
-<img width="848" height="660" alt="image" src="https://github.com/user-attachments/assets/262cab8d-e65d-4cec-9f1c-131660808d46" />
+<img width="424" height="330" alt="image" src="https://github.com/user-attachments/assets/262cab8d-e65d-4cec-9f1c-131660808d46" />
 
 
 ### Modular Scale
