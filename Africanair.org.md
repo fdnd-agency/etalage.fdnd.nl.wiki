@@ -1,5 +1,3 @@
-# Africanair.org
-
 * [Design Challenge](https://github.com/fdnd-agency/africanair.org/wiki/Design-Challenge)
 * [Live link](https://africanair.org/)
 * [Dev link](https://africanair-dev.netlify.app/)
