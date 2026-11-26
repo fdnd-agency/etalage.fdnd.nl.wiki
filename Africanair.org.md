@@ -15,7 +15,56 @@ Luchtkwaliteit is een onderwerp met directe maatschappelijke betekenis. Bezoeker
 ## Design challenge
 Ontwerp en ontwikkel een tweede release van africanair.org die luchtkwaliteitsmetingen voor verschillende steden in Afrika toegankelijk, begrijpelijk en betrouwbaar presenteert.
 
+## Tijdlijn / projectfases
 
+### Fase 1: Semester 1 - 2025 
 
+Programma: Buitenruimte
+Opleiding: CMD
 
+#### Team 
+...
+
+#### Doelen
+...
+
+#### Resultaten
+Een team van CMD studenten heeft een eerste protoype ontworpen en gebouwd
+
+#####
+Techstack: Node.js / Express.js / MongoDB 
+
+### Fase 2: Semester 2 - 2026 
+
+Programma: FDND Agency
+Opleiding: FDND
+
+#### Team 
+...
+
+#### Doelen
+...
+
+#### Resultaten
+Een multidisciplinair team met studenten van FDND, SD & CMD hebben het prototype omgebouwd naar een nieuwe techstack en een redesign gemaakt. 
+
+#####
+Techstack: SvelteKit / Directus
+
+### Fase 3: Semester 3 - 2026 
+
+Programma: FDND Agency
+Opleiding: FDND
+
+#### Team 
+...
+
+#### Doelen
+...
+
+#### Resultaten
+Studenten van FDND implemnenteren het nieuwe design
+
+#####
+Techstack: SvelteKit / Directus
 
