@@ -234,11 +234,6 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 
 </details>
 
-## Compositie
-## Responsive
-## Doelgroep
-## Portofolio/case studies
-
 ## Typografie
 <details>
 <summary>Typografie</summary>
@@ -368,3 +363,9 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 - Een duidelijke hiërarchie aanbrengen tussen projecttitels, beschrijvingen en aanvullende informatie, met een beperkt aantal font-sizes.
 - Modular scales (zoals 1,618) vergelijken tijdens de eerste ontwerpen in Figma.
 - Open Sans als uitgangspunt behouden, maar variëren met gewicht en breedte via de variable font-assen onderzoeken.
+
+## Compositie
+## Responsive
+## Doelgroep
+## Portofolio/case studies
+
