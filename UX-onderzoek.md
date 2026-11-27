@@ -240,93 +240,87 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 ## Portofolio/case studies
 
 ## Typografie
-<img width="558" height="269" alt="image" src="https://github.com/user-attachments/assets/918eb8cf-b28d-4b57-ae61-52f163c62d07" />
+<details>
+<summary>Typografie</summary>
+### 1. Web typografie
 
-### 9 vragen over Web Typografie
+**Basisregels voor leesbaarheid**
 
-- Minimale letter-grootte: 16px
-- Optimale regellengte: 10-12 woorden
-- Line-height: min. 1.5x de font-size
-- **Saccades** zijn oogsprongen voorwaarts over een aantal letters of woorden.
-- **Regelsprongen**: sprongen van het eind van de regel naar het begin van de volgende.
-- Leading (regelafstand) should be wider than word spacing.
-
-### Groottes
+- Minimale lettergrootte: 16px.
+- Optimale regellengte: 10 à 12 woorden per regel.
+- Line-height: minimaal 1,5 keer de lettergrootte.
+- Leading (regelafstand) moet groter zijn dan de woordspatiëring, anders leest het oog per ongeluk de regel erboven of eronder mee.
 
 | Element | Grootte | Line-height |
-|---|---|---|
+| --- | --- | --- |
 | H1 / titel | 52px | 1 |
 | H2 | 40px | 1 |
-| Paragraaf | 28.9px / 17px | 1.7 |
+| Paragraaf | 17px | 1,7 (= 28,9px) |
 
-### Zwart-op-wit-effect: line-height
+**Hoe het oog leest**
 
-- Light mode: 12pt text / 14pt leading
-- Dark mode: 12pt text / 18pt leading
+- **Saccades** zijn oogsprongen vooruit over een aantal letters of woorden.
+- **Regelsprongen** zijn sprongen van het einde van een regel naar het begin van de volgende. Hoe rustiger de regels, hoe minder moeite dit kost.
 
-### Types of web alignments
+**Zwart-op-witeffect en line-height**
 
-- Center is slecht voor de saccades.
-- Center kan gebruikt worden voor korte sub headlines van 2 à 3 zinnen.
-- Justify is een absolute nee voor de saccades.
+- **Light mode:** 12pt tekst met 14pt leading.
+- **Dark mode:** 12pt tekst met 18pt leading. Lichte tekst op een donkere achtergrond lijkt groter en straalt uit, dus er is meer regelruimte nodig.
 
-**`text-wrap: balance`** zorgt ervoor dat er minder gesprongen wordt in de tekst doordat alles gebalanceerd wordt neergezet bij responsive.
+### 2. Uitlijning (alignment)
 
-**`text-wrap: pretty`** let automatisch op spacering, los van responsiveness.
+- **Links uitlijnen** is de standaard voor lopende tekst, want het oog vindt het begin van elke regel steeds op dezelfde plek terug.
+- **Centreren** is slecht voor de saccades. Gebruik het alleen voor korte subkoppen van 2 à 3 zinnen.
+- **Uitvullen (justify)** is een absolute nee: de ongelijke woordafstanden verstoren de saccades.
 
-### Font, text en fragmentation properties
+**Hulp vanuit CSS**
 
-#### Bekende properties
+- `text-wrap: balance` verdeelt de tekst gelijkmatig over de regels, zodat er bij responsive weergave minder gesprongen wordt. Handig voor koppen.
+- `text-wrap: pretty` let automatisch op de spatiëring van de laatste regels (bijvoorbeeld losse woorden), los van responsiveness. Handig voor paragrafen.
 
-- **Font:** `font-family`, `font-size`, `font-weight`
-- **Text:** `text-align`, `text-justify`, `text-transform`, `text-wrap`, `letter-spacing`, `line-break`, `word-spacing`, `overflow-wrap`, `tab-size`
-- **Fragmentation:** geen
+### 3. Font-, text- en fragmentation-properties
 
-#### Onbekende font properties
+**Bekende properties**
 
-- **`font-feature-settings`** controls advanced typographic features in OpenType fonts. Oftewel font-family aanpassen.
-  - [css-tricks.com/almanac/properties/f/font-feature-settings](https://css-tricks.com/almanac/properties/f/font-feature-settings/)
-  - Voorbeelden: ligatures (`liga`), small caps (`smcp`), swash (`swsh`)
-- **`font-synthesis`**: hiermee specificeer je of een browser een font bold/italic/small-caps/subscript en superscript typefaces mag toevoegen wanneer ze missen in de gebruikte font-family.
-- **`font-variant`** specificeert wat voor font de font-family is.
+- **Font:** `font-family`, `font-size`, `font-weight`.
+- **Text:** `text-align`, `text-justify`, `text-transform`, `text-wrap`, `letter-spacing`, `line-break`, `word-spacing`, `overflow-wrap`, `tab-size`.
+- Voor fragmentation kende ik nog geen properties.
 
-#### Onbekende text properties
+**Minder bekende font-properties**
 
-- **`white-space`**: soort standaard padding-optie.
-- **`word-break`**: voor wanneer een line uit de box gaat.
-- **`hyphens`**: let erop dat wanneer woorden naar de volgende line gaan, er dan een hyphen tussen komt.
+- `font-feature-settings` zet geavanceerde OpenType-functies aan of uit, zoals ligaturen (`liga`), small caps (`smcp`) en swashes (`swsh`). Het past dus niet de font-family aan, maar schakelt functies in die al in het font zitten. Meer uitleg: [css-tricks.com/almanac/properties/f/font-feature-settings](https://css-tricks.com/almanac/properties/f/font-feature-settings/)
+- `font-synthesis` bepaalt of de browser zelf vet, cursief, small caps, subscript en superscript mag nabootsen als die ontbreken in de gebruikte font-family.
+- `font-variant` bepaalt welke variant van het font wordt gebruikt, zoals small caps of ligaturen.
 
-#### Onbekende fragmentation properties
+**Minder bekende text-properties**
 
-Een module die definieert hoe content wordt weergegeven wanneer het gebroken is (fragmentation) en door meerdere pagina's, regio's en columns loopt.
+- `white-space` bepaalt hoe witruimte en regeleinden worden behandeld.
+- `word-break` bepaalt wat er gebeurt als een woord uit de box dreigt te lopen.
+- `hyphens` bepaalt of een woord dat naar de volgende regel gaat netjes met een afbreekstreepje wordt gesplitst.
 
-- **`box-decoration-break`** specificeert hoe element fragments worden gerenderd tussen lines, columns of pages. Per page zie je pas als je het gaat printen.
-- **`break-after`, `break-before` en `break-inside`**: een toevoeging op `box-decoration-break`.
-- **Orphan:** first line of a paragraph that appears at the end of a new page.
-- **Widow:** last line of a paragraph that appears at the start of a new page.
+**Minder bekende fragmentation-properties**
 
-<img width="564" height="265" alt="image" src="https://github.com/user-attachments/assets/f1b61e73-9880-41b9-89c6-b39416b879ac" />
+De fragmentation-module beschrijft hoe content wordt weergegeven wanneer die wordt opgebroken over meerdere pagina's, regio's of kolommen. Je ziet het pas goed bij printen.
 
+- `box-decoration-break` bepaalt hoe de opmaak van een element (achtergrond, rand, padding) wordt weergegeven op de plek waar het wordt gebroken tussen regels, kolommen of pagina's.
+- `break-before`, `break-after` en `break-inside` bepalen of er voor, na of binnen een element een breuk mag komen.
+- **Orphan:** de eerste regel van een alinea die alleen onderaan een pagina staat.
+- **Widow:** de laatste regel van een alinea die alleen bovenaan een nieuwe pagina staat.
 
-### Cursief, scheef/schreefloos, terminals
+### 4. Lettertype-anatomie en soorten
 
-- Schreven zorgen ervoor dat letters beter van elkaar te onderscheiden zijn, dus ook beter leesbaar.
-- **Monospaced** karakters hebben dezelfde width.
-- **Proportional** karakters hebben dezelfde width.
+- **Schreven (serifs)** maken letters beter van elkaar te onderscheiden en daardoor vaak beter leesbaar. **Schreefloze letters (sans-serif)** hebben die afsluitende streepjes niet.
+- **Monospaced** karakters hebben allemaal dezelfde breedte.
+- **Proportionele** karakters hebben elk een eigen breedte, passend bij de letter (een *i* is smaller dan een *m*).
+- **Cursief (italic)** is een apart ontworpen schuine variant. **Scheef (oblique)** is gewoon een schuin gezette versie van de rechte letter.
 
-### Variable fonts
+### 5. Variable fonts
 
-Dankzij OpenType kunnen er meerdere verschillende variaties van een typeface in 1 file worden gestopt, in plaats van allemaal aparte files.
-
-- [variablefonts.io](https://variablefonts.io/)
-
-**Waar bestaat een font uit?** Welk font type? Grootte/kb? Hoeveel karakters? Taal support?
-
-- [wakamaifondue.com](https://wakamaifondue.com)
-
-Open Sans heeft 2 axes, waaronder weight en width.
-
-Hieronder mijn opdracht voor de `font-variation-settings`-animatie.
+- Dankzij OpenType kunnen meerdere variaties van een typeface in één bestand zitten, in plaats van losse bestanden per gewicht of stijl. Dat scheelt laadtijd en geeft meer ontwerpvrijheid.
+- Voorbeelden en uitleg: [variablefonts.io](https://variablefonts.io)
+- Wat zit er in een font (type, grootte in kB, aantal karakters, taalondersteuning)? Dat controleer je op [wakamaifondue.com](https://wakamaifondue.com)
+- Open Sans heeft twee assen: gewicht (weight) en breedte (width). Die kunnen we aansturen met `font-variation-settings`.
+- Hieronder volgt mijn opdracht voor de `font-variation-settings`-animatie.
 
 
 <img width="389" height="182" alt="image" src="https://github.com/user-attachments/assets/afd972a4-68f5-453e-a100-806b469d5311" />
@@ -334,31 +328,43 @@ Hieronder mijn opdracht voor de `font-variation-settings`-animatie.
 <img width="424" height="330" alt="image" src="https://github.com/user-attachments/assets/262cab8d-e65d-4cec-9f1c-131660808d46" />
 
 
-### Modular Scale
+### 6. Modular scale
 
-Modular Scale geeft de verhouding weer van de typografische hiërarchie.
+Een modular scale geeft de verhouding weer in de typografische hiërarchie: een reeks getallen die op een zinvolle manier met elkaar samenhangen.
 
-> "A modular scale is a sequence of numbers that relate to one another in a meaningful way. Using the golden ratio, for example, we can produce values for a modular scale by multiplying by 1.618 to arrive at the next highest number, or dividing by 1.618 to arrive at the next number down."
->
-> Joshua Porter over visuele hierarchie.
+> "A modular scale is a sequence of numbers that relate to one another in a meaningful way. Using the golden ratio, for example, we can produce values for a modular scale by multiplying by 1.618 to arrive at the next highest number, or dividing by 1.618 to arrive at the next number down." (Joshua Porter, over visuele hiërarchie)
 
-- Visuele hierarchie kan je bereiken met grootte, positie, witruimte, kleur/contrast en animatie.
-- Beperk het aantal font-sizes en zorg voor consistent gebruik van fonts, font-groottes en regelafstand.
-- **Hoe toepassen:** pixel × 1.618
+- Visuele hiërarchie bereik je met grootte, positie, witruimte, kleur/contrast en animatie.
+- Beperk het aantal font-sizes en gebruik fonts, groottes en regelafstand consistent.
+- Toepassen: basisgrootte (px) × 1,618 voor de volgende stap omhoog, delen door 1,618 voor de stap omlaag.
 
 <img width="547" height="347" alt="image" src="https://github.com/user-attachments/assets/78470c25-5eb5-42fb-8cba-d9abba473183" />
 
 
-### Overige begrippen
+### 7. Overige begrippen
 
-- **Font stack:** structuur van de `font-family` property.
-- **Tracking:** ook wel letter spacing genoemd. De white space tussen letters. Een kunst voor ontwerpers om ervoor te zorgen dat de letters, woorden en zinnen de juiste afstand hebben zodat het makkelijk te lezen is.
-- **Kerning:** de white space tussen twee specifieke letters.
-- **Point size:** max width van een font.
-- **Basislijn:** de lijn waarop letters staan.
-- **x-hoogte:** de hoogte van de kleine letter x. Een grote x-hoogte maakt een font op kleine formaten beter leesbaar.
-- **Bovenlengte (ascender) en onderlengte (descender):** de delen van letters die boven de x-hoogte uitsteken (b, d, l) of onder de basislijn komen (g, p, y).
-- **Kapitaalhoogte:** de hoogte van hoofdletters.
-- **Schreef (serif) en schreefloos (sans-serif):** met of zonder de kleine afsluitende streepjes aan de letterstokken.
-- **Contrast (letter):** het verschil tussen dikke en dunne delen van een letter. Dit is iets anders dan kleurcontrast.
-- **Anatomy of a font:** [visme.co/blog/type-anatomy](https://visme.co/blog/type-anatomy/)
+| Begrip | Uitleg |
+| --- | --- |
+| Font stack | De structuur van de `font-family`-property: een lijst met fonts met een fallback. |
+| Tracking | Ook `letter-spacing`: de witruimte tussen alle letters. Goede tracking maakt letters, woorden en zinnen makkelijk leesbaar. |
+| Kerning | De witruimte tussen twee specifieke letters. |
+| Point size | De grootte van het lettertype, gemeten over de hoogte van de letterbody (niet de breedte). |
+| Basislijn | De lijn waarop de letters staan. |
+| x-hoogte | De hoogte van de kleine letter x. Een grote x-hoogte maakt een font op kleine formaten beter leesbaar. |
+| Bovenlengte (ascender) | Het deel van een letter dat boven de x-hoogte uitsteekt (b, d, l). |
+| Onderlengte (descender) | Het deel van een letter dat onder de basislijn komt (g, p, y). |
+| Kapitaalhoogte | De hoogte van hoofdletters. |
+| Schreef / schreefloos | Met of zonder de kleine afsluitende streepjes aan de letterstokken. |
+| Contrast (letter) | Het verschil tussen dikke en dunne delen van een letter. Niet hetzelfde als kleurcontrast. |
+
+Anatomie van een font: <https://visme.co/blog/type-anatomy/>
+
+
+### 8. Wat we hieruit meenemen
+
+- Leesbaarheid gaat voor: minimaal 16px, een line-height van minimaal 1,5 en een regellengte van 10 à 12 woorden, vooral bij langere projectverhalen en op mobiele schermen.
+- Tekst links uitlijnen. Centreren alleen voor korte subkoppen, nooit uitvullen.
+- In dark mode meer regelruimte geven dan in light mode.
+- Een duidelijke hiërarchie aanbrengen tussen projecttitels, beschrijvingen en aanvullende informatie, met een beperkt aantal font-sizes.
+- Modular scales (zoals 1,618) vergelijken tijdens de eerste ontwerpen in Figma.
+- Open Sans als uitgangspunt behouden, maar variëren met gewicht en breedte via de variable font-assen onderzoeken.
