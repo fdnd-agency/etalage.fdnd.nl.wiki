@@ -368,18 +368,25 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 
 # Compositie
 <details>
-<summary>Compositie<summary>
+<summary>Compositie</summary>
+Plak onderzoek hier
 </details>
+
 # Responsive
 <details>
-<summary>Responsive<summary>
+<summary>Responsive</summary>
+Plak onderzoek hier
 </details>
+
 # Doelgroep
 <details>
-<summary>Doelgroep<summary>
+<summary>Doelgroep</summary>
+Plak onderzoek hier
 </details>
+
 # Portofolio/case studies
 <details>
-<summary>Case studies<summary>
+<summary>Case studies</summary>
+Plak onderzoek hier
 </details>
 
