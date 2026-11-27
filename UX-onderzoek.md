@@ -364,6 +364,8 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 - Modular scales (zoals 1,618) vergelijken tijdens de eerste ontwerpen in Figma.
 - Open Sans als uitgangspunt behouden, maar variëren met gewicht en breedte via de variable font-assen onderzoeken.
 
+</details> 
+
 ## Compositie
 ## Responsive
 ## Doelgroep
