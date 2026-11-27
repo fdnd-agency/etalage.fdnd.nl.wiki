@@ -1,5 +1,5 @@
-# UX onderzoek
-## Kleur
+
+# Kleur
 <details>
 <summary><strong>Kleur</strong></summary>
 
@@ -234,10 +234,10 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 
 </details>
 
-## Typografie
+# Typografie
 <details>
 <summary>Typografie</summary>
-### 1. Web typografie
+## 1. Web typografie
 
 **Basisregels voor leesbaarheid**
 
@@ -262,7 +262,7 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 - **Light mode:** 12pt tekst met 14pt leading.
 - **Dark mode:** 12pt tekst met 18pt leading. Lichte tekst op een donkere achtergrond lijkt groter en straalt uit, dus er is meer regelruimte nodig.
 
-### 2. Uitlijning (alignment)
+## 2. Uitlijning (alignment)
 
 - **Links uitlijnen** is de standaard voor lopende tekst, want het oog vindt het begin van elke regel steeds op dezelfde plek terug.
 - **Centreren** is slecht voor de saccades. Gebruik het alleen voor korte subkoppen van 2 à 3 zinnen.
@@ -273,7 +273,7 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 - `text-wrap: balance` verdeelt de tekst gelijkmatig over de regels, zodat er bij responsive weergave minder gesprongen wordt. Handig voor koppen.
 - `text-wrap: pretty` let automatisch op de spatiëring van de laatste regels (bijvoorbeeld losse woorden), los van responsiveness. Handig voor paragrafen.
 
-### 3. Font-, text- en fragmentation-properties
+## 3. Font-, text- en fragmentation-properties
 
 **Bekende properties**
 
@@ -302,14 +302,14 @@ De fragmentation-module beschrijft hoe content wordt weergegeven wanneer die wor
 - **Orphan:** de eerste regel van een alinea die alleen onderaan een pagina staat.
 - **Widow:** de laatste regel van een alinea die alleen bovenaan een nieuwe pagina staat.
 
-### 4. Lettertype-anatomie en soorten
+## 4. Lettertype-anatomie en soorten
 
 - **Schreven (serifs)** maken letters beter van elkaar te onderscheiden en daardoor vaak beter leesbaar. **Schreefloze letters (sans-serif)** hebben die afsluitende streepjes niet.
 - **Monospaced** karakters hebben allemaal dezelfde breedte.
 - **Proportionele** karakters hebben elk een eigen breedte, passend bij de letter (een *i* is smaller dan een *m*).
 - **Cursief (italic)** is een apart ontworpen schuine variant. **Scheef (oblique)** is gewoon een schuin gezette versie van de rechte letter.
 
-### 5. Variable fonts
+## 5. Variable fonts
 
 - Dankzij OpenType kunnen meerdere variaties van een typeface in één bestand zitten, in plaats van losse bestanden per gewicht of stijl. Dat scheelt laadtijd en geeft meer ontwerpvrijheid.
 - Voorbeelden en uitleg: [variablefonts.io](https://variablefonts.io)
@@ -323,7 +323,7 @@ De fragmentation-module beschrijft hoe content wordt weergegeven wanneer die wor
 <img width="424" height="330" alt="image" src="https://github.com/user-attachments/assets/262cab8d-e65d-4cec-9f1c-131660808d46" />
 
 
-### 6. Modular scale
+## 6. Modular scale
 
 Een modular scale geeft de verhouding weer in de typografische hiërarchie: een reeks getallen die op een zinvolle manier met elkaar samenhangen.
 
@@ -336,7 +336,7 @@ Een modular scale geeft de verhouding weer in de typografische hiërarchie: een 
 <img width="547" height="347" alt="image" src="https://github.com/user-attachments/assets/78470c25-5eb5-42fb-8cba-d9abba473183" />
 
 
-### 7. Overige begrippen
+## 7. Overige begrippen
 
 | Begrip | Uitleg |
 | --- | --- |
@@ -355,7 +355,7 @@ Een modular scale geeft de verhouding weer in de typografische hiërarchie: een 
 Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 
 
-### 8. Wat we hieruit meenemen
+## 8. Wat we hieruit meenemen
 
 - Leesbaarheid gaat voor: minimaal 16px, een line-height van minimaal 1,5 en een regellengte van 10 à 12 woorden, vooral bij langere projectverhalen en op mobiele schermen.
 - Tekst links uitlijnen. Centreren alleen voor korte subkoppen, nooit uitvullen.
@@ -366,8 +366,20 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 
 </details> 
 
-## Compositie
-## Responsive
-## Doelgroep
-## Portofolio/case studies
+# Compositie
+<details>
+<summary>Compositie<summary>
+</details>
+# Responsive
+<details>
+<summary>Responsive<summary>
+</details>
+# Doelgroep
+<details>
+<summary>Doelgroep<summary>
+</details>
+# Portofolio/case studies
+<details>
+<summary>Case studies<summary>
+</details>
 
