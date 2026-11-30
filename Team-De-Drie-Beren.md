@@ -14,4 +14,4 @@
 | Responsive    | Jaydey Faasen     |
 | Typografie | Nicha van Emmerik |
 | Case studies   | Nicha van Emmerik    |
-| Doelgroep   |    |
+| Doelgroep   |  Joanne Vleugels  |
