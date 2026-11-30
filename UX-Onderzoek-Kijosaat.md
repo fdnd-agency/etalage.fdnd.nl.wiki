@@ -3,7 +3,7 @@
 ## Doelgroep en Gebruikersbehoeften 
 
 ## User Stories
-<img width="3315" height="2514" alt="User Stories" src="https://github.com/user-attachments/assets/b409ca06-50be-46a9-a0d1-297bd41ef864" />
+<img width="1000" alt="User Stories" src="https://github.com/user-attachments/assets/b409ca06-50be-46a9-a0d1-297bd41ef864" />
 
 
 ## MoSCoW
