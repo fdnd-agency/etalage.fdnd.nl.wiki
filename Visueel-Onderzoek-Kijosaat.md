@@ -1,6 +1,8 @@
 # Visueel Onderzoek
 
-## Stijlguide en Kleur
+## Kleur
+<details>
+<summary>Stijlguide en Kleur</summary>
 
 Als het gaat om coderen is HSL beter dan HEX.
 HSL staat voor Hue, Saturation en Lightness.
@@ -41,9 +43,11 @@ Inplaats van lichte teksten op een gesatureerde (donkere) achtergrond doen, het 
 ### Don’t rely on colour alone:
 Gebruik niet alleen kleuren op een verschil te laten zien. Contrasten kunnen hier heel handig in zijn. Dit maakt het ook meer toeganglijk voor mensen die kleurenblind zijn.
 
-<br>
+</details>
 
 ## Compositie
+<details>
+<summary>Compositie</summary>
 
 ### Visuele hiërarchie:
 Grootte
@@ -71,9 +75,13 @@ Gebruik spacing om dingen te groeperen en de interface simpel te houden
 
 Soms is spacing genoeg om groepen te creëren, en is het beter om containers weg te halen
 
-<br>
+
+</details>
 
 ## Typografie
+<details>
+<summary>Typografie</summary>
+
 De aanleiding voor dit onderzoek naar typografie is om te kijken welke mogelijkheden we hebben om met typografie te spelen en de FDND Etalage een eigen uitstraling te geven, zonder dat dit ten koste gaat van de toegankelijkheid of de herkenbaarheid van FDND.
 
 FDND gebruikt **Open Sans**. Van de opdrachtgever hebben we redelijk wat vrijheid gekregen om af te wijken van de bestaande huisstijl, maar kleur en typografie blijven belangrijke uitgangspunten.
@@ -157,16 +165,99 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 
 **Conclusie:** typografie kan de etalage een sterkere uitstraling geven zonder direct van lettertype te wisselen. Dit kan door het combineren van leesbaarheid, visuele hiërarchie, animaties en de variaties van Open Sans. We gaan de mogelijkheden in de ontwerpfase vergelijken en testen.
 
-<br>
+</details>
 
 ## Toegankelijkheid
+<details>
+<summary>Toegankelijkheid</summary>
+### Wat is toegankelijkheid?
 
+Digitale toegankelijkheid betekent dat een website voor zoveel mogelijk mensen bruikbaar is, ook voor mensen met een visuele, motorische, auditieve of cognitieve beperking. Hierbij is het ontwerp erg van belang, zoals kleur, grootte, plaatsing en de hiërarchie. Daarom is het belangrijk om hier vanaf het begin naar te kijken.
 
-<br>
+#### POUR
 
-## Compositie
+WCAG is opgebouwd rond vier principes:
 
-<br>
+- **Perceivable:** iedereen kan de inhoud zien of horen.
+- **Operable:** alles werkt ook met het toetsenbord of andere invoer.
+- **Understandable:** tekst is leesbaar en de site werkt voorspelbaar.
+- **Robust:** de site werkt met hulpmiddelen zoals schermlezers.
+
+Voor ons als ontwerpers is het de taak om ook in andermans schoenen te staan. Vooral op Perceivable en Understandable moeten wij letten, omdat die over kleur, tekst en layout gaan.
+
+### Toegankelijk ontwerpen
+
+#### Kleur & contrast
+
+WCAG gebruikt de volgende minimale contrastwaarden:
+
+- **Gewone tekst:** 4.5:1
+- **Grote tekst:** 3:1
+- **Iconen, randen en focusstijlen:** 3:1 ten opzichte van de kleur ernaast
+
+Deze waarden gelden ook voor tekst op afbeeldingen. Daarnaast mag kleur nooit de enige manier zijn om iets duidelijk te maken. Combineer kleur daarom altijd met tekst of een icoon.
+
+#### Contrasttest FDND
+
+Met [Colour Contrast Checker](https://colourcontrast.cc/) heb ik de FDND-kleuren getest tegen donkerblauw (`#050542`) en wit. Donkerblauw haalt op alle accentkleuren meer dan 4.5:1 en is dus geschikt voor gewone tekst. Witte tekst daarentegen haalt op mintgroen, lichtgeel en lichtgroen geen enkele grens (1.08 tot 1.55:1). Wit op paars (3.24:1) is alleen genoeg voor grote tekst.
+
+<img width="700" alt="Contrasttest FDND-kleuren" src="https://github.com/user-attachments/assets/a63329fa-0530-4fcf-947e-ed6789be9cb1" />
+
+#### Navigatie
+
+Gebruikers moeten altijd zien waar ze kunnen klikken en waar ze zijn. Daarbij moet je letten op:
+
+- **Herkenbare links en knoppen:** overal dezelfde stijl, ook bij hover, focus en aanraken.
+- **Zichtbare focus:** belangrijk voor mensen die met het toetsenbord navigeren.
+- **Vaste plek:** het menu en andere terugkerende onderdelen staan op elke pagina op dezelfde plek en in dezelfde volgorde.
+
+#### Klikgebied
+
+Knoppen en links moeten makkelijk aan te tikken zijn. WCAG 2.2 vraagt minimaal 24 × 24 CSS-pixels, of genoeg ruimte rond kleinere knoppen. Links midden in een zin vallen hier niet onder.
+
+#### Structuur
+
+Een goede structuur maakt een pagina sneller te scannen:
+
+- **Koppen** maken duidelijk waar een pagina over gaat.
+- **Witruimte** groepeert content die bij elkaar hoort.
+- **Volgorde:** één hoofdtitel per pagina, met tussenkoppen in een logische volgorde.
+
+#### Afbeeldingen
+
+Niet iedereen kan beeld zien, daarom zijn er alternatieven nodig:
+
+- **Tekstalternatief** bij afbeeldingen met betekenis.
+- **Ondertiteling** bij video's.
+- **Geen belangrijke informatie alleen in beeld.**
+
+#### Beweging
+
+Animaties die vanzelf starten moeten te pauzeren of te stoppen zijn. Daarnaast kunnen gebruikers in hun instellingen aangeven dat ze minder beweging willen zien. Een ontwerp moet daar rekening mee houden.
+
+#### Responsive
+
+Een toegankelijk ontwerp past zich aan het scherm aan. Het moet:
+
+- werken op kleine schermen en bij inzoomen;
+- tekstgrootte en regelbreedte leesbaar houden;
+- een duidelijk herkenbaar menu-icoon gebruiken als de navigatie op mobiel wordt ingeklapt.
+
+### Wat we meenemen
+
+- Donkerblauw gebruiken als tekstkleur op de lichte accentkleuren.
+- Geen witte tekst op lichte accentkleuren; wit op paars alleen testen bij grote koppen.
+- Projectkaarten duidelijk klikbaar maken, met een zichtbare hover- en focusstaat.
+- Knoppen en links op mobiel ruim genoeg maken, omdat knopgrootte ook in onze debrief als aandachtspunt staat.
+- Informatie, zoals een projectcategorie, niet alleen met kleur onderscheiden.
+- Ruimte houden voor tekstalternatieven en ondertiteling bij projectmedia, ook in de content die de opdrachtgever aanlevert.
+- Animaties optioneel houden en, als we ze gebruiken, rekening houden met verminderde beweging.
+- Mobile-first ontwerpen.
+- Voor lettergrootte, regelafstand en regellengte ons typografieonderzoek volgen.
+
+Toegankelijkheid hoeft onze ontwerpvrijheid niet te beperken. Het geeft vooral duidelijke grenzen voor kleurcombinaties en interactie, die we in Figma kunnen testen. Een idee voor later is een korte toegankelijkheidsverklaring op de site, zoals de Europese Commissie aanraadt in [Show the users you care](https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/accessibility/accessibility-statement/show-users-you-care_en). Dat is voor ons niet verplicht, maar het past bij een opleiding die zelf toegankelijkheid onderwijst.
+
+</details>
 
 ## Bronnen
 ### Typografie
@@ -180,7 +271,9 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 - W3C. [WCAG 2.2: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), [Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) en [Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
 ### Toegankelijkheid
- - ...
- - 
+ - W3C. [WCAG 2 at a Glance](https://www.w3.org/WAI/standards-guidelines/wcag/glance/), [Designing for Web Accessibility](https://www.w3.org/WAI/tips/designing/) en [WCAG 2.2: Target Size (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum)
+ - WCAG.nl [*Ontwerp*](https://wcag.nl/artikel/ontwerp/)
+ - Europese Commissie [*Show the users you care*](https://commission.europa.eu/resources/europa-web-guide/design-content-and-development/accessibility/accessibility-statement/show-users-you-care_en)
+ - [Colour Contrast Checker](https://colourcontrast.cc/)
 
 ### ...
