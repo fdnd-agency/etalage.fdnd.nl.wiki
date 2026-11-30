@@ -1,17 +1,15 @@
 # To do's
 
-* Doelgroepen opschrijven
-* Eisen opschrijven
-* User Stories
-* UX individueel (Typografie, kleur, compositie, responsive)
+* Stageplan insturen
+* UX individueel 
 * User backlog in Github project
 
 # Rolverdeling UX
-|      Rol       | Naam    |
-| ---------------- | --------------- |
-| Kleur    | Jaydey Faasen     |
-| Compositie   | Joanne Vleugels    |
-| Responsive    | Jaydey Faasen     |
-| Typografie | Nicha van Emmerik |
-| Case studies   | Nicha van Emmerik    |
-| Doelgroep   |  Joanne Vleugels  |
+|      Rol       | Naam    | Voltooid |
+| ---------------- | --------------- |--------------- |
+| Kleur    | Jaydey Faasen     | Ja |
+| Compositie   | Joanne Vleugels    | Ja |
+| Responsive    | Jaydey Faasen     | Nee |
+| Typografie | Nicha van Emmerik | Ja |
+| Case studies   | Nicha van Emmerik    | Nee |
+| Doelgroep   |  Joanne Vleugels  | Nee |
