@@ -52,37 +52,37 @@ Jaarlaag nog onbekend:
 
 
 ### Interview vragen:
-####Studenten: 
+#### Studenten: 
 
-#####Intro vragen:
+##### Intro vragen:
 1. Hoe oud ben je?
 2. In welk jaar zit je?
 3. Wat vind je tot nu toe van FDND?
 4. Waarom heb je FDND gekozen?
 
-#####Dashboard vragen:
+##### Dashboard vragen:
 5. Wat vind je van het dashboard?
 6. Wat vind je er fijn aan?
 7. Wat vind je minder fijn?
 8. Zijn er functies die jij mist bij het dashboard?
 9. Wat vind jij het belangrijkst om op het dashboard te hebben?
 
-#####Etalage vragen:
+##### Etalage vragen:
 10. Mis je visuele ondersteuning?
 11. Wat zou je verwachten van een website waarop alle FDND-projecten worden gepresenteerd?
 12. Wat mis je momenteel bij het bekijken van FDND-projecten?
 13. Wat zou het eerste zijn waar je naar zoekt/kijkt op een etalage website (van FDND)?
 
 
-####Opdrachtgevers:
+#### Opdrachtgevers:
 
-#####Intro vragen:
+##### Intro vragen:
 1. Hoe heet u?
 2. Voor welk bedrijf werkt u?
 3. Heeft u eerder een project met FDND gedaan?
 4. Waarom zou u wel/niet een opdracht door FDND laten doen?
 
-#####Dashboard vragen:
+##### Dashboard vragen:
 5. Bent u bekend met het dashboard van FDND?
 6. Wat was uw eerste indruk van het FDND dashboard?
 7. Had u moeite met het begrijpen van de dashboard?
@@ -91,7 +91,7 @@ Jaarlaag nog onbekend:
 10. Waren er functies die u miste bij het dashboard?
 11. Was er iets anders dat u mist of graag had gezien op het dashboard?
 
-#####Etalage vragen:
+##### Etalage vragen:
 12. Mist u visuele ondersteuning?
 13. Wat zou u verwachten van een website waarop alle projecten worden gepresenteerd?
 14. Wat mist u momenteel bij het bekijken van projecten?
