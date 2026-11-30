@@ -11,4 +11,7 @@
 | ---------------- | --------------- |
 | Kleur    | Jaydey Faasen     |
 | Compositie   | Joanne Vleugels    |
+| Responsive    | Jaydey Faasen     |
 | Typografie | Nicha van Emmerik |
+| Case studies   | Nicha van Emmerik    |
+| Doelgroep   |    |
