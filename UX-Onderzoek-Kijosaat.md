@@ -10,8 +10,8 @@
 <img width="1000" alt="MoSCoW" src="https://github.com/user-attachments/assets/b14a998a-8933-47de-9aa9-19ed28601365" />
 
 ## Persona's
-<img width="450" alt="Persona Bob" src="https://github.com/user-attachments/assets/bddb374a-dbb2-4631-a3e8-614eb6d65777" />
-<img width="450" alt="Persona Samara" src="https://github.com/user-attachments/assets/e0b385a6-f261-45fc-9f21-7987a956465b" />
+<img width="400" alt="Persona Bob" src="https://github.com/user-attachments/assets/bddb374a-dbb2-4631-a3e8-614eb6d65777" />
+<img width="400" alt="Persona Samara" src="https://github.com/user-attachments/assets/e0b385a6-f261-45fc-9f21-7987a956465b" />
 
 
 ## User Journey
