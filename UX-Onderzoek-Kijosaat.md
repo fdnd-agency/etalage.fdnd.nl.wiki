@@ -15,7 +15,8 @@
 
 
 ## User Journey
-<img width="1000" alt="User journey 1" src="https://github.com/user-attachments/assets/fdb9ebf7-a555-47f4-a14b-a7a661222ac5" />
-<img width="1000" alt="User journey 2" src="https://github.com/user-attachments/assets/aef3c43d-ff3d-4ae8-ba58-257f6a3ff659" />
+<img width="500" alt="User journey Bob" src="https://github.com/user-attachments/assets/fcab6112-df85-4683-8bc8-f258566dc1db" />
+
+<img width="500" alt="User journey Samara" src="https://github.com/user-attachments/assets/7e391eff-81ef-47bc-acf8-d513a70f51e2" />
 
 
