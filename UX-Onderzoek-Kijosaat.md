@@ -20,3 +20,82 @@
 
 <img width="400" alt="User journey Samara" src="https://github.com/user-attachments/assets/0d1d4630-c618-4c4e-adde-f9ec7525b4b3" />
 
+## Interviews
+
+### Potentiele mensen
+#### Oud studenten:
+- Tessa viergever ([Linkedin](https://nl.linkedin.com/in/tessa-viergever))
+- Ralph Kocken ([Linkedin](https://www.linkedin.com/in/ralph-kocken-367256292))
+- Latoya Nijmeijer ([Linkedin](https://www.linkedin.com/in/latoyanijmeijer))
+- Rutger Kock ([Linkedin](https://www.linkedin.com/in/rutger-kock-4069b2337))
+
+#### Huidige studenten
+Eerste jaars:
+- Heba ([heba.handouka@hva.nl](mailto:heba.handouka@hva.nl)) 
+
+Tweede jaars:
+- Kayleigh ([kayleigh.vdham04@gmail.com](mailto:kayleigh.vdham04@gmail.com))
+- Alia Taher ([linkedin](https://nl.linkedin.com/in/alia-taher-2834a7162), [Alia.taher022@gmail.com](mailto:Alia.taher022@gmail.com)) 
+- Maarten te Poele ([maarten.te.poele@hva.nl](mailto:maarten.te.poele@hva.nl)) 
+
+Jaarlaag nog onbekend:
+- Akiko Schermer ([akiko.schermer@hva.nl](mailto:akiko.schermer@hva.nl)) 
+- Emre Bahar ([emre.bahar@hva.nl](mailto:emre.bahar@hva.nl))
+
+#### Oude opdrachtgevers:
+- HvanA ([info@hvana.nl](mailto:info@hvana.nl))  
+- Buurtcampus ([buurtcampusnieuwwest@hva.nl](mailto:buurtcampusnieuwwest@hva.nl))
+- Charley Muhren ([c.j.muhren@hva.nl](mailto:c.j.muhren@hva.nl))
+- Zelfzorg aan Zee ([info@zelfzorgaanzee.com](mailto:info@zelfzorgaanzee.com), +31 6 168 180 13)
+- Cool Kunst en Cultuur ([info@coolkunstencultuur.nl](mailto:info@coolkunstencultuur.nl)) 
+- Vervoerregio Amsterdam (020-5273700)
+
+
+### Interview vragen:
+Studenten: 
+
+Intro vragen:
+1. Hoe oud ben je?
+2. In welk jaar zit je?
+3. Wat vind je tot nu toe van FDND?
+4. Waarom heb je FDND gekozen?
+
+Dashboard vragen:
+5. Wat vind je van het dashboard?
+6. Wat vind je er fijn aan?
+7. Wat vind je minder fijn?
+8. Zijn er functies die jij mist bij het dashboard?
+9. Wat vind jij het belangrijkst om op het dashboard te hebben?
+
+Etalage vragen:
+10. Mis je visuele ondersteuning?
+11. Wat zou je verwachten van een website waarop alle FDND-projecten worden gepresenteerd?
+12. Wat mis je momenteel bij het bekijken van FDND-projecten?
+13. Wat zou het eerste zijn waar je naar zoekt/kijkt op een etalage website (van FDND)?
+
+
+Opdrachtgevers:
+
+Intro vragen:
+1. Hoe heet u?
+2. Voor welk bedrijf werkt u?
+3. Heeft u eerder een project met FDND gedaan?
+4. Waarom zou u wel/niet een opdracht door FDND laten doen?
+
+Dashboard vragen:
+5. Bent u bekend met het dashboard van FDND?
+6. Wat was uw eerste indruk van het FDND dashboard?
+7. Had u moeite met het begrijpen van de dashboard?
+8. Wat begreep u precies niet?
+9. Wat vond u fijn aan de dashboard
+10. Waren er functies die u miste bij het dashboard?
+11. Was er iets anders dat u mist of graag had gezien op het dashboard?
+
+Etalage vragen:
+12. Mist u visuele ondersteuning?
+13. Wat zou u verwachten van een website waarop alle projecten worden gepresenteerd?
+14. Wat mist u momenteel bij het bekijken van projecten?
+15. Bekijkt u liever een afbeelding, een live website of een uitleg over het project?
+16. Wat vind u het belangrijkst(/interessants) om te zien op een website over de FDND projecten?
+
+
