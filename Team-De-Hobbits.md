@@ -1,4 +1,4 @@
-# Team Kijosaat
+# Team De Hobbits
 FDND Etalage | Buitenruimte B2
 
 ## Teamleden
