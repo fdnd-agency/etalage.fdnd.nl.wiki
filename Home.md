@@ -11,9 +11,9 @@
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
   - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-onderzoek)
-- [Team Kijosaat](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Kijosaat)
-  - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kijosaat-Debriefing)
-  - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-Onderzoek-Kijosaat)
-  - [Visueel Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Visueel-Onderzoek-Kijosaat)
+- [Team De Hobbits](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Hobbits)
+  - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debriefing-De-Hobbits)
+  - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-Onderzoek-De-Hobbits)
+  - [Visueel Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Visueel-Onderzoek-De-Hobbits)
 
 
