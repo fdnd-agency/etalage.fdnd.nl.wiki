@@ -155,7 +155,7 @@ In het artikel [Scroll-driven variable fonts] laat Carmen Ansio zien hoe letters
 
 Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoorbeeld een grote projecttitel. Animaties zijn voor onze opdracht echter **geen vereiste**. Leesbaarheid en toegankelijkheid blijven belangrijker. Aan ons de taak om hier een balans in te vinden.
 
-### Wat we hieruit meenemen
+### Wat we meenemen
 
 - **Open Sans behouden** als uitgangspunt, maar variëren met gewicht en breedte onderzoeken.
 - **Duidelijke hiërarchie** aanbrengen tussen projecttitels, beschrijvingen en aanvullende informatie.
@@ -170,6 +170,7 @@ Dit kan van interesse zijn voor het aantrekkelijk en dynamisch maken van bijvoor
 ## Toegankelijkheid
 <details>
 <summary>Toegankelijkheid</summary>
+
 ### Wat is toegankelijkheid?
 
 Digitale toegankelijkheid betekent dat een website voor zoveel mogelijk mensen bruikbaar is, ook voor mensen met een visuele, motorische, auditieve of cognitieve beperking. Hierbij is het ontwerp erg van belang, zoals kleur, grootte, plaatsing en de hiërarchie. Daarom is het belangrijk om hier vanaf het begin naar te kijken.
