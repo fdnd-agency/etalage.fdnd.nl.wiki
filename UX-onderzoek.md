@@ -375,7 +375,143 @@ Plak onderzoek hier
 # Responsive
 <details>
 <summary>Responsive</summary>
-Plak onderzoek hier
+
+## 1. Wat is Responsive Web Design?
+
+Responsive Web Design (RWD) is een manier van webdevelopment waarbij een website zich automatisch aanpast aan de grootte en oriëntatie van het scherm waarop deze wordt bekeken. Het is een aanpak om ervoor te zorgen dat een website goed werkt op verschillende apparaten, zoals smartphones, tablets en laptops.
+
+Responsive Web Design maakt gebruik van zogenaamde breakpoints. Dit zijn breedtes waarop de layout van de website verandert. Deze breakpoints zijn gebaseerd op de breedte van de browser of viewport, en niet per se op een specifiek apparaat.
+
+Bij Responsive Web Design wordt in principe dezelfde HTML-structuur gebruikt voor verschillende apparaten. Met behulp van CSS kan de presentatie van de website worden aangepast aan verschillende schermformaten. Hierdoor hoef je niet voor iedere schermgrootte een compleet nieuwe website te maken.
+
+Elementen kunnen bijvoorbeeld van positie veranderen wanneer de viewport groter of kleiner wordt. Een website kan op een desktop drie kolommen met artikelen naast elkaar tonen, terwijl deze op een mobiel scherm onder elkaar worden geplaatst in één kolom.
+
+## 2. Waarom is Responsive Design belangrijk?
+
+Steeds meer mensen gebruiken hun smartphone om websites te bezoeken. Daarom is het belangrijk dat een website niet alleen op een desktop goed werkt, maar ook op kleinere schermen. Gebruikers verwachten dat een website op verschillende apparaten prettig te gebruiken is.
+
+Daarnaast houdt Google rekening met de mobiele versie van websites bij het indexeren van zoekresultaten. Dit wordt ook wel mobile-first indexing genoemd. Dit maakt het belangrijk dat de mobiele versie van een website goed functioneert en dezelfde belangrijke informatie bevat als de desktopversie.
+
+Responsive Design kan ook worden gebruikt om bepaalde elementen op kleinere schermen anders weer te geven of te verbergen. Denk bijvoorbeeld aan een grote achtergrondafbeelding of aanvullende informatie die minder belangrijk is voor de gebruiker.
+
+Als ontwerper moet je daarom goed nadenken over welke content het belangrijkst is en hoe je deze het beste kunt presenteren op verschillende schermformaten. Het is belangrijk dat deze keuzes worden gemaakt op basis van de doelgroep, de behoeften van gebruikers en onderzoek.
+
+## 3. Voordelen van Responsive Web Design
+
+Responsive Web Design heeft verschillende voordelen. Omdat de website zich met behulp van CSS aanpast aan verschillende schermformaten, hoef je niet meerdere afzonderlijke versies van dezelfde website te ontwikkelen.
+
+Ook het onderhouden van de website wordt hierdoor eenvoudiger. Wanneer er iets aangepast moet worden, hoef je dit in principe maar op één plek te doen. Daarnaast is een responsive website flexibeler wanneer er nieuwe schermformaten of apparaten op de markt komen. De breakpoints en layout kunnen namelijk worden aangepast wanneer dat nodig is.
+
+Een ander voordeel is dat gebruikers dezelfde website en inhoud kunnen gebruiken, ongeacht het apparaat waarmee ze de website bezoeken.
+
+## 4. Uitdagingen bij Responsive Web Design
+
+Bij Responsive Web Design moeten elementen zich op verschillende manieren kunnen aanpassen. Daarom is het belangrijk dat het designteam en developmentteam goed samenwerken. Zo kunnen ze samen zorgen voor een consistente en prettige gebruikerservaring op verschillende schermformaten.
+
+Het gaat er niet alleen om dat alle elementen op het scherm passen. De website moet ook op ieder formaat logisch blijven werken en er goed uitzien. Een ontwerp kan bijvoorbeeld goed functioneren op een mobiel scherm, maar op een desktop juist onoverzichtelijk worden.
+
+Daarom is het belangrijk om een website op verschillende schermformaten te testen. Ook gebruikerstesten kunnen helpen om te ontdekken of de website op ieder formaat prettig te gebruiken is.
+
+### 4.1 Performance
+
+Performance kan ook een aandachtspunt zijn bij Responsive Web Design. Omdat in de basis dezelfde HTML-structuur wordt gebruikt voor verschillende apparaten, is het belangrijk om goed na te denken over welke bestanden en content worden geladen.
+
+Een mobiele gebruiker heeft bijvoorbeeld niet altijd een grote achtergrondafbeelding of andere zware bestanden nodig die vooral voor een desktopversie bedoeld zijn. Wanneer een website onnodig veel bestanden laadt, kan dit invloed hebben op de laadtijd en prestaties.
+
+Een mogelijke andere aanpak is Adaptive Design. Hierbij kan de website verschillende vooraf bepaalde layouts of versies aanbieden, afhankelijk van bijvoorbeeld de eigenschappen van het apparaat of de schermgrootte. Responsive Design past een layout flexibel aan, terwijl Adaptive Design vaker werkt met een aantal vooraf bepaalde varianten.
+
+Beide aanpakken hebben voor- en nadelen. Het belangrijkste is dat de website goed blijft functioneren en dat gebruikers op verschillende apparaten een prettige ervaring hebben.
+
+## 5. Responsive Web Design in Figma
+
+Ook tijdens het ontwerpproces kun je in Figma al rekening houden met Responsive Web Design. Figma heeft verschillende functies waarmee je flexibele layouts kunt maken. Hierdoor kun je ontwerpen makkelijker aanpassen aan verschillende schermformaten.
+
+### 5.1 Auto layout
+
+Auto layout is een handige functie in Figma waarmee je flexibele elementen kunt maken. Je kunt verschillende elementen in een frame plaatsen en bepalen hoe deze zich ten opzichte van elkaar gedragen.
+
+<img width="552" height="363" alt="autolayout_voorbeeld" src="https://github.com/user-attachments/assets/5129f9ba-0046-4994-9eb6-5cb7446bd713" />
+
+Wanneer je het frame groter of kleiner maakt, of wanneer je inhoud toevoegt of verwijdert, kunnen de elementen automatisch mee veranderen. Hierdoor hoef je niet steeds alle elementen handmatig te verplaatsen.
+
+Auto layout is bijvoorbeeld handig voor buttons, navigaties, lijsten, kaarten en andere onderdelen die zich moeten aanpassen aan de beschikbare ruimte.
+
+### 5.2 Hoe pas je Auto layout toe?
+
+1. Selecteer de elementen die je wilt combineren. Dit kunnen bijvoorbeeld tekstlagen, afbeeldingen, buttons of bestaande frames zijn.
+2. Voeg Auto layout toe via het rechterpaneel of gebruik de sneltoets `Shift + A`.
+3. Figma plaatst de geselecteerde elementen in een nieuw frame met Auto layout.
+
+Je kunt vervolgens de instellingen aanpassen om te bepalen hoe de elementen worden weergegeven.
+
+### 5.3 Hoe kun je Auto layout aanpassen?
+<img width="561" height="353" alt="auto_layoutmenu" src="https://github.com/user-attachments/assets/08c06b1e-feed-4564-b9ec-8d58197fa8b8" />
+
+Binnen Auto layout zijn verschillende instellingen beschikbaar waarmee je de indeling en het gedrag van elementen kunt bepalen.
+
+- **Direction / Flow:** Hiermee bepaal je hoe elementen worden gerangschikt. Je kunt bijvoorbeeld kiezen voor een horizontale of verticale indeling.
+- **Padding:** Hiermee bepaal je hoeveel ruimte er tussen de rand van het frame en de inhoud zit. Bij een button bepaalt dit bijvoorbeeld hoeveel ruimte er rondom de tekst zit.
+- **Spacing between items / Gap:** Hiermee bepaal je hoeveel ruimte er tussen de verschillende elementen zit. Dit is bijvoorbeeld handig bij een lijst met buttons of kaarten.
+- **Alignment:** Hiermee bepaal je hoe elementen binnen het frame worden uitgelijnd, bijvoorbeeld links, rechts of in het midden.
+- **Resizing:** Hiermee bepaal je hoe groot elementen worden en hoe ze reageren op veranderingen in de beschikbare ruimte.
+
+Bij Resizing zijn onder andere drie instellingen belangrijk:
+
+- **Hug contents:** Het frame past zich aan de grootte van de inhoud aan.
+- **Fill container:** Het element vult de beschikbare ruimte binnen het bovenliggende frame.
+- **Fixed:** Het element behoudt een vaste breedte of hoogte.
+
+Met deze instellingen kun je ervoor zorgen dat elementen zich op een logische manier aanpassen wanneer de beschikbare ruimte verandert.
+
+### 5.4 Elementen toevoegen en aanpassen
+
+Nadat je Auto layout hebt toegepast, kun je eenvoudig elementen toevoegen, aanpassen of verwijderen. De overige elementen worden automatisch opnieuw uitgelijnd op basis van de ingestelde ruimte en indeling.
+
+Stel dat je een button hebt gemaakt met Auto layout. Wanneer je later een extra button wilt toevoegen, kun je deze dupliceren en toevoegen aan het frame. De buttons worden vervolgens automatisch op de juiste manier gerangschikt.
+
+Dit maakt het makkelijker om consistente onderdelen te ontwerpen en later aan te passen.
+
+### 5.5 Variabelen
+
+Naast Auto layout kun je in Figma ook gebruikmaken van variabelen. Variabelen zijn herbruikbare waarden die je kunt koppelen aan eigenschappen van elementen, zoals kleuren, afmetingen, spacing en tekstgroottes.
+
+Dit is handig wanneer je voor verschillende schermformaten ontwerpt. Je kunt bijvoorbeeld een variabele gebruiken voor de grootte van een koptekst. Op desktop kan deze waarde 70px zijn, terwijl je voor tablet en mobiel een kleinere waarde gebruikt.
+
+Met modes kun je verschillende waarden instellen binnen dezelfde variabele. Zo kun je bijvoorbeeld een desktop-, tablet- en mobiele variant maken. Wanneer je de juiste mode toepast, worden de gekoppelde waarden aangepast.
+
+Variabelen helpen dus om je ontwerp overzichtelijk en consistent te houden. Je hoeft waarden niet steeds handmatig aan te passen en kunt wijzigingen makkelijker op meerdere plekken doorvoeren.
+
+## 6. Grid layouts
+
+Grid layouts zijn handig om elementen in een vaste structuur te plaatsen. Je kunt hiermee werken met meerdere rijen en kolommen, waardoor je bijvoorbeeld kaarten, afbeeldingen of andere content overzichtelijk kunt verdelen.
+
+In Figma kun je Grid gebruiken als onderdeel van Auto layout. Je kunt zelf bepalen hoeveel rijen en kolommen je gebruikt en hoeveel ruimte er tussen de verschillende onderdelen zit.
+
+<img width="340" height="auto" alt="grids_cheatsheet" src="https://github.com/user-attachments/assets/bce7d005-266f-486e-97ef-87403dd23368" />
+
+Een grid is vooral handig wanneer je meerdere elementen gelijkmatig wilt verdelen. Denk bijvoorbeeld aan een overzichtspagina met projectkaarten. Door een grid te gebruiken, kun je ervoor zorgen dat de kaarten netjes naast en onder elkaar worden geplaatst.
+
+Wanneer de beschikbare ruimte verandert, kan de indeling worden aangepast zodat de elementen op een andere manier worden verdeeld.
+
+## 7. Toepassing op de FDND-website
+
+Voor de FDND-etalagewebsite is Responsive Web Design belangrijk, omdat bezoekers de website via verschillende apparaten kunnen bekijken. De website moet daarom niet alleen op desktop goed werken, maar ook op tablets en smartphones.
+
+Tijdens het ontwerpen in Figma kan ik gebruikmaken van Auto layout om flexibele onderdelen te maken. Denk hierbij aan navigatie, buttons, projectkaarten en tekstblokken. Door daarnaast met variabelen en grids te werken, kan ik de verschillende schermformaten overzichtelijk en consistent uitwerken.
+
+Ook is het belangrijk om per schermformaat na te denken over de indeling en prioriteit van de content. Op een kleiner scherm kan het bijvoorbeeld nodig zijn om projectkaarten onder elkaar te plaatsen of bepaalde onderdelen anders weer te geven.
+
+Het doel is om ervoor te zorgen dat de website op ieder schermformaat toegankelijk, overzichtelijk en prettig te gebruiken blijft.
+
+## Bronnen
+- Ardena. (2024, 13 november). *Responsive design in Figma – The ultimate guide*. divRIOTS. https://divriots.com/blog/responsive-design-in-figma-the-ultimate-guide/
+- Figma. (z.d.). *Guide to auto layout in Figma*. Figma Help Center. https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma
+- Figma. (z.d.). *Overview of variables, collections, and modes*. Figma Help Center. https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes
+- Figma. (z.d.). *Use the grid auto layout flow*. Figma Help Center. https://help.figma.com/hc/en-us/articles/31289469907863-Use-the-grid-auto-layout-flow
+- Frontend Highlights. (2025, 9 februari). *Responsive web design: Principles and best practices*. Medium. https://medium.com/@ignatovich.dm/responsive-web-design-principles-and-best-practices-5370d8ce1c1d
+- MDN contributors. (2026, 30 november). *Responsive web design*. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design
+- Schade, A. (2014, 4 mei). *Responsive web design (RWD) and user experience*. Nielsen Norman Group. https://www.nngroup.com/articles/responsive-web-design-definition/
+
 </details>
 
 # Doelgroep
