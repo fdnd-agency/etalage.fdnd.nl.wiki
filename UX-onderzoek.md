@@ -381,20 +381,29 @@ Plak onderzoek hier
 # Doelgroep
 <details>
 <summary>Doelgroep</summary>
-
-<img width="553" height="387" alt="BS Collega" src="https://github.com/user-attachments/assets/9167d67b-df26-4c82-9bf0-9a1e68bf6e67" />
-<img width="553" height="387" alt="BS FDND Student" src="https://github.com/user-attachments/assets/82316ea4-d2a8-411b-995f-85a942e4e639" />
-<img width="553" height="387" alt="BS Opdrachtgever" src="https://github.com/user-attachments/assets/e587c3dc-bd23-4f06-b8f9-8ab9dbbf3542" />
-<img width="553" height="387" alt="BS Potentieel Student" src="https://github.com/user-attachments/assets/b73a8697-ba62-41a6-ba23-ef7cfcc2588b" />
+</details>
+<details>
+<summary>Persona</summary>
 <img width="553" height="1507" alt="Persona Collega" src="https://github.com/user-attachments/assets/835eda55-4b2f-4455-bdfe-980c9ad0508c" />
 <img width="553" height="1505" alt="Persona FDND Student" src="https://github.com/user-attachments/assets/0876b112-11bf-42a5-8ee7-a12f8349e29e" />
 <img width="553" height="1503" alt="Persona Opdrachtgever" src="https://github.com/user-attachments/assets/46d35c6c-ab95-4c84-9120-0567ce741a7c" />
 <img width="553" height="1505" alt="Persona Potentieel Student" src="https://github.com/user-attachments/assets/beade1ce-96f1-453e-968b-21c39150eb1b" />
+</details>
+
+<details>
+<summary>User journey maps</summary>
 <img width="2386" height="1722" alt="User journey map Collega" src="https://github.com/user-attachments/assets/d9dbb918-f5da-4881-88aa-695de88a74ac" />
 <img width="2386" height="1722" alt="User journey map FDND Student" src="https://github.com/user-attachments/assets/014ed8c7-9959-4078-8607-feeb3fc3136e" />
 <img width="2386" height="1722" alt="User journey map Opdrachtgever" src="https://github.com/user-attachments/assets/58bbc44e-883d-47e5-9155-17676c113d59" />
 <img width="2386" height="1722" alt="User journey map potentieel Student" src="https://github.com/user-attachments/assets/c0dfaed8-8741-4b55-b65a-e2955f147630" />
+</details>
 
+<details>
+<summary>Behavioural Statements</summary>
+<img width="553" height="387" alt="BS Collega" src="https://github.com/user-attachments/assets/9167d67b-df26-4c82-9bf0-9a1e68bf6e67" />
+<img width="553" height="387" alt="BS FDND Student" src="https://github.com/user-attachments/assets/82316ea4-d2a8-411b-995f-85a942e4e639" />
+<img width="553" height="387" alt="BS Opdrachtgever" src="https://github.com/user-attachments/assets/e587c3dc-bd23-4f06-b8f9-8ab9dbbf3542" />
+<img width="553" height="387" alt="BS Potentieel Student" src="https://github.com/user-attachments/assets/b73a8697-ba62-41a6-ba23-ef7cfcc2588b" />
 </details>
 
 # Portofolio/case studies
