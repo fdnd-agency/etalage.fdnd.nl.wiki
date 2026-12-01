@@ -259,6 +259,41 @@ Toegankelijkheid hoeft onze ontwerpvrijheid niet te beperken. Het geeft vooral d
 
 </details>
 
+## Inspiratie Projectpagina's
+<details>
+<summary>Inspiratie</summary>
+
+Als laatste onderzoek voor nu hebben we gekeken naar bestaande projectpagina's en of we daar inspiratie uit kunnen halen. Hiervoor hebben we onder andere op [Awwwards](https://www.awwwards.com/) gezocht naar websites die hun projecten op een opvallende manier laten zien. We hebben de sites op desktop en mobiel bekeken.
+
+| Voorbeeld | Wat het doet | Wat valt op |
+|---|---|---|
+| [Studio Loum](https://www.studioloum.com/) | Oneindig raster met projecten waar je doorheen sleept. | **Goed:** de projecten staan echt centraal en het voelt speels. **Minder:** het is zwaar voor de browser en je hebt geen direct overzicht meer van alle projecten door het oneindige raster met herhalende projecten. |
+| [FFForum](https://ffforum.site/projects) | Projectkaarten. Bij hover verschijnt een stapel beelden en verandert de titel in een korte beschrijving. | **Goed:** rustig en helder, op desktop en mobiel. |
+| [Microdose](https://microdose.studio/) | Automatisch draaiende carrousel met projecten, waar je ook zelf doorheen kunt scrollen. | **Goed:** zonder moeite word je meegenomen. |
+| [Oxnod](https://oxnod.webflow.io/) | Dienstenkaarten met titel, korte tekst en tags schuiven in beeld tijdens het scrollen. Projecten scrollen over elkaar als een stack. | **Goed:** elke kaart heeft dezelfde vaste info (dienst, sector, datum) en er is een pauzeknop voor de video. |
+| [Bratiiev](https://www.bratiiev.com/work) | Items verschijnen en verdwijnen. Bij hover blijft een item staan, worden details uitgetypt en scrollt het beeld automatisch. | **Goed:** speels en verfrissend. De detailpagina's volgen *challenge, decisions, outcome*, en op mobiel staat het beeld er altijd bij. **Minder:** laadanimaties kunnen lang aanvoelen. |
+| [MABA](https://estudiomaba.com/sector-eng/wine-spirits/) | Projecten bewegen horizontaal als flessen op een plank. Je kunt uitzoomen tot alle projecten in beeld zijn. | **Goed:** uitzoomen geeft snel overzicht, en je kunt filteren op sector. **Minder:** op mobiel werkt het uitzoomen minder goed. |
+| [Griflan Labs](https://labs.griflan.com/projects/techspeed) | Projecten scrollen automatisch over een bol. Als je klikt, groeit een project uit naar de detailpagina. | **Goed:** mooie overgang, en elk project heeft een kort verhaal, quote en diensten. **Minder:** kan zwaar zijn voor de browser. |
+| [Robin Noguier](https://robin-noguier.com/) | Projecten staan diagonaal met verticale scroll. Bij elk project is er een video die door de website van het project gaat. | **Goed:** op mobiel één project per scherm, met grote titel, duidelijke knop en horizontale scroll. |
+| [Decoded Advertising](https://decodedadvertising.com/work) | Titel en afbeeldingen blijven staan terwijl je door projecten scrollt. Op de detailpagina kun je naar het volgende project. | **Goed:** handige "volgend project"-knop. |
+| [The Shift](https://theshift.tokyo/en/project/) | Diagonale projectlijst. De titel verschijnt bij hover. | **Goed:** dynamisch, met een mooie scroll door de projectafbeeldingen. |
+| [Fils de Graphiste](https://www.filsdegraphiste.fr/projects) | Projecten als mapjes die bij hover openklappen met een beeld. | **Goed:** compact overzicht met grote, duidelijke titels. **Minder:** op mobiel valt het beeld weg zonder hover. |
+| [Chris Williams](https://www.chriswilliamsart.com/) | Oneindige galerij met allerlei werken waar je doorheen kunt scrollen en slepen. | **Goed:** je kunt wisselen naar een overzichtelijke lijst, en op mobiel is het een doorlopende scroll. **Minder:** in het vrije veld raak je snel het overzicht kwijt. |
+
+<img width="500" alt="ffforum" src="https://github.com/user-attachments/assets/1230366c-6130-4081-8221-70839c648c2c" /><img width="500" alt="griflanlabs" src="https://github.com/user-attachments/assets/1ce1a03f-44bb-4a04-8803-9b2d04cff917" />
+
+
+### Wat we meenemen
+
+- **Vaste info per project** tonen, zoals opdrachtgever, team en jaar.
+- **Detailpagina als verhaal opbouwen**: uitdaging, keuzes en resultaat.
+- **Hover niet als enige manier** gebruiken, omdat die info op mobiel weg kan vallen.
+- **Een rustige lijstweergave als alternatief** onderzoeken naast een speelsere weergave.
+- **Opvallend, maar niet ten koste van toegankelijkheid**: leesbare tekst, goede alt-teksten en geen site die alleen werkt met zware techniek.
+
+</details>
+
+
 ## Bronnen
 ### Typografie
 - FDND *Typografie in Web Design* Workshop/powerpoint
