@@ -381,7 +381,14 @@ Plak onderzoek hier
 # Doelgroep
 <details>
 <summary>Doelgroep</summary>
+
 </details>
+
+<details>
+<summary>FDND enquête uitkomsten</summary>
+
+</details>
+
 <details>
 <summary>Persona</summary>
 <img width="276.5" height="753.5" alt="Persona Collega" src="https://github.com/user-attachments/assets/835eda55-4b2f-4455-bdfe-980c9ad0508c" />
