@@ -293,6 +293,13 @@ Als laatste onderzoek voor nu hebben we gekeken naar bestaande projectpagina's e
 
 </details>
 
+## Moodboard
+<details>
+<summary>Moodboard</summary>
+
+<img width="1000" alt="Moodboard sprint 1" src="https://github.com/user-attachments/assets/9eb3bb9e-9c3d-4e9c-b295-7bc037319700" />
+
+</details>
 
 ## Bronnen
 ### Typografie
