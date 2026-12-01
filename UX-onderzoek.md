@@ -384,18 +384,18 @@ Plak onderzoek hier
 </details>
 <details>
 <summary>Persona</summary>
-<img width="276" height="753" alt="Persona Collega" src="https://github.com/user-attachments/assets/835eda55-4b2f-4455-bdfe-980c9ad0508c" />
-<img width="276" height="753" alt="Persona FDND Student" src="https://github.com/user-attachments/assets/0876b112-11bf-42a5-8ee7-a12f8349e29e" />
-<img width="276" height="753" alt="Persona Opdrachtgever" src="https://github.com/user-attachments/assets/46d35c6c-ab95-4c84-9120-0567ce741a7c" />
-<img width="276" height="753" alt="Persona Potentieel Student" src="https://github.com/user-attachments/assets/beade1ce-96f1-453e-968b-21c39150eb1b" />
+<img width="276.5" height="753.5" alt="Persona Collega" src="https://github.com/user-attachments/assets/835eda55-4b2f-4455-bdfe-980c9ad0508c" />
+<img width="276.5" height="753.5" alt="Persona FDND Student" src="https://github.com/user-attachments/assets/0876b112-11bf-42a5-8ee7-a12f8349e29e" />
+<img width="276.5" height="753.5" alt="Persona Opdrachtgever" src="https://github.com/user-attachments/assets/46d35c6c-ab95-4c84-9120-0567ce741a7c" />
+<img width="276.5" height="753.5" alt="Persona Potentieel Student" src="https://github.com/user-attachments/assets/beade1ce-96f1-453e-968b-21c39150eb1b" />
 </details>
 
 <details>
 <summary>User journey maps</summary>
-<img width="1193" height="861" alt="User journey map Collega" src="https://github.com/user-attachments/assets/d9dbb918-f5da-4881-88aa-695de88a74ac" />
-<img width="1193" height="861" alt="User journey map FDND Student" src="https://github.com/user-attachments/assets/014ed8c7-9959-4078-8607-feeb3fc3136e" />
-<img width="1193" height="861" alt="User journey map Opdrachtgever" src="https://github.com/user-attachments/assets/58bbc44e-883d-47e5-9155-17676c113d59" />
-<img width="1193" height="861" alt="User journey map potentieel Student" src="https://github.com/user-attachments/assets/c0dfaed8-8741-4b55-b65a-e2955f147630" />
+<img width="596.5" height="430.5" alt="User journey map Collega" src="https://github.com/user-attachments/assets/d9dbb918-f5da-4881-88aa-695de88a74ac" />
+<img width="596.5" height="430.5" alt="User journey map FDND Student" src="https://github.com/user-attachments/assets/014ed8c7-9959-4078-8607-feeb3fc3136e" />
+<img width="596.5" height="430.5" alt="User journey map Opdrachtgever" src="https://github.com/user-attachments/assets/58bbc44e-883d-47e5-9155-17676c113d59" />
+<img width="596.5" height="430.5" alt="User journey map potentieel Student" src="https://github.com/user-attachments/assets/c0dfaed8-8741-4b55-b65a-e2955f147630" />
 </details>
 
 <details>
