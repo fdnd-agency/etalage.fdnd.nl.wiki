@@ -13,7 +13,7 @@ Luchtkwaliteit is een onderwerp met directe maatschappelijke betekenis. Bezoeker
 ## Design challenge
 Ontwerp en ontwikkel een tweede release van africanair.org die luchtkwaliteitsmetingen voor verschillende steden in Afrika toegankelijk, begrijpelijk en betrouwbaar presenteert.
 
-## Tijdlijn / projectfases
+## Projectfases
 
 ### Fase 1: Semester 1 - 2025 
 
