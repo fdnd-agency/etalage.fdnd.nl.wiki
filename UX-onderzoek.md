@@ -630,6 +630,74 @@ Het doel is om ervoor te zorgen dat de website op ieder schermformaat toegankeli
 
 <details>
 <summary>FDND enquête uitkomsten</summary>
+## Hoe beoordelen opdrachtgevers een agency?
+
+Opdrachtgevers zitten meestal al in een vergevorderd stadium: ze weten voor welk project ze een agency willen inzetten. Ze beoordelen een agency op portfolio, case studies, visie en de samenwerking zelf.
+
+### Portfolio en case studies
+
+Opdrachtgevers kijken eerst of er bekende bedrijven in het portfolio staan en gaan daarna naar de case studies. Daar zoeken ze:
+
+- **Herkenbare informatie:** het probleem, de opdrachtgever en hoe de site functioneerde bij de launch. Het werk moet aansluiten op hun eigen bedrijf. (Ohanians, 2026)
+- **Werk dat lijkt op hun vraag:** het gaat niet per se om dezelfde branche, maar om hetzelfde type werk. (Rollins, 2026)
+- **Het proces, niet alleen de resultaten:** opdrachtgevers zijn kritisch op indrukwekkende cijfers zonder context, zoals de looptijd, het budget en wat er eerst mis was. (Ohanians, 2026; Rollins, 2026)
+- **Bewijs van een vloeiende samenwerking.** (Ohanians, 2026)
+- **Een patroon in het soort cases:** de meest voorkomende cases laten zien waar de expertise van de agency ligt. (Ohanians, 2026)
+- **Focus:** een agency die zegt alles even goed te kunnen, wordt als minder geloofwaardig gezien. Specialisten winnen het vaak van generalisten. (Rollins, 2026)
+- **Ervaring:** hoe lang de agency al bestaat. Rollins noemt drie jaar of langer, omdat starten als agency makkelijk is en wie langer bestaat het al eens heeft uitgezocht. (Ohanians, 2026; Rollins, 2026)
+- **Verifieerbare referenties:** opdrachtgevers willen kunnen praten met huidige klanten, niet alleen met uitgekozen successen van jaren geleden. (Ohanians, 2026; Rollins, 2026)
+
+### Professionaliteit en vakmanschap
+
+Opdrachtgevers letten ook op de agency zelf:
+
+- **De eigen uitstraling:** is de eigen website duidelijk en werkt hij goed? Reageert de agency binnen een of twee werkdagen? Zijn de e-mails helder? Dit zegt volgens Rollins veel over hoe ze met jouw project omgaan. (Rollins, 2026)
+- **Eigen uitvoering:** een agency moet kernwerk zelf kunnen uitvoeren en niet alles uitbesteden. Technische vragen horen ze zonder omwegen te kunnen beantwoorden. (Rollins, 2026)
+
+### Visie
+
+Daarna kijkt de opdrachtgever naar de visie van de agency. Past die bij de normen en waarden van de opdrachtgever? Laat de agency ook zien wat ze vindt en denkt, of blijft ze zakelijk en professioneel? (Ohanians, 2026)
+
+### Samenwerking en afspraken
+
+Naast het werk beoordelen opdrachtgevers ook hoe de samenwerking eruit gaat zien:
+
+- **Begrip van het bedrijf:** een goede agency stelt vragen over het bedrijf zelf, zoals doelen, wat er al is geprobeerd en welk probleem echt opgelost moet worden. Ze pitcht niet voordat ze de context kent. (Rollins, 2026)
+- **Eerlijkheid:** een goede agency zegt wat wel en niet haalbaar is binnen budget en tijd en durft aannames te bevragen. Een agency die op alles "ja" zegt, is een waarschuwingssignaal. (Rollins, 2026)
+- **Vaste contactpersoon:** opdrachtgevers willen weten met wie ze dagelijks werken, en of ze na de pitch niet worden doorgeschoven naar junioren. (Rollins, 2026)
+- **Duidelijke afspraken:** scope, wat is inbegrepen, kosten, eigendom van accounts en data, en hoe je kunt opzeggen (Rollins noemt 30 tot 60 dagen opzegtermijn). (Rollins, 2026)
+
+### Druk bij de keuze
+
+Een agency kiezen is stressvol. Het kost tijd en veel geld, en de verkeerde keuze kan nog duurder uitpakken. Een agency kan er op papier goed uitzien en in de praktijk toch tegenvallen. (Ohanians, 2026)
+
+Rollins zegt dat het niet draait om de "beste" agency, maar om de agency die past bij het bedrijf, het budget en de doelen. Twee of meer rode vlaggen in verschillende onderdelen zijn volgens hem een reden om verder te zoeken. (Rollins, 2026)
+
+### De eerste 10 seconden
+
+Eyetracking-studies laten zien dat bezoekers binnen de eerste 10 seconden beslissen of ze op de pagina blijven. Ze lezen de hero en vormen direct een oordeel. Ze zoeken één ding: *doet deze agency wat ik nodig heb?* Een zin als "we build beautiful digital experiences" is daarvoor te vaag.
+
+### Wat opdrachtgevers van een studententeam verwachten
+
+Dit komt uit een andere context, namelijk het Maatschappelijk Project van de opleiding Psychologie aan de Radboud Universiteit. Omdat Nicha voor echte opdrachtgevers werkt, zijn deze punten wel bruikbaar:
+
+- **Concreet resultaat:** de opdrachtgever krijgt 3 adviezen en een uitgebreid verslag. (Radboud Universiteit, 2026)
+- **Duidelijke afbakening:** er staat expliciet wat studenten wel en niet doen. Ze doen onderzoek en geven advies, maar voeren geen grootschalige enquêtes uit en implementeren niets. (Radboud Universiteit, 2026)
+- **Beperkte tijdsinvestering voor de opdrachtgever:** gemiddeld 8 uur over de hele periode en minstens 3 fysieke contactmomenten (kennismaking, tussentijdse evaluatie en eindpresentatie). (Radboud Universiteit, 2026)
+- **Begeleiding door de opleiding:** de school begeleidt, de opdrachtgever hoeft dat niet zelf te doen. Deelname is gratis. (Radboud Universiteit, 2026)
+- **Een concreet vraagstuk:** de opdrachtgever levert een duidelijk vraagstuk en geeft toegang tot informatie of mensen. Bij een vaag idee helpt de coördinator het uit te werken. (Radboud Universiteit, 2026)
+- **Talent:** de opdrachtgever maakt kennis met potentiële werknemers. (Radboud Universiteit, 2026)
+
+### Bronnen
+
+- Ohanians (2026). *(titel en link toevoegen)*
+- Radboud Universiteit (2026). *Maatschappelijk project: Laat jong psychologie talent werken aan jouw vraagstuk.* Opleiding Psychologie, Faculteit der Sociale Wetenschappen.
+- Rollins, B. (2026, 27 januari). *How to Choose a Digital Marketing Agency.* Practical Marketing / Pangea Marketing.
+
+</details>
+
+<details>
+<summary>FDND enquête uitkomsten</summary>
 
 </details>
 
