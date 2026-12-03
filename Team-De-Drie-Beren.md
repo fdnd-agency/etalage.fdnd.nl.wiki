@@ -6,7 +6,7 @@ Losse componenten maken in figma
 Elk bestand met datum en onze namen noteren
 Conclusie en wat we van het onderzoek gaan gebruiken bij elk ux stukje
 
-##Rolverdeling traject
+## Rolverdeling traject
 | Rol | Sprint 1 en 2 | Sprint 3 | Sprint 4 |
 |---|---|---|---|
 | Scrum master | Nicha | Joanne | Joanne |
