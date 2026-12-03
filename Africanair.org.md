@@ -63,7 +63,14 @@ Opleiding: FDND
 ...
 
 #### Resultaten
-Studenten van FDND implementeren het nieuwe design in de frontend van het prototype
+Studenten van FDND implementeren het nieuwe design in de frontend van het prototype.
+
+**Screenshots van het prototype**  
+<img width="1282" height="920" alt="Fase-3-Africanair desktop lightmode" src="https://github.com/user-attachments/assets/e8ad1ffe-b8a9-4d70-8997-c4963faee2e1" />
+<img width="1760" height="3824" alt="Fase-3-Africanair mobile lightmode" src="https://github.com/user-attachments/assets/50709396-b041-430f-99c0-db741b973b58" />
+<img width="1760" height="3824" alt="Fase-3-Africanair mobile darkmode" src="https://github.com/user-attachments/assets/ef924529-3d17-4718-8fcf-45f31d7c9349" />
+<img width="1284" height="921" alt="Fase-3-Africanair desktop darkmode" src="https://github.com/user-attachments/assets/f6f0d261-e447-4078-a856-57901e0d7715" />
+
 
 #####
 Techstack: SvelteKit / Directus
