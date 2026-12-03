@@ -10,10 +10,10 @@
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
-  - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-onderzoek)
+  - [UX Voor-onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-onderzoek)
+ - [Concept](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Concept-De-Drie-Beren)
 - [Team De Hobbits](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Hobbits)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debriefing-De-Hobbits)
   - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-Onderzoek-De-Hobbits)
   - [Visueel Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Visueel-Onderzoek-De-Hobbits)
-
 
