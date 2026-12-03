@@ -1,10 +1,10 @@
 #
 ## Overdraagbaarheid regels
-Onderbouw keuzes grondig
-SMART toepassen waar nodig (producteisen)
-Losse componenten maken in figma
-Elk bestand met datum en onze namen noteren
-Conclusie en wat we van het onderzoek gaan gebruiken bij elk ux stukje
+* Onderbouw keuzes grondig
+* SMART toepassen waar nodig (producteisen)
+* Losse componenten maken in figma
+* Elk bestand met datum en onze namen noteren
+* Conclusie en wat we van het onderzoek gaan gebruiken bij elk ux stukje
 
 ## Rolverdeling traject
 | Rol | Sprint 1 en 2 | Sprint 3 | Sprint 4 |
