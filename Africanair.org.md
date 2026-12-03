@@ -29,8 +29,8 @@ Opleiding: CMD
 #### Resultaten
 Een team van CMD studenten heeft een eerste protoype en gebouwd.
 
-<img width="462" height="938" alt="Fase-1-Africanair-mobile" src="https://github.com/user-attachments/assets/08723961-1369-4f85-950c-cf029bb268d1" />
-<img width="1570" height="935" alt="Fase-1-Africanair-desktop" src="https://github.com/user-attachments/assets/e26b4805-767a-417d-b4e9-671cb9222680" />
+<img width="400" alt="Fase-1-Africanair-mobile" src="https://github.com/user-attachments/assets/08723961-1369-4f85-950c-cf029bb268d1" />
+<img width="800" alt="Fase-1-Africanair-desktop" src="https://github.com/user-attachments/assets/e26b4805-767a-417d-b4e9-671cb9222680" />
 
 
 #####
