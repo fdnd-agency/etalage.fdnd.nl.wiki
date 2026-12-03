@@ -370,13 +370,13 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 <details>
 <summary>Compositie</summary>
 
-# Compositie
+## Compositie
 
 Different arrangements create different emotional responses. In web design we create the composition with images, text, buttons and graphic elements.
 
 ---
 
-## 1. Visual Flow
+### 1. Visual Flow
 
 Create flow through a combination of:
 
@@ -390,7 +390,7 @@ You can achieve visual hierarchy in different ways:
 - Colour / contrast
 - Animation
 
-### Visual weight
+#### Visual weight
 
 How strongly an element in a composition attracts the viewer's eye and how "heavy" the element feels relative to its surroundings. This creates relationships, structure and hierarchy.
 
@@ -399,13 +399,13 @@ How strongly an element in a composition attracts the viewer's eye and how "heav
 
 ---
 
-## 2. Visual direction
+### 2. Visual direction
 
 Visual direction is aesthetic and guides where a viewer's eyes move across a composition.
 
 Reading patterns on text-heavy or text-light pages often use **F** or **Z** paths.
 
-### Gutenberg diagram
+#### Gutenberg diagram
 
 - General eye (reading) pattern: top-left to bottom-right.
 - Less attention goes to the "fallow areas".
@@ -415,7 +415,7 @@ Reading patterns on text-heavy or text-light pages often use **F** or **Z** path
 
 ---
 
-## 3. Layout and spacing
+### 3. Layout and spacing
 
 Simplify and declutter:
 
@@ -428,13 +428,13 @@ Simplify and declutter:
 
 ---
 
-## 4. Grids
+### 4. Grids
 
-### The rule of thirds
+#### The rule of thirds
 
 To make a layout more balanced and visually engaging, you can divide the layout into a grid of 3x3.
 
-### Compositional centre
+#### Compositional centre
 
 When an element is placed in the centre, the viewer's attention goes straight to it. This is often used on the home page. Divide the grid into four equal rectangles.
 
@@ -447,7 +447,7 @@ This is also a useful grid for symmetrical compositions, where both sides mirror
 
 ---
 
-## 5. De Gestalt-principes
+### 5. De Gestalt-principes
 
 Guidelines for how our brains make sense of what we see. You can use the Gestalt principles to group and organise elements on your webpage, to make the page concise, accessible and easy to comprehend for the user.
 
@@ -463,7 +463,7 @@ Guidelines for how our brains make sense of what we see. You can use the Gestalt
 
 ---
 
-## 6. Hoe gaan we dit toepassen?
+### 6. Hoe gaan we dit toepassen?
 
 Voor het maken van een website voor FDND gaan we verschillende principes van compositie gebruiken om de website overzichtelijk te houden.
 
@@ -473,7 +473,7 @@ Voor het maken van een website voor FDND gaan we verschillende principes van com
 
 ---
 
-## 7. Bronnen
+### 7. Bronnen
 
 - *Composition Types, Rules & Techniques in Web design.* (z.d.). Tilda.Education. <https://tilda.education/en/composition-rules-basics>
 - *Gestalt Principles.* (z.d.). Gestalt Principles | Interactive Guide to Design Psychology. <https://www.gestaltprinciples.com/>
