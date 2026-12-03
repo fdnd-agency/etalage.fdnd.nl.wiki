@@ -454,12 +454,12 @@ Guidelines for how our brains make sense of what we see. You can use the Gestalt
 1. **Similarity**: elements that look alike are perceived as related (grouping).
 2. **Continuity**: paths.
 3. **Proximity**: objects close together are perceived as related (grouping).
-   - **Figure-ground**: focal point and background, to make important elements stand out.
-4. **Common fate**: elements moving together are perceived as a group.
-5. **Closure**: gaps are filled in to create shapes.
-6. **Symmetry & order**: symmetrical elements are perceived as belonging together (cohesion and grouping).
-7. **Prägnanz (simplicity)**: we prefer simple elements and forms, because they are easy to comprehend.
-8. **Common region**: elements with a shared boundary or background are perceived as related (grouping).
+4. **Figure-ground**: focal point and background, to make important elements stand out.
+5. **Common fate**: elements moving together are perceived as a group.
+6. **Closure**: gaps are filled in to create shapes.
+7. **Symmetry & order**: symmetrical elements are perceived as belonging together (cohesion and grouping).
+8. **Prägnanz (simplicity)**: we prefer simple elements and forms, because they are easy to comprehend.
+9. **Common region**: elements with a shared boundary or background are perceived as related (grouping).
 
 ---
 
