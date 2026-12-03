@@ -1,4 +1,4 @@
-# Eisen FDND Etalage (MoSCoW)
+# Programma van Eisen (MoSCoW)
 
 | MoSCoW | Categorie | Eis |
 |---|---|---|
