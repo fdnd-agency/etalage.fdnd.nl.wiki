@@ -52,11 +52,16 @@ Opleiding: FDND
 #### Resultaten
 Een multidisciplinair team met studenten van FDND, SD & CMD hebben het prototype omgebouwd naar een nieuwe techstack en een redesign gemaakt.
 
+Techstack: SvelteKit / Directus  
+
 **Screenshots van het figma ontwerp** 
 
+<img width="800" alt="Fase-2-Africanair-figma-lightmode" src="https://github.com/user-attachments/assets/9e8e96c7-2e44-4bba-9744-03b8643210da" />
 
-#####
-Techstack: SvelteKit / Directus
+<img width="800" alt="Fase-2-Africanair-figma-darkmode" src="https://github.com/user-attachments/assets/84168587-7761-477f-8358-48c304587f8d" />
+
+
+
 
 ### Fase 3: Semester 3 - 2026 
 
