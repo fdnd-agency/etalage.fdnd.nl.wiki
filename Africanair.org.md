@@ -29,6 +29,8 @@ Opleiding: CMD
 #### Resultaten
 Een team van CMD studenten heeft een eerste protoype en gebouwd.
 
+**Screenshots van het prototype in de browser**
+
 <img width="400" alt="Fase-1-Africanair-mobile" src="https://github.com/user-attachments/assets/08723961-1369-4f85-950c-cf029bb268d1" />
 <img width="800" alt="Fase-1-Africanair-desktop" src="https://github.com/user-attachments/assets/e26b4805-767a-417d-b4e9-671cb9222680" />
 
@@ -48,7 +50,10 @@ Opleiding: FDND
 ...
 
 #### Resultaten
-Een multidisciplinair team met studenten van FDND, SD & CMD hebben het prototype omgebouwd naar een nieuwe techstack en een redesign gemaakt. 
+Een multidisciplinair team met studenten van FDND, SD & CMD hebben het prototype omgebouwd naar een nieuwe techstack en een redesign gemaakt.
+
+**Screenshots van het figma ontwerp** 
+
 
 #####
 Techstack: SvelteKit / Directus
@@ -69,7 +74,8 @@ Opleiding: FDND
 #### Resultaten
 Studenten van FDND implementeren het nieuwe design in de frontend van het prototype.
 
-**Screenshots van het prototype**  
+**Screenshots van het prototype in de browser**  
+  
 <img width="400" alt="Fase-3-Africanair mobile lightmode" src="https://github.com/user-attachments/assets/50709396-b041-430f-99c0-db741b973b58" />
   
 <img width="800" alt="Fase-3-Africanair desktop lightmode" src="https://github.com/user-attachments/assets/e8ad1ffe-b8a9-4d70-8997-c4963faee2e1" />
