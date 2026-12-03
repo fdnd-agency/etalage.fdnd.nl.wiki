@@ -725,6 +725,11 @@ Dit komt uit een andere context, namelijk het Maatschappelijk Project van de opl
 <img width="553" height="387" alt="BS Potentieel Student" src="https://github.com/user-attachments/assets/b73a8697-ba62-41a6-ba23-ef7cfcc2588b" />
 </details>
 
+<details>
+<summary>Toegankelijkheid</summary>
+Plak onderzoek hier
+</details>
+
 # Portofolio/case studies
 <details>
 <summary>Case studies</summary>
