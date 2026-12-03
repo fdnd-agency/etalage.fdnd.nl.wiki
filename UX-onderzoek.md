@@ -688,6 +688,14 @@ Dit komt uit een andere context, namelijk het Maatschappelijk Project van de opl
 - **Een concreet vraagstuk:** de opdrachtgever levert een duidelijk vraagstuk en geeft toegang tot informatie of mensen. Bij een vaag idee helpt de coördinator het uit te werken. (Radboud Universiteit, 2026)
 - **Talent:** de opdrachtgever maakt kennis met potentiële werknemers. (Radboud Universiteit, 2026)
 
+### Wat we hiervan meenemen
+-	We gaan de hero concreet houden. De opdrachtgever besluit binnen 10 seconden of ze op de website blijven. Vermijd vage zinnen zoals “we build beautiful digital experiences.”  En zorg er voor dat alle belangrijke informatie op de hero te zien is: de sfeer en visie van fdnd.
+-	Per case komen het probleem, de opdrachtgever, de aanpak en hoe de site bij de launch functioneerde. Cijfers hebben alleen waarde met context. Laat ook zien dat de samenwerking soepel liep, bijvoorbeeld met een korte quote of terugblik van de opdrachtgever.
+-	Kiezen kost tijd en geld is stresvol. We willen daarom duidelijk maken wat de opdrachtgever krijgt, wat het kost (ook aan eigen tijd), wat de afspraken zijn en wie het vaste aanspreekpunt is.
+-	Maar een paar specialisaties van de agency tonen, niet alles.
+-	Laat zien wat FDND vindt en waarom, zodat opdrachtgevers kunnen toetsen of het bij hen past.
+-	Opdrachtgevers letten op hoe lang een agency bestaat. Voeg toe: Verifieerbare referenties, eerlijkheid over wat een studententeam wel en niet doet, en een duidelijke begeleiding door de opleiding. 
+
 ### Bronnen
 
 - Ohanians (2026). *(titel en link toevoegen)*
