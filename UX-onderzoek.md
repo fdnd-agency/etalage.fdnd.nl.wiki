@@ -369,7 +369,115 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 # Compositie
 <details>
 <summary>Compositie</summary>
-Plak onderzoek hier
+
+# Compositie
+
+Different arrangements create different emotional responses. In web design we create the composition with images, text, buttons and graphic elements.
+
+---
+
+## 1. Visual Flow
+
+Create flow through a combination of:
+
+**Visual hierarchy = Visual weight + Visual direction**
+
+You can achieve visual hierarchy in different ways:
+
+- Size (scale)
+- Position
+- White space
+- Colour / contrast
+- Animation
+
+### Visual weight
+
+How strongly an element in a composition attracts the viewer's eye and how "heavy" the element feels relative to its surroundings. This creates relationships, structure and hierarchy.
+
+- The dominant element should be the most important information. It is noticed first and sets the context.
+- **Focal point:** the element with the greatest visual weight.
+
+---
+
+## 2. Visual direction
+
+Visual direction is aesthetic and guides where a viewer's eyes move across a composition.
+
+Reading patterns on text-heavy or text-light pages often use **F** or **Z** paths.
+
+### Gutenberg diagram
+
+- General eye (reading) pattern: top-left to bottom-right.
+- Less attention goes to the "fallow areas".
+- The most important content is usually placed in the top-left and bottom-right areas. The bottom-left is viewed the least.
+
+> Clickability signifiers (buttons) impact the user's process and understanding.
+
+---
+
+## 3. Layout and spacing
+
+Simplify and declutter:
+
+- Give enough space (white space) to important elements.
+- Remove unnecessary styles, to avoid clutter.
+- Remove unnecessary containers, to avoid clutter and simplify the interface.
+- Break large forms down to reduce cognitive load.
+- Use spacing for grouping. Containers are not always necessary: you can group related elements with just spacing.
+- Align related elements (menus, etc.).
+
+---
+
+## 4. Grids
+
+### The rule of thirds
+
+To make a layout more balanced and visually engaging, you can divide the layout into a grid of 3x3.
+
+### Compositional centre
+
+When an element is placed in the centre, the viewer's attention goes straight to it. This is often used on the home page. Divide the grid into four equal rectangles.
+
+This is also a useful grid for symmetrical compositions, where both sides mirror each other. The arrangement of elements should be balanced.
+
+| Layout | Effect |
+|---|---|
+| Symmetrical (often paired with a static layout) | Stability, reliable, predictable |
+| Asymmetrical (often paired with a dynamic layout) | Dynamic, creative, fun |
+
+---
+
+## 5. De Gestalt-principes
+
+Guidelines for how our brains make sense of what we see. You can use the Gestalt principles to group and organise elements on your webpage, to make the page concise, accessible and easy to comprehend for the user.
+
+1. **Similarity**: elements that look alike are perceived as related (grouping).
+2. **Continuity**: paths.
+3. **Proximity**: objects close together are perceived as related (grouping).
+   - **Figure-ground**: focal point and background, to make important elements stand out.
+4. **Common fate**: elements moving together are perceived as a group.
+5. **Closure**: gaps are filled in to create shapes.
+6. **Symmetry & order**: symmetrical elements are perceived as belonging together (cohesion and grouping).
+7. **Prägnanz (simplicity)**: we prefer simple elements and forms, because they are easy to comprehend.
+8. **Common region**: elements with a shared boundary or background are perceived as related (grouping).
+
+---
+
+## 6. Hoe gaan we dit toepassen?
+
+Voor het maken van een website voor FDND gaan we verschillende principes van compositie gebruiken om de website overzichtelijk te houden.
+
+- We willen alle projecten overzichtelijk op één pagina weergeven. Hiervoor moeten we rekening houden dat het niet rommelig wordt en dat elk project wordt gehighlight.
+- Daarnaast willen we dat de gebruiker op een aparte pagina helder alle toepasselijke informatie over het project kan lezen.
+- Ook kunnen we meerdere technieken gebruiken om de compositie speels, overtuigend en uitnodigend te maken. Zo kunnen we bijvoorbeeld een speelse asymmetrische lay-out toepassen.
+
+---
+
+## 7. Bronnen
+
+- *Composition Types, Rules & Techniques in Web design.* (z.d.). Tilda.Education. <https://tilda.education/en/composition-rules-basics>
+- *Gestalt Principles.* (z.d.). Gestalt Principles | Interactive Guide to Design Psychology. <https://www.gestaltprinciples.com/>
+- Johnson, R. (2026, 19 november). *How to Use the Gutenberg Diagram in UI/UX Design.* Three Seven Marketing. <https://www.threesevenmarketing.com/blog/the-gutenburg-diagram-in-design/>
 </details>
 
 # Responsive
@@ -452,7 +560,7 @@ Binnen Auto layout zijn verschillende instellingen beschikbaar waarmee je de ind
 - **Direction / Flow:** Hiermee bepaal je hoe elementen worden gerangschikt. Je kunt bijvoorbeeld kiezen voor een horizontale of verticale indeling.
 - **Padding:** Hiermee bepaal je hoeveel ruimte er tussen de rand van het frame en de inhoud zit. Bij een button bepaalt dit bijvoorbeeld hoeveel ruimte er rondom de tekst zit.
 - **Spacing between items / Gap:** Hiermee bepaal je hoeveel ruimte er tussen de verschillende elementen zit. Dit is bijvoorbeeld handig bij een lijst met buttons of kaarten.
-- **Alignment:** Hiermee bepaal je hoe elementen binnen het frame worden uitgelijnd, bijvoorbeeld links, rechts of in het midden.
+- **Aliegnment:** Hiermee bepaal je hoe elementen binnen het frame worden uitgelijnd, bijvoorbeeld links, rechts of in het midden.
 - **Resizing:** Hiermee bepaal je hoe groot elementen worden en hoe ze reageren op veranderingen in de beschikbare ruimte.
 
 Bij Resizing zijn onder andere drie instellingen belangrijk:
