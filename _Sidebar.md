@@ -7,8 +7,6 @@
   - [Datamodel](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Datamodel)
   - [Testimonials](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Testimonials-projectpartners)
 - [Team Bralilo](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Bralilo)
-  - [TEST](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Test)
-  - [titel](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/tietel) 
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
   - [Persona's](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Persona's)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
