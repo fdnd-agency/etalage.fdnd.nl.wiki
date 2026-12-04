@@ -975,6 +975,16 @@ Voor het ontwerp betekent dit onder andere:
 - Voldoende kleurcontrast, zoals verder uitgewerkt in het kleuronderzoek.
 
 Door toegankelijkheid vanaf het begin mee te nemen in het ontwerp en dit tijdens het proces te blijven controleren, kan de FDND-website voor een bredere groep bezoekers prettig te gebruiken zijn.
+
+## bronnen
+* Accessible Minds. (2025, 5 maart). Toegankelijk UX-ontwerp: 6 praktische technieken voor betere toegankelijkheid. https://accessibleminds.nl/nieuws/toegankelijke-ux-design-6-praktische-technieken-voor-een-toegankelijk-ontwerp  
+
+* Havinga, J. (z.d.). Het verschil tussen accessibility, toegankelijkheid en inclusie. Keen Public. https://www.keen.design/nl/keenpublic/blog/wat-is-het-verschil-tussen-accessibility-toegankelijkheid-en-inclusie  
+
+* Stichting Accessibility. (z.d.). UX design: Voor een toegankelijke en effectieve user experience. https://www.accessibility.nl/ux-design  
+
+* World Wide Web Consortium. (2023, 5 oktober). Web Content Accessibility Guidelines (WCAG) 2.2. https://www.w3.org/TR/WCAG22/  
+
 </details>
 
 
