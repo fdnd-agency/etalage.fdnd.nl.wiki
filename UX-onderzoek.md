@@ -975,39 +975,6 @@ Voor het ontwerp betekent dit onder andere:
 - Voldoende kleurcontrast, zoals verder uitgewerkt in het kleuronderzoek.
 
 Door toegankelijkheid vanaf het begin mee te nemen in het ontwerp en dit tijdens het proces te blijven controleren, kan de FDND-website voor een bredere groep bezoekers prettig te gebruiken zijn.
-
-Kleur:
-
-- Er is voldoende contrast tussen tekst, achtergronden en interactieve elementen (minimaal WCAG AA).
-
-- Kleurgebruik is consistent, zodat dezelfde kleuren herkenbare functies of betekenissen hebben.
-
-- Informatie wordt niet alleen door middel van kleur overgebracht, maar bijvoorbeeld ook met tekst of iconen.
-
-Responsive:
-
-- De website past zich aan verschillende schermformaten aan, zoals desktop, tablet en mobiel.
-
-- Content en interactieve elementen blijven op ieder schermformaat goed leesbaar en bruikbaar.
-
-- De belangrijkste informatie en functionaliteiten blijven beschikbaar op kleinere schermen.
-
-- De indeling van de website wordt aangepast aan de beschikbare schermruimte.
-
-Toegankelijkheid
-
-- De website is volledig te bedienen met een toetsenbord.
-
-- Interactieve elementen hebben een duidelijke focusindicator.
-
-- Afbeeldingen die belangrijke informatie bevatten, hebben een passende alternatieve tekst.
-
-- De website heeft een duidelijke structuur en begrijpelijke navigatie.
-
-- De website houdt rekening met hulpmiddelen zoals screenreaders.
-
-
-
 </details>
 
 
