@@ -237,6 +237,7 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 # Typografie
 <details>
 <summary>Typografie</summary>
+
 ## 1. Web typografie
 
 **Basisregels voor leesbaarheid**
@@ -743,7 +744,270 @@ Plak onderzoek hier
 # Toegankelijkheid
 <details>
 <summary>Toegankelijkheid</summary>
-Plak onderzoek hier
+
+## 1. Wat is toegankelijkheid 
+Toegankelijkheid in design is belangrijk om ervoor te zorgen dat zoveel mogelijk mensen een digitaal product kunnen gebruiken. Een toegankelijk ontwerp houdt rekening met mensen met verschillende beperkingen en behoeften, zodat zij een website of applicatie zo zelfstandig mogelijk kunnen gebruiken. 
+
+Toegankelijkheid is niet alleen belangrijk voor mensen met een permanente beperking. Ook tijdelijke of situationele omstandigheden kunnen invloed hebben op hoe iemand een product gebruikt. Denk bijvoorbeeld aan iemand die zijn arm heeft geblesseerd, een telefoon gebruikt in fel zonlicht of een video probeert te bekijken in een luidruchtige omgeving. 
+
+Je kunt dus ook tijdelijk of door je omgeving beperkt worden in de manier waarop je een product gebruikt. Door hier rekening mee te houden, maak je een ontwerp bruikbaar voor een grotere groep mensen. 
+
+## 2. Toegankelijkheid en gebruiksvriendelijkheid
+Toegankelijkheid en gebruiksvriendelijkheid lijken op elkaar, maar hebben allebei een eigen focus. 
+
+Toegankelijkheid richt zich op het wegnemen van barrières, zodat mensen met verschillende mogelijkheden een website of applicatie kunnen gebruiken. 
+
+Gebruiksvriendelijkheid richt zich op hoe gemakkelijk, efficiënt en prettig iemand een product kan gebruiken. Hierbij kijk je bijvoorbeeld naar de navigatie, de structuur en hoe snel iemand een bepaalde taak kan uitvoeren. 
+
+De begrippen overlappen elkaar, maar betekenen niet hetzelfde. Een website kan er overzichtelijk en gebruiksvriendelijk uitzien, maar alsnog ontoegankelijk zijn voor iemand die een screenreader gebruikt
+
+## 3. De vier kernprincipes van toegankelijkheid (WCAG
+De Web Content Accessibility Guidelines (WCAG) zijn internationale richtlijnen voor de toegankelijkheid van webcontent. Deze richtlijnen zijn opgebouwd rond vier belangrijke principes. 
+
+### 3.1 Waarneembaarheid
+Informatie en onderdelen van een interface moeten op verschillende manieren waarneembaar zijn. Niet iedere gebruiker kan bijvoorbeeld tekst, afbeeldingen of geluid op dezelfde manier waarnemen.
+
+Denk hierbij aan:
+
+- Voldoende contrast tussen tekst en achtergrond.
+
+- Leesbare tekst en een duidelijke lettergrootte.
+
+- Alternatieve teksten bij betekenisvolle afbeeldingen.
+
+- Ondertiteling of een transcript bij video's en audio.
+
+- Informatie niet alleen met kleur overbrengen.
+
+
+### 3.2 Bedienbaarheid
+Gebruikers moeten de interface en navigatie op verschillende manieren kunnen bedienen. Niet iedereen gebruikt een muis of touchscreen.
+
+Denk hierbij aan:
+
+- De website volledig met een toetsenbord kunnen bedienen.
+
+- Een duidelijke focusindicator laten zien wanneer iemand met het toetsenbord navigeert.
+
+- Voldoende grote en goed bereikbare interactieve elementen.
+
+- Geen functies aanbieden die alleen met een muis te gebruiken zijn.
+
+### 3.3 begrijpelijkheid
+De inhoud en functionaliteiten van een website moeten duidelijk en voorspelbaar zijn. Gebruikers moeten begrijpen waar ze zijn en hoe ze bepaalde acties kunnen uitvoeren.
+
+Denk hierbij aan:
+
+- Duidelijke en begrijpelijke teksten.
+
+- Een consistente navigatie en indeling.
+
+- Herkenbare knoppen en interactieve elementen.
+
+- Duidelijke foutmeldingen bij formulieren.
+
+
+### 3.4 robuustheid
+Content moet betrouwbaar werken met verschillende apparaten, browsers en hulpmiddelen. Denk hierbij aan assistieve technologieën, zoals screenreaders. 
+
+De website moet zo worden opgebouwd dat deze technologieën de inhoud en functionaliteiten goed kunnen herkennen en interpreteren. 
+
+Deze vier principes vormen de basis voor de WCAG-richtlijnen en helpen ontwerpers en ontwikkelaars om toegankelijkere websites te maken. 
+
+## 4. Toegankeliijkheid tijdens het ontwerpproces
+Het is belangrijk om vanaf het begin van het ontwerpproces rekening te houden met toegankelijkheid. Wanneer je dit pas achteraf controleert, kan het nodig zijn om grote delen van het ontwerp aan te passen.
+
+Tijdens het ontwerpen kun je bijvoorbeeld rekening houden met:
+
+- **Kleurcontrast:** Zorg voor voldoende contrast tussen tekst, achtergronden en interactieve elementen.
+
+- **Typografie:** Gebruik goed leesbare lettertypes en voldoende grote tekst.
+
+- **Afbeeldingen:** Gebruik alternatieve teksten voor afbeeldingen die belangrijke informatie overbrengen.
+
+- **Navigatie:** Zorg voor een duidelijke en logische structuur.
+
+- **Interactieve elementen:** Maak knoppen, links en formulieren herkenbaar en zorg dat ze met een toetsenbord te bedienen zijn.
+
+- **Feedback:** Geef duidelijke feedback wanneer iemand een actie uitvoert of een fout maakt. Vertrouw hierbij niet alleen op kleur.
+
+- **Animaties:** Houd rekening met gebruikers die gevoelig zijn voor beweging. Beperk onnodige animaties en respecteer waar mogelijk de instelling voor verminderde beweging.
+
+Ook bij het maken van een designsysteem is het belangrijk om toegankelijkheid mee te nemen. Denk bijvoorbeeld aan kleuren, tekstgroottes, buttons en verschillende statussen van interactieve elementen. Door hier vaste uitgangspunten voor te bepalen, kun je toegankelijkheid consistenter toepassen in het ontwerp.
+
+## 5. Ontwerpen voor verschillende gebruikers
+Niet iedereen gebruikt een website op dezelfde manier. Sommige mensen gebruiken een screenreader, anderen navigeren alleen met een toetsenbord of hebben moeite met kleine tekst en lage contrasten.
+
+Daarom is het belangrijk om tijdens het ontwerpproces rekening te houden met verschillende gebruikers en hun behoeften.
+
+Je kunt dit bijvoorbeeld doen door:
+
+- Interviews af te nemen met gebruikers met verschillende beperkingen.
+
+- Gebruikersscenario's op te stellen.
+
+- Een User Journey te maken en mogelijke obstakels in kaart te brengen.
+
+- Gebruikersonderzoeken en usabilitytests uit te voeren.
+
+Door gebruikers met verschillende behoeften bij het ontwerpproces te betrekken, kun je ontdekken waar iemand tegenaan loopt. Zo kun je problemen al vroeg herkennen en verbeteren.
+
+Wanneer het lastig is om gebruikers uit een bepaalde doelgroep te betrekken, kun je hulpmiddelen gebruiken om je meer in te leven in hun ervaringen. Een voorbeeld hiervan is Cards for Humanity: [https://cardsforhumanity.frog.c](https://cardsforhumanity.frog.co/)
+
+## 6. Zes ontwerpprincipes voor digitale toegankelijkheid
+Naast de vier WCAG-principes zijn er ook praktische ontwerpprincipes die kunnen helpen om toegankelijkheid mee te nemen tijdens het ontwerpproces.
+
+### 6.1 ontwerp voor mensen
+Betrek verschillende doelgroepen bij het ontwerpproces. Denk hierbij aan mensen met een visuele, auditieve, motorische of cognitieve beperking. Door interviews en gebruikerstests uit te voeren, kun je ontdekken welke obstakels gebruikers ervaren.
+
+### 6.2 Vind momenten van exclusie
+Kijk kritisch naar de manier waarop verschillende gebruikers door je product navigeren. Waar kunnen mensen tegen problemen aanlopen? Je kunt bijvoorbeeld een User Journey maken en deze bekijken vanuit het perspectief van verschillende gebruikers. 
+
+### 6.3 Kijk naar de situatie
+Niet alleen de gebruiker zelf, maar ook de omgeving kan invloed hebben op de ervaring.
+
+Denk bijvoorbeeld aan:
+
+- Een rustige of juist luidruchtige omgeving.
+
+- Fel zonlicht of een donkere omgeving.
+
+- Afleiding door een drukke omgeving.
+
+- Tijdsdruk, bijvoorbeeld in het openbaar vervoer.
+
+- Tijdelijke beperkingen, zoals een blessure.
+
+Door rekening te houden met verschillende situaties, kun je een ontwerp maken dat onder meer omstandigheden goed blijft werken.
+
+### 6.4 Bied een gelijkwaardige ervaring
+Zorg ervoor dat gebruikers dezelfde belangrijke informatie en functionaliteiten kunnen bereiken, ook wanneer zij het product op een andere manier gebruiken. 
+
+Denk bijvoorbeeld aan alt-teksten bij betekenisvolle afbeeldingen, ondertiteling bij video's en transcripten bij audio. Deze alternatieven moeten zoveel mogelijk dezelfde belangrijke informatie overbrengen als de oorspronkelijke content. 
+
+### 6.5 Houd het simpel en consistent
+Zorg voor een duidelijke structuur en maak het ontwerp niet onnodig ingewikkeld. Gebruikers moeten gemakkelijk kunnen begrijpen waar ze informatie kunnen vinden en hoe ze bepaalde acties uitvoeren. 
+
+Denk hierbij aan een duidelijke visuele hiërarchie, consistente navigatie, herkenbare patronen en begrijpelijke teksten. 
+
+### 6.6 Geef gebruikers controle
+Geef gebruikers waar mogelijk controle over hun eigen ervaring. Niet iedereen heeft dezelfde voorkeuren of behoeften.
+
+Denk bijvoorbeeld aan:
+
+- De mogelijkheid om tekst te vergroten.
+
+- Ondersteuning voor hoog contrast.
+
+- De mogelijkheid om animaties te verminderen.
+
+- Ondertiteling bij video's.
+
+Het is belangrijk dat je ontwerp ook goed samenwerkt met bestaande toegankelijkheidsinstellingen van apparaten en browsers.
+
+## 7. Toegankelijkheid testen
+Tijdens het ontwerpen en ontwikkelen van een website is het belangrijk om regelmatig te controleren of het ontwerp toegankelijk is. Je kunt namelijk niet altijd aan de buitenkant zien of een website voor iedereen goed te gebruiken is.
+
+Er zijn verschillende manieren om toegankelijkheid te controleren.
+
+**Automatische controles**
+
+Met online tools kun je bepaalde onderdelen van een website controleren. Denk bijvoorbeeld aan:
+
+- WAVE: controleert onder andere kleurcontrast, ontbrekende alt-teksten en mogelijke problemen in de structuur.
+
+- Lighthouse: heeft een toegankelijkheidscontrole waarmee je verschillende problemen kunt ontdekken.
+
+- WebAIM Contrast Checker: controleert of tekst en achtergrond voldoende contrast hebben.
+
+Deze tools kunnen helpen om problemen te ontdekken, maar kunnen niet alles controleren. Een tool kan bijvoorbeeld aangeven dat een afbeelding een alt-tekst heeft, maar niet beoordelen of die tekst ook daadwerkelijk een goede beschrijving is.
+
+**Handmatig testen**
+
+Naast automatische controles is het belangrijk om een website ook handmatig te testen. Dit kun je bijvoorbeeld doen door:
+
+- De website volledig met het toetsenbord te bedienen.
+
+- Te controleren of de focusvolgorde logisch is.
+
+- De website te bekijken met verschillende zoomniveaus.
+
+- Te controleren of informatie ook zonder kleur te begrijpen is.
+
+- Een screenreader te gebruiken.
+
+**Testen met gebruikers**
+
+Een andere belangrijke stap is het testen met echte gebruikers. Mensen met verschillende beperkingen kunnen tegen problemen aanlopen die je zelf misschien niet opmerkt.
+
+Door verschillende gebruikers bij het testen te betrekken, kun je ontdekken of de website daadwerkelijk prettig en toegankelijk te gebruiken is
+
+## 8. Verschil tussen toegankelijkheid en inclusief ontwerpen
+Toegankelijkheid en inclusiviteit zijn nauw met elkaar verbonden, maar betekenen niet helemaal hetzelfde. 
+
+Toegankelijk ontwerpen richt zich op het wegnemen van barrières die ervoor zorgen dat mensen een product niet kunnen gebruiken. Hierbij kun je denken aan de WCAG-richtlijnen, toetsenbordbediening, kleurcontrast en ondersteuning voor screenreaders. 
+
+Inclusief ontwerpen kijkt breder naar de diversiteit van gebruikers. Hierbij houd je niet alleen rekening met mensen met een beperking, maar ook met verschillen in bijvoorbeeld leeftijd, taal, digitale vaardigheden, cultuur en achtergrond. 
+
+Een website kan dus aan de toegankelijkheidsrichtlijnen voldoen, maar alsnog niet voor iedereen prettig of begrijpelijk zijn. Denk bijvoorbeeld aan een website die technisch toegankelijk is, maar ingewikkelde teksten gebruikt die voor sommige bezoekers moeilijk te begrijpen zijn. 
+
+Toegankelijkheid vormt daarmee een belangrijk onderdeel van inclusief ontwerpen. 
+
+## 9. Toepassing op de FDND website
+Voor de FDND-etalagewebsite is toegankelijkheid belangrijk, omdat de website door verschillende mensen bezocht kan worden. Denk aan studenten, docenten, mogelijke samenwerkingspartners en andere geïnteresseerden.
+
+Tijdens het ontwerpen moet daarom rekening worden gehouden met verschillende gebruikers en de manier waarop zij de website gebruiken.
+
+Voor het ontwerp betekent dit onder andere:
+
+- Een duidelijke en herkenbare navigatie.
+
+- Leesbare typografie en een logische hiërarchie.
+
+- Duidelijke knoppen en interactieve elementen.
+
+- Een consistente indeling van projectpagina's.
+
+- Rekening houden met toetsenbordbediening en screenreaders.
+
+- Animaties en overgangen op een manier toepassen die de gebruiker niet hindert.
+
+- Voldoende kleurcontrast, zoals verder uitgewerkt in het kleuronderzoek.
+
+Door toegankelijkheid vanaf het begin mee te nemen in het ontwerp en dit tijdens het proces te blijven controleren, kan de FDND-website voor een bredere groep bezoekers prettig te gebruiken zijn.
+
+Kleur:
+
+- Er is voldoende contrast tussen tekst, achtergronden en interactieve elementen (minimaal WCAG AA).
+
+- Kleurgebruik is consistent, zodat dezelfde kleuren herkenbare functies of betekenissen hebben.
+
+- Informatie wordt niet alleen door middel van kleur overgebracht, maar bijvoorbeeld ook met tekst of iconen.
+
+Responsive:
+
+- De website past zich aan verschillende schermformaten aan, zoals desktop, tablet en mobiel.
+
+- Content en interactieve elementen blijven op ieder schermformaat goed leesbaar en bruikbaar.
+
+- De belangrijkste informatie en functionaliteiten blijven beschikbaar op kleinere schermen.
+
+- De indeling van de website wordt aangepast aan de beschikbare schermruimte.
+
+Toegankelijkheid
+
+- De website is volledig te bedienen met een toetsenbord.
+
+- Interactieve elementen hebben een duidelijke focusindicator.
+
+- Afbeeldingen die belangrijke informatie bevatten, hebben een passende alternatieve tekst.
+
+- De website heeft een duidelijke structuur en begrijpelijke navigatie.
+
+- De website houdt rekening met hulpmiddelen zoals screenreaders.
+
+
+
 </details>
 
 
