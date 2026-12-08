@@ -8,6 +8,7 @@
   - [Testimonials](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Testimonials-projectpartners)
 - [Team Distels](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Distels)
   - [Literatuuronderzoeken](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Literatuuronderzoek)
+    - [Onderzoek inspiratie websites](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Inspiratie-websites)
     - [Kleur en Progressive Enhancement](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kleur-en-Progressive-Enhancement)
     - [Typografie en Performance](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Typografie-en-Performance)
     - [Compositie en Responsive](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Compositie-en-Responsive)
