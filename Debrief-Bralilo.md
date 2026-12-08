@@ -70,6 +70,12 @@ Design en prototype voor een etalage website waar Ad FDND hun projecten kan pres
 - Loek: Design, Vormgeving.
 - Lisa: Onderzoek, UI/UX
 
+## rolverdeling 
+* Bregtje: Communiceren met opdrachtgever | Teams, github
+* Raphael: Documentatie en organiseren | Figma, Wiki,  Google docs
+* Loek:Planning & Scrum master | Github
+* Lisa: Documentatie en organiseren | Google docs, Wiki, Figma
+
 ## Bronnen
 
 - <https://fdnd.nl/>
