@@ -30,7 +30,7 @@
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
   - [Persona's](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Persona's)
     - [Storyboards](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Storyboards)
-    - [Customer journey](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/customerjourney)
+    - [Customer journey](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Customer-journey)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
   - [UX Voor-onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-onderzoek)
