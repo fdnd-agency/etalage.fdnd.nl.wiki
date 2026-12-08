@@ -3,7 +3,8 @@ Het is belangrijk dat we weten met wat voor kleuren we werken. Het is vanzelfspr
 
 Ik ben aan de slag gegaan met het maken van een kleurenpalet met shades van de huisstijl
 
-image 26
+<img width="1680" height="902" alt="image" src="https://github.com/user-attachments/assets/136ddebe-9d35-4cdd-a989-9050e6cf98a7" />
+
 Bij het gebruik van dit soort shades behouden we de klassieke huisstijl, maar kunnen we meer kanten op.
 
 Voor een design waar we echt gaan spelen met andere kleuren zou het een interessant experiment zijn om te werken met een complimentair kleurcontrast. Op deze manier kunnen we bepaalde elementen in bijvoorbeeld de etalagepagina er heel mooi uit laten schieten. Daarom is hier het complimentair kleurenpalet van de huisstijl.
