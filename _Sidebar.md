@@ -29,6 +29,7 @@
     - [Nieuwe opdrachtgevers](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Nieuwe-opdrachtgevers)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
   - [Persona's](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Persona's)
+    - [Storyboards](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Storyboards)
      - [Customerjourney](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/customerjourney)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
