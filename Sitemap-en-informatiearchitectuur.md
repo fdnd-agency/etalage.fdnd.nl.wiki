@@ -1,12 +1,46 @@
 ##User Flow##
 
-Flowchart van potentiële opdrachtgevers 
+# Flow 1: potentiële opdrachtgevers
 
-<img width="6283" height="2587" alt="image" src="https://github.com/user-attachments/assets/b5578667-dafd-4fb8-82ac-0d9178b54451" />
+**Doel van de opdrachtgever:** een geschikte partner vinden voor een digitaal project.
 
+```mermaid
+flowchart LR
+    start(["Start:<br>opdrachtgever komt binnen via<br>fdnd.nl, Google of een link"])
 
+    landing["<b>Landingspagina = etalage</b><br>• Grid met project-thumbnails<br>• Afgerond, lopend en toekomstig<br>• Filters, tags en zoekbalk<br>• Logo HvA + 'Creating tomorrow'<br>• Link naar fdnd.nl + microsites (footer)"]
 
+    klikThumb[/"Klikt op een<br>project-thumbnail"/]
 
-Flowchart van potentiële nieuwe studenten 
+    project["<b>Projectpagina</b><br>• Foto's en video's<br>• Werkwijze van dít project:<br>principes, codetalen, software<br>• Proces in stappen<br>• Tijd + aantal studenten<br>• Ervaring opdrachtgever en studenten<br>• Contactknop"]
 
-<img width="6396" height="2597" alt="image" src="https://github.com/user-attachments/assets/b8c1db61-3da2-4e5d-aaca-850528158137" />
+    overtuigd{"Overtuigd dat FDND<br>past bij mijn opdracht?"}
+
+    klikContact[/"Klikt op 'Contact'<br>en vult formulier in"/]
+
+    contact["<b>Contact met FDND</b><br>• Formulier of e-mail<br>• Opdracht of vraag beschrijven<br>• Links naar fdnd.nl + microsites<br><b>Doel: samen een opdracht starten</b>"]
+
+    nogEen{"Wil ik nog een<br>ander project bekijken?"}
+
+    terug[/"Gaat terug naar<br>de etalage"/]
+
+    afhaak(["Haakt af:<br>geen contact met FDND"])
+
+    start --> landing --> klikThumb --> project --> overtuigd
+    overtuigd -->|Ja| klikContact --> contact
+    overtuigd -.->|Nee| nogEen
+    nogEen -.->|Ja| terug -.-> landing
+    nogEen -.->|Nee| afhaak
+
+    classDef pagina fill:#dae8fc,stroke:#6c8ebf,color:#000
+    classDef keuze fill:#fae3d9,stroke:#e0904f,color:#000
+    classDef doel fill:#d9f2d9,stroke:#5a9e5a,color:#000
+    classDef actie fill:#ffffff,stroke:#333,color:#000
+
+    class landing,project pagina
+    class overtuigd,nogEen keuze
+    class contact doel
+    class start,klikThumb,klikContact,terug,afhaak actie
+```
+
+**Legenda:** blauw = pagina · oranje = keuzemoment · groen = doel bereikt · stippellijn = alternatieve route
