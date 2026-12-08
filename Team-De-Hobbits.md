@@ -10,6 +10,6 @@ FDND Etalage | Buitenruimte B2
 
 ## Documentatie
 
-- [Debriefing](Kijosaat-Debriefing)
-- Onderzoek (volgt)
-- ...
+  - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debriefing-De-Hobbits)
+  - [UX Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-Onderzoek-De-Hobbits)
+  - [Visueel Onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Visueel-Onderzoek-De-Hobbits)
