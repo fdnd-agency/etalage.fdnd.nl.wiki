@@ -12,7 +12,6 @@
     - [Typografie en Performance](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Typografie-en-Performance)
     - [Compositie en Responsive](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Compositie-en-Responsive)
     - [Componenten en Toegankelijkheid](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Componenten-en-Toegankelijkheid)
-  - [Gebruikersonderzoeken](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Gebruikersonderzoek)
   - [Stijl bepalen](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Stijl)
     - [Stylerichting](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Stylerichting)
     - [Brand keywords](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Brand-keywords)
