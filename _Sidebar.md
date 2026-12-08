@@ -8,7 +8,7 @@
   - [Testimonials](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Testimonials-projectpartners)
 - [Team Distels](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Bralilo)
   - [Literatuuronderzoeken](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Literatuuronderzoek)
-    - [kleur](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kleur)
+    - [Kleur](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kleur)
   - [Gebruikersonderzoeken](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Gebruikersonderzoek)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
   - [Persona's](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Persona's)
