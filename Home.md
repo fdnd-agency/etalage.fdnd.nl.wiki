@@ -6,7 +6,7 @@
     - [PediaConnect](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/PediaConnect)
   - [Datamodel](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Datamodel)
   - [Testimonials](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Testimonials-projectpartners)
-- [Team Distels](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Bralilo)
+- [Team Distels](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-Distels)
   - [Literatuuronderzoeken](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Literatuuronderzoek)
     - [Kleur en Progressive Enhancement](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Kleur-en-Progressive-Enhancement)
     - [Typografie en Performance](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Typografie-en-Performance)
