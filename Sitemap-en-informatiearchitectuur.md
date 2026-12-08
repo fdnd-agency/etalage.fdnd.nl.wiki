@@ -109,3 +109,4 @@ flowchart LR
 ```
 
 **Legenda:** blauw = pagina · oranje = keuzemoment · groen = doel bereikt · stippellijn = alternatieve route
+
