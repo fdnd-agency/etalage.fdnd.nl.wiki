@@ -13,7 +13,7 @@
 2 - Nieuwe opdrachtgever \
 3 - Collega's FDND \
 4 - Opleidingsmanager budgetteren \
-<img width="2000" height="500" alt="Persona" src="https://github.com/user-attachments/assets/c94bfe99-961d-4730-bd68-727a6fb648dc" />\
+<img width="1500" height="500" alt="Persona" src="https://github.com/user-attachments/assets/c94bfe99-961d-4730-bd68-727a6fb648dc" />\
 
 
 
