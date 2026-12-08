@@ -9,10 +9,12 @@ Bij het gebruik van dit soort shades behouden we de klassieke huisstijl, maar ku
 
 Voor een design waar we echt gaan spelen met andere kleuren zou het een interessant experiment zijn om te werken met een complimentair kleurcontrast. Op deze manier kunnen we bepaalde elementen in bijvoorbeeld de etalagepagina er heel mooi uit laten schieten. Daarom is hier het complimentair kleurenpalet van de huisstijl.
 
-image 31
+<img width="1880" height="902" alt="image" src="https://github.com/user-attachments/assets/08a2a4ed-3c6c-4a76-a4d0-c25025dbacb2" />
+
 Verder heb ik onderzoek gedaan naar het contrast binnen de huidige huisstijl en of deze duidelijk is voor mensen met kleurenblindheid. Ik heb met behulp van AI een kleurenpalet gegenereerd waarbij kleuren worden omgezet naar hoe mensen met kleurenblindheid ze zien.
 
-image 32
+<img width="841" height="765" alt="image" src="https://github.com/user-attachments/assets/29993eff-4480-400f-bf77-bbe533866c28" />
+
 Het resultaat was erg goed. Ten eerste was het kleurencontrast in de huisstijl erg goed, en naar mijn mening zou een (extra) high contrast modus niet noodzakelijk zijn en wellicht zelfs zonde van de tijd. Daarnaast blijkt ook dat de huisstijl kleuren van de FDND goed te onderscheiden zijn in elke vorm van kleurenblindheid.
 
 Progressive Enhancement
