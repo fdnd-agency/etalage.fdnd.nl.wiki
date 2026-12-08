@@ -17,7 +17,7 @@ Verder heb ik onderzoek gedaan naar het contrast binnen de huidige huisstijl en 
 
 Het resultaat was erg goed. Ten eerste was het kleurencontrast in de huisstijl erg goed, en naar mijn mening zou een (extra) high contrast modus niet noodzakelijk zijn en wellicht zelfs zonde van de tijd. Daarnaast blijkt ook dat de huisstijl kleuren van de FDND goed te onderscheiden zijn in elke vorm van kleurenblindheid.
 
-Progressive Enhancement
+# Progressive Enhancement
 
 Progressive enhancement is een van de kernprincipes van AD FDND. Het betekent dat je een website in lagen opbouwt. De basis is de inhoud en de kernfunctie, en die moet voor iedereen werken, op elk apparaat en elke verbinding. Daarbovenop komen vormgeving en interactie als verbetering voor wie die kan gebruiken. Valt een laag weg, dan blijft de kern overeind.
 
