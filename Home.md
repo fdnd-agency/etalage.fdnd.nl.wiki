@@ -28,6 +28,7 @@
     - [Keuzesessie met joost](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Keuzesessie)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
   - [Persona's](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Persona's)
+    - [Storyboards](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Storyboards)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
   - [UX Voor-onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-onderzoek)
