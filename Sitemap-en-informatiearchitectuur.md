@@ -110,3 +110,4 @@ flowchart LR
 
 **Legenda:** blauw = pagina · oranje = keuzemoment · groen = doel bereikt · stippellijn = alternatieve route
 
+Dit werk is afkomstig van Figma en is bewerkt met AI voor Github intergratie.
