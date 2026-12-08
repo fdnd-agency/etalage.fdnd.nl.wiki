@@ -110,6 +110,31 @@ Jaarlaag nog onbekend:
 14. Wat mist u momenteel bij het bekijken van projecten?
 15. Bekijkt u liever een afbeelding, een live website of een uitleg over het project?
 16. Wat vind u het belangrijkst(/interessants) om te zien op een website over de FDND projecten?
+
+#### Conclusies:
+##### Interview 1: Toni Idelberger, student.
+
+##### Interview 2: Kaleigh, Sjoerd, Roan, FDND studenten.
+Er wordt veel gesproken over een soort filter functie waarmee je dus makkelijk projecten kan filteren en dus nieuwe projecten kan scheiden met oudere projecten en zo een indeling kan maken. Ook projecten die nog niet af zijn en wel projecten die af zijn om die gescheidde te houden.
+
+##### Interview 3: Maarten, FDND student.
+het huidige dashboard is overzichtelijk ingedeeld, maar heeft weinig visuele ondersteuning, wat fijn zou zijn om te hebben om een etalage pagina (bijvoorbeeld fotos van het project/website). er staat nu weinig info op, en het is aan te raden om een korte omschrijving bij projecten te zetten, misschien wel belangrijker dan het team of te technologieën die gebruikt zijn. ook gaf Maarten aan dat hij op de nieuwe website graag een filter en zoek functie toegevoegd wil zien worden. hij vond het wel handig dat je de activity van een project kan zien.
+
+
+##### Interview 4: Sanne Broks, opdrachtgever voor FDND, communicatiemanager Buurtcampus
+Sanne, een opdrachtgever van FDND, gaf ook aan dat visuele ondersteuning van de projecten een belangrijk deel van de etalagepagina zal zijn. Zij wil kunnen zien waar een project over gaat en wat het uiteindelijke resultaat is, maar lag ook de nadruk op het proces. Zij gaf aan dat het bekijken van meerdere versies van het project voor haar fijn zou zijn, omdat ze daar in evaluatiegesprekken met de studenten dan naar kan verwijzen. Ook gaf ze aan dat zij het als opdrachtgever fijn zou vinden om de namen van de studenten die aan haar project werken te kunnen zien, in plaats van hun ‘avatar-namen’. 
+
+
+##### Interview 5:Charley Muhren, opdrachtgever voor FDND, mede-oprichter van FDND
+Charley, een van de oprichters van FDND en opdrachtgever, vind visuele ondersteuning belangrijk. Ze vind dat je dit kan doen door verschillende veriaties te laten zien van het ontwerp, verschillende states, animaties en micro-interacties. Charley vind het leuk om te zien waar de studenten recentelijk aan hebben gewerkt, dus dat er niet alleen oude werken terug te zien zijn. De etalage website moet up-to-date gehouden worden. Ze geeft ook duidelijk aan dat opdrachtgevers moeten weten dat het een twee richtingsverkeer is. Dus dat de samenwerking wederzijds moet zijn. 
+
+
+##### Interview 6: Paul Disco, opdrachtgever voor FDND, hoofdredacteur HvanA
+- Maak de detailpagina aantrekkelijk, een verhaaltje erbij en de prestaties van de website 
+- Logo en naam toevoegen van bedrijf
+- Denk aan de 2 doelgroepen, ze willen alle twee iets anders.
+- Geef mensen de mogelijkheid om interactie te hebben met de website
+
 </details>
 
 
