@@ -13,6 +13,7 @@
     - [Compositie en Responsive](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Compositie-en-Responsive)
     - [Componenten en Toegankelijkheid](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Componenten-en-Toegankelijkheid)
   - [Concepten](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Concepten)
+   - [User stories](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/User-stories)
   - [Gebruikersonderzoeken](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Gebruikersonderzoek)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debrief-Bralilo)
   - [Persona's](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Persona's)
