@@ -69,7 +69,15 @@ Opleiding: FDND
 ...
 
 #### Resultaten
-...
+
+
+Screenshots: Interactief 3D model van de satelliet
+
+<img width="460" height="881" alt="image" src="https://github.com/user-attachments/assets/2b21426e-3530-4ac7-b439-dd8ef838676e" />
+
+<img width="1492" height="946" alt="image" src="https://github.com/user-attachments/assets/50b7b224-5189-49a9-ba1f-2af0bca5675e" />
+
+
 
 
 ##### Techstack
