@@ -4,7 +4,7 @@
 Top opleiding 2026
 
 Ai bij fdnd:\
-Assistend dev. Het helpt het maken, meer dan vibe coden\
+Assistend dev. Het helpt het maken, meer dan vibe coden
 
 Principes:
 * Toegankelijkheid
@@ -19,7 +19,7 @@ Opbouw van de studie:
 * Sem 3 workflow tools (prof samenwerken)
 * Sem 4 stage lopen
 
-Echte opdrachtgevers vanaf begin\
+Echte opdrachtgevers vanaf begin
 
 Arbeids markt (waar gaan fdnd studenten werken)\
 * Digital agency (voor andere websites maken)
@@ -45,15 +45,15 @@ Code breakdown
 
 ## Conclusies:
 Niet alleen het beste werk laten zien aan de nieuwe studenten\
-Miss toch een hoofddoelgroep kiezen? - De wensen liggen misschien steeds verder uit elkaar?\
+Miss toch een hoofddoelgroep kiezen? - De wensen liggen misschien steeds verder uit elkaar?
 
-Ze willen weten wat ze met de studie kunnen worden en waar ze kunnen gaan werken\
+Ze willen weten wat ze met de studie kunnen worden en waar ze kunnen gaan werken
 
 Mijn ideeen voor nieuwe studenten\
 Uitleg praktrijk termen (hover hadden we al wel bedacht)\
 Meelopen knop (of formulier?)\
-Kleine opdrachtjes voor uit proberen? (gaat niet samen met de wensen van de doelgroep opdrachtgevers)\
+Kleine opdrachtjes voor uit proberen? (gaat niet samen met de wensen van de doelgroep opdrachtgevers)
 
 Voor opdrachtgevers en collegas:\
 Uitgelichte projecten (de beste boven aan)\
-Highlights uit de opdracht (sprint resultaten of bevindingen enzo)\
+Highlights uit de opdracht (sprint resultaten of bevindingen enzo)
