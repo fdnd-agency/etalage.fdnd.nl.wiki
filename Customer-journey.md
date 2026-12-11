@@ -2,20 +2,20 @@
 # Onderin zie afbeeldingen van de customer journey en lees je een korte samenvatting van alle Customer journey's.
 
   
-## 1. Opleidingsmanager ( Peter )
-Peter is opleidingsmanager van de associate degree FND. Hij is betrokken bij het goedkeuren van projecten en opdrachten die door studenten worden uitgevoerd. Hij vindt het belangrijk dat projecten aansluiten bij de studie en dat er rekening wordt gehouden met de beschikbare middelen, zoals docenten, lokalen, budget en materialen.
+## 1. Opleidingsmanager ( Petra )
+Petra is opleidingsmanager van de associate degree FND. Ze is betrokken bij het goedkeuren van projecten en opdrachten die door studenten worden uitgevoerd. Ze vindt het belangrijk dat projecten aansluiten bij de studie en dat er rekening wordt gehouden met de beschikbare middelen, zoals docenten, lokalen, budget en materialen.
 
-1. Peter is momenteel in overleg over een nieuwe opdracht bij een nieuwe opdrachtgever. Om deze opdracht goed te kunnen beoordelen, wil hij een duidelijk overzicht hebben van de projecten die in het verleden zijn uitgevoerd en de projecten die momenteel lopen.
+1. Petra is momenteel in overleg over een nieuwe opdracht bij een nieuwe opdrachtgever. Om deze opdracht goed te kunnen beoordelen, wil ze een duidelijk overzicht hebben van de projecten die in het verleden zijn uitgevoerd en de projecten die momenteel lopen.
 
-1. Tijdens het ontdekken van de website krijgt Peter via een meeting meerdere links naar relevante pagina's van de website van FND. Hij bezoekt de website om te bekijken welke projecten er zijn en wat studenten de afgelopen tijd hebben gedaan.
+1. Tijdens het ontdekken van de website krijgt Petra via een meeting meerdere links naar relevante pagina's van de website van FND. Ze bezoekt de website om te bekijken welke projecten er zijn en wat studenten de afgelopen tijd hebben gedaan.
 
-1. Vervolgens wil hij per project kunnen zien in welk leerjaar het project is uitgevoerd, welke studenten eraan hebben gewerkt en welke resultaten zijn behaald. Ook vindt hij het belangrijk dat niet iedereen zomaar alle projecten kan bekijken.
+1. Vervolgens wil ze per project kunnen zien in welk leerjaar het project is uitgevoerd, welke studenten eraan hebben gewerkt en welke resultaten zijn behaald. Ook vindt ze het belangrijk dat niet iedereen zomaar alle projecten kan bekijken.
 
-1. Wanneer Peter een project wil plannen, wil hij inzicht krijgen in de planning, de betrokken personen en de beschikbare middelen. Hij wil weten wie er aan het project meewerkt en of alles goed is geregeld.
+1. Wanneer Petra een project wil plannen, wil ze inzicht krijgen in de planning, de betrokken personen en de beschikbare middelen. Ze wil weten wie er aan het project meewerkt en of alles goed is geregeld.
 
-Peter heeft daarom behoefte aan een overzichtelijke website waarop hij snel de juiste informatie kan vinden. Foto's en video's van eerdere projecten kunnen hem helpen om een beter beeld te krijgen van het werk dat studenten hebben uitgevoerd.  
+Petra heeft daarom behoefte aan een overzichtelijke website waarop ze snel de juiste informatie kan vinden. Foto's en video's van eerdere projecten kunnen haar helpen om een beter beeld te krijgen van het werk dat studenten hebben uitgevoerd.  
 
-**Belangrijkste behoeften van Peter:**
+**Belangrijkste behoeften van Petra:**
 *  Een duidelijk overzicht van alle projecten.
 *  Inzicht in afgeronde en lopende projecten.
 *  Kunnen zien welke studenten aan projecten hebben gewerkt.
@@ -23,7 +23,9 @@ Peter heeft daarom behoefte aan een overzichtelijke website waarop hij snel de j
 *  Overzicht van beschikbare middelen, zoals docenten, lokalen, budget en materialen.
 *  Duidelijke toegang tot de informatie die hij nodig heeft.
 *  Foto's en video's om projecten beter te kunnen beoordelen.
-Conclusie
+
+
+<img width="auto" height="100%" alt="User journey - Manager" src="https://github.com/user-attachments/assets/2762a34f-9066-4699-aeef-0d4ef5f3887a" />
 
 
 ## 2.Nieuwe studenten ( Hassan )
@@ -38,9 +40,7 @@ De belangrijkste behoefte van Hassan verandert dus tijdens zijn reis:
 * Uiteindelijk wil hij inspiratie en kansen vinden voor zijn toekomstige carrière.
 
 
-
-
-<img width="1000" height="1000" alt="Onderbouwing persona-2" src="https://github.com/user-attachments/assets/d298009e-3308-489b-87be-62c13bb3ffa9" />
+<img width="auto" height="100%" alt="User jouney - Nieuwe student" src="https://github.com/user-attachments/assets/2b8e6dfa-ef33-4e84-86b5-447aec9acc50" />
 
 
 ## 3.Opdrachtgever( Narcis)
@@ -63,6 +63,10 @@ Uiteindelijk wil Narcis graag contact opnemen met docenten om te bespreken hoe e
 * Een overzicht van de mogelijkheden en contactpersonen.
 * Informatie over de tijdsinvestering en verwachte resultaten.
 
+
+<img width="auto" height="100%" alt="User journey- Nieuwe klant" src="https://github.com/user-attachments/assets/a7d173c7-9823-456a-9b03-efedbce0968c" />
+
+
 ## 4.Collega's ( Jeffrey)
 
 Jeffrey Rood is 54 jaar en werkt als docent/medewerker bij de opleiding AD FDND aan de Hogeschool van Amsterdam. Hij vindt het belangrijk dat studenten enthousiast worden over de opleiding en een goed beeld krijgen van de verschillende vakken, opdrachten en toekomstige mogelijkheden.
@@ -84,4 +88,7 @@ Belangrijkste behoeften van Jeffrey
 
 ### Conclusie
 Jeffrey wil de etalagewebsite gebruiken als een centraal informatiepunt voor docenten en studenten. Hij heeft vooral behoefte aan overzicht, toegankelijkheid en betere communicatie tussen collega's. Hierdoor kunnen docenten elkaar beter ondersteunen, studenten gerichter begeleiden en toekomstige studenten een duidelijker beeld krijgen van de opleiding.
-<img width="1000" height="700" alt="Onderbouwing persona" src="https://github.com/user-attachments/assets/353a82ba-38b5-4e11-bb8f-0645b55ab486" />
+
+
+<img width="auto" height="100%" alt="User journey - collega" src="https://github.com/user-attachments/assets/32784479-eca3-447d-9434-f46cce909b6c" />
+
