@@ -49,11 +49,17 @@ Miss toch een hoofddoelgroep kiezen? - De wensen liggen misschien steeds verder 
 
 Ze willen weten wat ze met de studie kunnen worden en waar ze kunnen gaan werken
 
-Mijn ideeen voor nieuwe studenten\
+### Mijn ideeen voor nieuwe studenten
 Uitleg praktrijk termen (hover hadden we al wel bedacht)\
 Meelopen knop (of formulier?)\
 Kleine opdrachtjes voor uit proberen? (gaat niet samen met de wensen van de doelgroep opdrachtgevers)
 
-Voor opdrachtgevers en collegas:\
+### Voor opdrachtgevers en collegas:
 Uitgelichte projecten (de beste boven aan)\
 Highlights uit de opdracht (sprint resultaten of bevindingen enzo)
+
+### Uit de lijst van de online open dag
+Knop naar proefles/meelopen\
+Reactie van de opdrachtgever\
+Ervaring van de studenten\
+Iets om mensen met 0 ervaring gerust te stellen\
