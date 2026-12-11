@@ -4,7 +4,8 @@
 Top opleiding 2026
 
 Ai bij fdnd:\
-Assistend dev. Het helpt het maken, meer dan vibe coden
+Eerste jaar niet\
+Tweede jaar Assistend dev
 
 Principes:
 * Toegankelijkheid
