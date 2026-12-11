@@ -12,13 +12,15 @@
 1 - Nieuwe studenten \
 2 - Nieuwe opdrachtgever \
 3 - Collega's FDND \
-4 - Opleidingsmanager budgetteren \
-<img width="1500" height="500" alt="Persona" src="https://github.com/user-attachments/assets/c94bfe99-961d-4730-bd68-727a6fb648dc" />\
+4 - Opleidingsmanager budgetteren 
 
+<img width="500" height="auto" alt="Persona - Nieuwe klant" src="https://github.com/user-attachments/assets/bf55209c-a2e9-4f81-9553-d99b5886ca62" /> 
 
+<img width="500" height="auto" alt="Persona - collega" src="https://github.com/user-attachments/assets/75079dbe-f98e-43b3-88ab-9d921cc3519d" />
 
+<img width="500" height="auto" alt="Persona - Manager" src="https://github.com/user-attachments/assets/77fb9495-8753-4687-b3d1-47d78ab9f070" />
 
-
+<img width="500" height="auto" alt="Persona - Nieuwe student" src="https://github.com/user-attachments/assets/4c2d439c-0982-404e-832e-86f0d2587474" />
 
 
 
