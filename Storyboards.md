@@ -12,3 +12,4 @@ storyboards voor de personas op basis van de customer journey
 
 
 ## Opleidingmanager
+<img width="1000" height="700" alt="Manager storyboard" src="https://github.com/user-attachments/assets/ca97d6e8-df82-4be8-af5a-a807dc4fba65" />
