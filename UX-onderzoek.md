@@ -625,7 +625,40 @@ Het doel is om ervoor te zorgen dat de website op ieder schermformaat toegankeli
 
 # Doelgroep
 <details>
-<summary>Doelgroep</summary>
+<summary>Interviews</summary>
+
+## Uitkomsten/eisen opdrachtgever
+-	Op de detailpagina moeten er een herkenbare preview/demo getoond worden.
+-	Op de detailpagina moet er duidelijk staan wat een project inhoudt.
+-	Toon op de detailpagina of het project nog in ontwikkeling is, op het moment aan gewerkt wordt of als er niet meer gewerkt aan wordt door FDND.
+-	Vermijd op detailpagina’s onnodig technisch taalgebruik.
+-	Afgeronde hoeken blijven gebruiken ter erkenning van de huisstijl.
+-	Houd de vormgeving van knoppen en kaders rustig en consistent.
+-	Zorg dat elementen zoals testimonials netjes op elkaar aansluiten en even lang zijn.
+-	Gebruik visuele elementen om de community en samenwerking binnen FDND te laten zien.
+
+## Uitkomsten/eisen FDND studenten
+-	De etalagewebsite moet overzichtelijk zijn. Er zijn weinig stappen nodig om bij de informatie te komen, zodat het een verbetering is van de methode die ze momenteel gebruiken.
+-	De projecten hebben een herkenbaar logo/titel, je kunt in een oogopslag zien wat je zoekt.
+-	De meningen van docenten en oud studenten is belangrijk bij het inspireren en overtuigen van huidige en potentiële studenten. 
+-	Je herkent FDND aan de huisstijl, voornamelijk de felle kleuren en rondingen van afbeeldingen. Dit moet terugkomen op onze nieuwe site voor sfeer en consistency. 
+-	Op de overzichtspagina moet je kunnen filteren op maker, datum, leerjaar, jaar, project, hoe lang er aan gewerkt.
+-	Projecten moeten visueel worden weergegeven met een demo of op zijn minst een screenshot.
+-	Op de detail pagina’s moet een live link van de website staan, de github link en de namen van de contributors/docenten/studenten plus links naar diens githubs.
+-	De detailpagina hoeft maar kort over de designfase te gaan, focus moet liggen op de development en het doel.
+-	De student moet kunnen inloggen op de etalage website en diens profiel kunnen personaliseren.
+-	Een student moet een eigen detailpagina hebben waar al hun projecten op staan.
+
+
+## Uitkomsten/eisen Potentiele studenten
+-	De website moet duidelijk uitleggen wat FDND is en wat de opleiding inhoudt.
+-	Er moet informatie beschikbaar zijn over het lesprogramma en de vakken van de opleiding.
+-	Projecten moeten een duidelijke beschrijving bevatten, zodat bezoekers snel begrijpen waar een project over gaat.
+-	Op projectdetailpagina's moet informatie beschikbaar zijn over de opdracht, opdrachtgever en design challenge.
+-	Technische begrippen en gebruikte programmeertalen moeten op een begrijpelijke manier worden toegelicht.
+-	Bezoekers moeten relevante projectinformatie kunnen bekijken zonder hiervoor naar GitHub te hoeven gaan.
+-	Bezoekers moeten kunnen zien welke studenten aan een project hebben gewerkt en welke andere projecten zij hebben gemaakt.
+
 
 </details>
 
