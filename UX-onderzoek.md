@@ -1,7 +1,7 @@
 
 # Deskresearch
 <details>
-<summary><strong>Kleur</strong></summary>
+<summary>Kleur</summary>
 
 ## UX-research: kleur in UI-design
 
