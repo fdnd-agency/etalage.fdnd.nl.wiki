@@ -46,3 +46,8 @@
 | W | Algemene info | Er is informatie over de mogelijkheden na het afronden van de opleiding |
 | W | Contact | Er is een chatbot beschikbaar om vragen van bezoekers te beantwoorden |
 </details>
+
+<details>
+<summary>Dotvoting</summary>
+Plaats info hier.
+</details>
