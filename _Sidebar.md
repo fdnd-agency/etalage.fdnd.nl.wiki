@@ -33,7 +33,7 @@
     - [Customer journey](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Customer-journey)
 - [Team De Drie Beren](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Drie-Beren)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/De-Drie-Beren-Debriefing)
-  - [UX Voor-onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-voor-onderzoek)
+  - [UX Voor-onderzoek](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/UX-Voor-onderzoek)
   - [Conceptualisatie](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Conceptualisatie-De-Drie-Beren)
 - [Team De Hobbits](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Team-De-Hobbits)
   - [Debriefing](https://github.com/fdnd-agency/etalage.fdnd.nl/wiki/Debriefing-De-Hobbits)
