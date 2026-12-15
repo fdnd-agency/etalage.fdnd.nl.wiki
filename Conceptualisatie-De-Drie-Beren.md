@@ -139,6 +139,11 @@ Overzicht van de eisen uit het onderzoek (Must / Should / Could) en de punten ui
 
 <details>
 <summary>Dotvoting</summary>
+
+## Dotvoting
+
+Aan de hand van een individuele ideeën generatie hebben we dotvoting gedaan. Hieronder staan de ideeën die ieder drie stemmen hebben gekregen.
+
 ## Algemeen
 
 - De inhoud op een verhalende manier overbrengen: introductie, probleem, proces/ aanpak, resultaat.
