@@ -1,6 +1,7 @@
 <details>
 <summary>Programma van Eisen</summary>
-# Eisen FDND etalagewebsite
+
+# sen FDND etalagewebsite
 
 Overzicht van de eisen uit het onderzoek (Must / Should / Could) en de punten uit "Wat nemen we mee" (Gestemd: wordt verwerkt in het ontwerp).
 
