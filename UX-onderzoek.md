@@ -225,6 +225,14 @@ De oude huisstijl wordt gebruikt als inspiratie voor de dark mode, waarbij donke
 
 Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente manier kunnen worden toegepast en welke kleurcombinaties voldoende contrast bieden. Zo kan de etalagewebsite aansluiten bij de herkenbare FDND-identiteit, terwijl er ruimte blijft voor een eigen visuele uitwerking.
 
+### Conclusie/concrete eisen
+* De bestaande FDND-huisstijl als uitgangspunt gebruiken. (Nieuw & oud kleurenpalet, oud kleurenpalet voor darkmode)
+* Kleur inzetten om belangrijke onderdelen, informatie te benadrukken en overzicht te creëren.
+* Voldoende contrast tussen tekst en achtergrond behouden.
+* Kleuren consequent toepassen voor herkenbaarheid.
+* Rekening houden met kleurenblindheid en andere visuele beperkingen.
+* Een balans vinden tussen een opvallende uitstraling en goede leesbaarheid.
+
 ### Bronnen
 
 - Interaction Design Foundation (IxDF). *Color in UX Design*. https://ixdf.org/literature/topics/color
@@ -611,6 +619,13 @@ Tijdens het ontwerpen in Figma kan ik gebruikmaken van Auto layout om flexibele 
 Ook is het belangrijk om per schermformaat na te denken over de indeling en prioriteit van de content. Op een kleiner scherm kan het bijvoorbeeld nodig zijn om projectkaarten onder elkaar te plaatsen of bepaalde onderdelen anders weer te geven.
 
 Het doel is om ervoor te zorgen dat de website op ieder schermformaat toegankelijk, overzichtelijk en prettig te gebruiken blijft.
+
+### Conclusie
+
+* Auto layout toepassen zodat het frame en de elementen makkelijk schaalbaar zijn.
+* Grids gebruiken om de ontwerpen in een vaste consistente structuur op te bouwen.
+* Beslissen welke content het meest belangrijk is, die content komt als eerste bovenaan bij kleinere schermformaten.
+
 
 ## Bronnen
 - Ardena. (2024, 13 november). *Responsive design in Figma – The ultimate guide*. divRIOTS. https://divriots.com/blog/responsive-design-in-figma-the-ultimate-guide/
@@ -1135,8 +1150,9 @@ Toegankelijkheid vormt daarmee een belangrijk onderdeel van inclusief ontwerpen.
 Voor de FDND-etalagewebsite is toegankelijkheid belangrijk, omdat de website door verschillende mensen bezocht kan worden. Denk aan studenten, docenten, mogelijke samenwerkingspartners en andere geïnteresseerden.
 
 Tijdens het ontwerpen moet daarom rekening worden gehouden met verschillende gebruikers en de manier waarop zij de website gebruiken.
+Door toegankelijkheid vanaf het begin mee te nemen in het ontwerp en dit tijdens het proces te blijven controleren, kan de FDND-website voor een bredere groep bezoekers prettig te gebruiken zijn.
 
-Voor het ontwerp betekent dit onder andere:
+### Conclusie/concrete eisen
 
 - Een duidelijke en herkenbare navigatie.
 
@@ -1152,7 +1168,7 @@ Voor het ontwerp betekent dit onder andere:
 
 - Voldoende kleurcontrast, zoals verder uitgewerkt in het kleuronderzoek.
 
-Door toegankelijkheid vanaf het begin mee te nemen in het ontwerp en dit tijdens het proces te blijven controleren, kan de FDND-website voor een bredere groep bezoekers prettig te gebruiken zijn.
+
 
 ## bronnen
 * Accessible Minds. (2025, 5 maart). Toegankelijk UX-ontwerp: 6 praktische technieken voor betere toegankelijkheid. https://accessibleminds.nl/nieuws/toegankelijke-ux-design-6-praktische-technieken-voor-een-toegankelijk-ontwerp  
