@@ -139,5 +139,43 @@ Overzicht van de eisen uit het onderzoek (Must / Should / Could) en de punten ui
 
 <details>
 <summary>Dotvoting</summary>
-Plaats info hier.
+## Algemeen
+
+- De inhoud op een verhalende manier overbrengen: introductie, probleem, proces/ aanpak, resultaat.
+- Rustige en leesbare kleuren gebruiken voor de achtergrond. De veiligste optie is wit.
+- Gebruik lettertypen die groot genoeg zijn, in een duidelijke leesbare kleur (zoals zwart op een witte achtergrond). Een lettertype dat wordt weergegeven in blokletters.
+- Gebruik afbeeldingen, titels, en categorieën, en geeft de projecten weer als kaarten om duidelijk onderscheid te maken.
+- Testimonials opdrachtgever
+
+## Aandachttrekker
+
+- Meteen openen met een open vraag, waar je later des te meer je over het project leest antwoord op krijgt. Vraag kan ook al op de projectpagina per ieder project laten zien.
+- Een klein pakkend stukje tekst boven aan de pagina (shocking?) over FDND op de projectpagina voor nieuwe bezoekers die FDND nog niet goed kennen.
+- Geef meteen in een pakkende zin weer waar de inhoud over gaat, zodat de lezer weet waar het over gaat meteen weet of het project iets is voor hen. Deel de tekst op in verschillende stukken voor leesbaarheid en makkelijk zoeken.
+
+## Detailpagina
+
+- Onder aan de pagina van iedere detailpagina de contactinformatie doorgeven in de vorm van een visitekaartje dat aansluit met de feel en uiterlijk van het project.
+- In het begin van het project (detailpagina) een korte inhoudsopgave. Wanneer je op een kopje klikt, ga je meteen door naar dat stukje inhoud, zodat je niet helemaal hoeft te scrollen op een one-pager.
+- Je kunt informatie (zoals studenten en docenten namen) (per fase) uitklappen/ inklappen op de detailpagina. Het is niet meteen zichtbaar, je voorkomt rommeligheid.
+- Iedere detailpagina heeft een eigen thema/ huisstijl kleur die past bij het thema van het project.
+- Ieder project bevat een live link naar de bijbehorende website. Deze link kan worden weergegeven als een interessante afbeelding. Niet alleen een saai linkje.
+- Je kunt via een detailpagina van een project doormiddel van tags meteen door navigeren naar een ander soortgelijk project.
+- De afbeeldingen op de projectkaarten rouleren/ veranderen wanneer je hovert (Er speelt een video).
+- Er is een duidelijke terug knop om terug te navigeren naar de projectpagina, wanneer je op de detailpagina van een project bent.
+- Project tijdlijn. Tijdlijn van begin tot oplevering, stap voor stap.
+
+## Open-source en vrijwillig
+
+- In de visie van FDND verwerken dat ze vrijwillig werkt en graag helpt om te leren.
+- Het open-source aspect een eigen sectie geven.
+
+## Filters
+
+- Tags: klikbare labels, makkelijker om te filteren want er staan al keywoorden.
+- Visuele filters: Grote knoppen/afbeeldingen om op een visuele manier te filteren.
+- Een duidelijk menu met categorieën om te filteren. De filters staan ook op de projectkaarten.
+- Niet te veel verschillende filters.
+- De belangrijke informatie en filters over de projecten linksboven in een blokje zetten op de detailpagina's. Je kijkt hier als eerste naar.
+
 </details>
