@@ -884,6 +884,7 @@ Het doel is om ervoor te zorgen dat de website op ieder schermformaat toegankeli
 
 <details>
 <summary>Case studies</summary>
+
 ## Casestudies etalagewebsite FDND
 
 Voor het maken van casestudies hebben we twee onderzoeksvragen opgesteld. Deze onderzoeksvragen zijn van belang voor het ontwerpen van de etalagewebsite. Per vraag onderzoeken we 2 verschillende cases. In de cases analyseren we de etalage- en detailpagina's.
