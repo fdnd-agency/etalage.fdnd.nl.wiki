@@ -2,6 +2,8 @@
 <details>
 <summary>Programma van Eisen (MoSCoW)</summary>
 
+## MoSCoW
+
 | MoSCoW | Categorie | Eis |
 |---|---|---|
 | M | Viewing | Screenshots, een demo of een video kunnen zien op de projectpagina's |
