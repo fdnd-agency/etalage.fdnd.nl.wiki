@@ -1,4 +1,6 @@
 # Programma van Eisen (MoSCoW)
+<details>
+<summary>MoSCoW</summary>
 
 | MoSCoW | Categorie | Eis |
 |---|---|---|
@@ -43,3 +45,4 @@
 | W | Algemene info | Er is informatie beschikbaar over de toelatingseisen en aanmeldprocedure |
 | W | Algemene info | Er is informatie over de mogelijkheden na het afronden van de opleiding |
 | W | Contact | Er is een chatbot beschikbaar om vragen van bezoekers te beantwoorden |
+</details>
