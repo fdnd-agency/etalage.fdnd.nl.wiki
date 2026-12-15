@@ -1,6 +1,6 @@
-# Programma van Eisen (MoSCoW)
+# Concept
 <details>
-<summary>MoSCoW</summary>
+<summary>Programma van Eisen (MoSCoW)</summary>
 
 | MoSCoW | Categorie | Eis |
 |---|---|---|
