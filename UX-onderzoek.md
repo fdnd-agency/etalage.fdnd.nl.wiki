@@ -1176,3 +1176,10 @@ Dit komt uit een andere context, namelijk het Maatschappelijk Project van de opl
 <img width="553" height="387" alt="BS Opdrachtgever" src="https://github.com/user-attachments/assets/e587c3dc-bd23-4f06-b8f9-8ab9dbbf3542" />
 <img width="553" height="387" alt="BS Potentieel Student" src="https://github.com/user-attachments/assets/b73a8697-ba62-41a6-ba23-ef7cfcc2588b" />
 </details>
+
+<details>
+<summary>Empathy maps</summary>
+<img width="596.5" height="auto" alt="empathymap_opdrachtgever" src="https://github.com/user-attachments/assets/98313527-904d-400b-86e5-78259ea9429b" />
+<img width="596.5" height="auto" alt="empathymap_potentieelstudent" src="https://github.com/user-attachments/assets/f369fe73-c9ff-4b4a-a355-05a536e0e47f" />
+<img width="596.5" height="auto" alt="empathymap_fdndstudenten" src="https://github.com/user-attachments/assets/439a7228-ca20-4822-a687-56dc18c0a363" />
+</details>
