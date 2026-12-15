@@ -882,6 +882,156 @@ Het doel is om ervoor te zorgen dat de website op ieder schermformaat toegankeli
 
 </details>
 
+<details>
+<summary>Case studies</summary>
+# Casestudies etalagewebsite FDND
+
+Voor het maken van casestudies hebben we twee onderzoeksvragen opgesteld. Deze onderzoeksvragen zijn van belang voor het ontwerpen van de etalagewebsite. Per vraag onderzoeken we 2 verschillende cases. In de cases analyseren we de etalage- en detailpagina's.
+
+## Onderzoeksvragen
+
+1. Hoe kunnen de (lopende) projecten van FDND op een aantrekkelijke manier worden weergegeven?
+2. Welke informatie moet een detailpagina van een FDND-project bevatten en hoe kunnen we dit het beste en overtuigend overbrengen?
+
+## Criteria
+
+Aan de hand van de twee onderzoeksvragen hebben we criteria opgesteld waarmee we de 4 cases toetsen en vergelijken.
+
+### Vraag 1
+
+| Criterium | Waar letten we op? |
+|---|---|
+| Visuele hiërarchie / scanbaarheid | Wat valt als eerste op? Hoe worden de projecten benadrukt? Duidelijke kopjes, witruimte, groepering? |
+| Navigatie | Welke filters zijn er en hoe werken ze? |
+| Beeldmateriaal | Worden er video's, foto's of animaties gebruikt? |
+| Toegankelijkheid | Leesbaar, contrast, grootte, responsive? |
+| Gebruikerservaring | Wat is prettig en wat is onduidelijk? |
+
+### Vraag 2
+
+| Criterium | Waar letten we op? |
+|---|---|
+| Inhoud | Welke onderdelen zijn er? En in welke volgorde wordt informatie gebracht? |
+| Overtuigingskracht | Hoe wordt de kwaliteit van de projecten bewezen (resultaten, beelden, cijfers, namen, opdrachtgevers)? Reviews? |
+| Call-to-action | Wat is de vervolgstap? Contact? Uitleg hoe je kunt bijdragen? Links? Repository? |
+
+---
+
+## Case 1: Showcase 2026, School of IT
+
+De projectenpagina van The School of Information Technology aan de University of Cape Town.
+
+<https://showcase.sit.uct.ac.za/event/showcase-2026/>
+
+| Criterium | Observaties |
+|---|---|
+| **Visuele hiërarchie / scanbaarheid** | **Projectpagina**<br>De titels, kopjes en buttons zijn groot weergegeven. De buttons zien er klikbaar uit. Wanneer je er met hover overheen beweegt, veranderen ze van kleur en bewegen ze naar voren en achteren.<br><br>Voornamelijk de hero en navigatie ogen rommelig door het gebruik van witruimte en containers. Sommige containers bewegen hetzelfde als de buttons wanneer je hovert, maar zijn niet klikbaar.<br><br>Projecten worden als kaarten weergegeven. Ze staan gegroepeerd met een afbeelding, titel, informatie en een kleine preview van de inhoud.<br><br>**Detailpagina**<br>Aandacht gaat meteen naar de titel van het project, met belangrijke categorieën eronder. De titel is groot en heeft een andere kleur dan de rest van de tekst. Ook wordt het ondersteund met een banner.<br><br>Voornamelijk het begin van de pagina is overzichtelijk, maar wanneer je naar beneden scrolt, wordt het rommelig. Ook hier komt dat door de grote hoeveelheid witruimte. Dit wordt veroorzaakt doordat er niet genoeg cards of containers met content zijn om de witruimte op te vullen. |
+| **Navigatie** | Er zijn 2 verschillende navigatiemenu's. Je kunt filteren door middel van categorieën (opleidingsniveau), die ook bij de projecten worden weergegeven. De tweede optie geeft de mogelijkheid om ook te filteren op partners en groepen.<br><br>De twee menu's worden op een heel andere manier weergegeven, wat het verwarrend maakt. Ook staan de categorieën in groene bubbels, die er visueel niet klikbaar uitzien.<br><br>Op de kaarten van de projecten staat de bijbehorende groene bubbel weer weergegeven, wat correlatie geeft. Wanneer je hierop klikt, ga je niet naar het project zelf, maar naar een pagina met projecten die onder dezelfde categorie vallen. Om bij het project te komen, moet je specifiek op "Learn more" of de afbeelding klikken. Je kunt niet overal op de card zelf klikken.<br><br>De categorie staat vervolgens weer op de detailpagina weergegeven, niet klikbaar.<br><br>Om terug te gaan vanuit een detailpagina klik je op "All". Dit is geen duidelijke button en is klein, in blauw weergegeven, bovenaan in het midden van de pagina. Er is geen correlatie met het homescreen en het is onduidelijk dat dit bedoeld is om terug te navigeren. |
+| **Beeldmateriaal** | De projecten worden gepresenteerd door middel van een banner. Dit geeft een eerste impressie van het project. Verdere content staat alleen onderaan de detailpagina's. |
+| **Toegankelijkheid** | De homepage bevat een grijze hero met oranje tekst. Deze kleuren hebben weinig contrast en zijn lastig te lezen.<br><br>Informatieve tekst is groot en in verschillende tinten grijs. Deze kleur is rustig voor de ogen, maar wel duidelijk leesbaar.<br><br>Onderscheid in tekst wordt gemaakt door middel van dikgedrukte tekst en tekstgrootte.<br><br>De site heeft geen darkmode. |
+| **Gebruikerservaring** | Duidelijke kaarten voor de projecten en veel categorieën om op te sorteren. Ook hebben de projecten een duidelijke banner, titel en aangegeven categorieën. Alles is erg rommelig, met veel witruimte en geen samenhang. Ook is het (persoonlijke smaak) een best lelijke site. |
+| **Inhoud** | De projecten bieden weinig informatie, vaak alleen een korte abstract en een paar afbeeldingen. |
+| **Overtuigingskracht** | Er zijn bij veel projecten een paar afbeeldingen zichtbaar. Ook hebben sommige projecten een document beschikbaar met extra informatie met cijfers. Daarbuiten is het taalgebruik erg professioneel. Er is geen twijfel aan de kwaliteit van het project zelf. |
+| **Call-to-action** | Er is alleen contactinformatie naar de opleiding zelf, maar niet voor de projecten. |
+
+### Do's
+
+- Projectkaarten met een korte preview van het project: beeld, titel, korte info en labels.
+- Hover-feedback op klikbare elementen, zoals buttons.
+- Banners bij projectpagina's.
+- Categorielabels en filters.
+- Professionele en heldere taal.
+
+### Don'ts
+
+- Geen twee verschillende navigatiemenu's.
+- Geen kleuren gebruiken met weinig contrast.
+- Gebruik geen kleine, onopvallende terugknop.
+- Laat geen grote, lege vakken ontstaan wanneer er informatie mist.
+
+---
+
+## Case 2: BREYDAQS
+
+Poolse designstudio.
+
+<https://www.breydaqs.com/en/work>
+
+| Criterium | Observaties |
+|---|---|
+| **Visuele hiërarchie / scanbaarheid** | **Projectpagina**<br>Het aantal projecten staat direct groot bovenaan de pagina. Ook zijn de projecten op volgorde genummerd, met jaartal en diensten. Dit geeft een duidelijk ritme en volgorde.<br><br>De kaarten zijn compact, met naam, diensten en soms een opvallend resultaat.<br><br>De grootte van titels, het kleurgebruik en de witruimte zijn leesbaar, duidelijk en overzichtelijk. Buiten de projecten is de site volledig zwart-wit.<br><br>**Detailpagina**<br>De pagina begint met "case study". Ook is er een grote titel met daaronder een blokje met jaar, scope en sector direct zichtbaar. Daarna volgt de inhoud van het project. De inhoud is opgedeeld in een hoofdafbeelding, resultaten en andere duidelijke koppen. Dit maakt de detailpagina makkelijk scanbaar. |
+| **Navigatie** | Je kunt direct op een project klikken wanneer je eroverheen hovert. Niet alle kaarten werken: meerdere kaarten brengen je niet naar een detailpagina, maar naar boven aan de pagina of naar de live website. Ook hebben de detailpagina's geen terugknop. Om terug te navigeren naar de projectpagina moet je dat doen via het hoofdmenu. De site bevat categorieën om de projecten op te filteren. |
+| **Beeldmateriaal** | Op de projectpagina laat ieder project meerdere afbeeldingen zien in een slideshow wanneer je eroverheen hovert. De detailpagina's bevatten drie afbeeldingen: de homepage, een chatvoorbeeld en het dashboard. Ook hebben ze merchandise. Onderaan de projecten staat ook een live link naar de website. |
+| **Toegankelijkheid** | De site is beschikbaar in drie talen. Ook is er een knop genaamd "invert colours". Hierdoor worden de kleuren omgedraaid en verandert de site eigenlijk in een dark-modeversie. De site bevat alt-tekst. Er is hoog contrast en alle tekst is goed (groot genoeg) leesbaar. |
+| **Gebruikerservaring** | Het is een creatieve en overzichtelijke site, met veel animaties tussen het wisselen van pagina's. De site heeft een eigen stijl. Niet alles werkt goed en ook zijn niet alle categorieën om op te filteren heel nuttig, aangezien er maar 9 projecten zijn, die niet allemaal klikbaar zijn. Dit maakt het een beetje verwarrend. |
+| **Inhoud** | De detailpagina's bevatten veel geordende informatie. De informatie geeft het project voornamelijk inhoudelijk weer: probleem, oplossing, resultaat. Er is geen informatie over de rollen van de makers, werkwijze, etc. |
+| **Overtuigingskracht** | Er zijn concrete resultaten te zien, zoals omzet en samenwerkingen. Ook bevatten de detailpagina's cijfers. Ze maken gebruik van professioneel en helder taalgebruik. |
+| **Call-to-action** | Elke pagina heeft onderaan een "get in touch". Ook heeft de site een pagina met "contact us". |
+
+### Do's
+
+- De informatie op de detailpagina's volgt een verhaal met probleem, aanpak en resultaat.
+- Elk project begint met een blokje feiten. Dit trekt meteen de aandacht.
+- Vervolgstappen per pagina: het bekijken van de live website en contactinformatie.
+- Creatieve en interessante eigen stijl.
+
+### Don'ts
+
+- Niet alles werkt goed op de site, wat het verwarrend maakt. Alles wat klikbaar is, moet hetzelfde werken voor consistentie.
+
+---
+
+## Case 3: BITWIP
+
+Een Frans tech- en creative-communicationsbureau.
+
+<https://www.bitwip.fr/en/about>
+
+| Criterium | Observaties |
+|---|---|
+| **Visuele hiërarchie / scanbaarheid** | **Projectpagina**<br>Bovenaan de pagina staat meteen een bewijs van kwaliteit: "meer dan 100 organisaties sinds 2012".<br><br>De projecten staan weergegeven als kaarten en je hebt de mogelijkheid om ze in twee verschillende soorten grids te zetten. Elk kaartje bestaat uit een titel, afbeelding en labels. Het is niet een one-pager. Onderaan de pagina staan paginanummers om meerdere projecten te bekijken.<br><br>De pagina oogt in het mosaic een beetje rommelig. De projecten zijn al erg kleurrijk door de grote afbeeldingen. De verschillende groottes gecombineerd maken het onoverzichtelijk. Ook beweegt er veel tegelijkertijd. De muiscursor is aangepast (met tekst wanneer je op een project kunt klikken) en veel dingen waar je overheen hovert veranderen van afbeelding, richting of kleur.<br><br>**Detailpagina**<br>Een titel met een pakkende, inhoudelijke zin (intro) en een banner staan bovenaan. Extra informatie wordt zichtbaar wanneer je scrolt. Als tweede is groot een kernvraag zichtbaar. Dit trekt de aandacht en laat je nadenken. In ditzelfde blok staat praktische informatie zoals locatie, client, industrie, etc.<br><br>De inhoud is opgesteld als een verhaal, met eerst de challenge, vervolgens de solution en de results. Dit staat onder duidelijke kopjes.<br><br>Helemaal onderaan de pagina zie je de galerij met foto's en daaronder contactinformatie. |
+| **Navigatie** | Je kunt de projecten op drie verschillende manieren filteren, door middel van industrie, service en locatie. Dit staat bij de projecten op de projectpagina en op de detailpagina's.<br><br>De detailpagina's bevatten geen duidelijke terugknop om terug te gaan naar de projectpagina. Wel bevatten ze een knop met "view the visuals" die je meteen meeneemt naar de galerij. |
+| **Beeldmateriaal** | Iedere projectkaart bevat een slideshow van afbeeldingen wanneer je hovert. Op de detailpagina's bevatten de projecten veel verschillende vormen van beeldmateriaal, voornamelijk afbeeldingen in een galerij, maar bijvoorbeeld ook video's en voorbeeldposts van sociale media. |
+| **Toegankelijkheid** | De afbeeldingen bevatten beschrijvende alt-tekst. De site bevat zowel een light als een dark mode. Er is niet altijd veel contrast tussen de achtergrond en tekst. De tekst op de projectpagina is bijvoorbeeld grijs op zwart.<br><br>Ook kun je ervoor kiezen om de projecten in een grid te bekijken, voor wanneer het mosaic onoverzichtelijk is. |
+| **Gebruikerservaring** | Je komt snel bij projecten die je zoekt door middel van de filters. Elke kaart heeft een duidelijke titel en afbeelding. De site is speels, met veel bewegende visuals, wat leuk is maar soms ook verwarrend. De aangepaste muiscursor geeft een unieke touch.<br><br>De projecten laten geen voortgang zien. Zijn ze nu bezig of al afgerond? |
+| **Inhoud** | De detailpagina bevat de uitdaging met doelen, de oplossing, een lijst met opgeleverde onderdelen, technische cijfers en een galerij.<br><br>Ook zie je dingen terug die je normaal niet terugziet, zoals toegankelijkheid, talen, SEO, prestaties, URL's, etc. |
+| **Overtuigingskracht** | De projecten bevatten concrete cijfers, met bronvermelding en datum. Ook staan er links naar live websites en sociale-mediaposts. Er is dus een overvloed aan controleerbare informatie. |
+| **Call-to-action** | Iedere detailpagina heeft een knop die je verder brengt naar de live website. Ook zijn er knoppen met "contact us" in het hoofdmenu bovenaan de pagina en onderaan de pagina in de footer. |
+
+### Do's
+
+- Kaarten met een vaste opbouw en gelijke vormen.
+- Aangeven of de projecten lopend, nieuw of afgerond zijn.
+- De volledige projectkaart klikbaar maken.
+- Filters, en een status met welke filters actief zijn.
+- Versies van de site in meerdere talen.
+- Een herkenbare stijl (huisstijl).
+
+### Don'ts
+
+- Paginering op de projectpagina.
+- Geen afleidende animaties, die kunnen zorgen voor rommeligheid en onoverzichtelijkheid.
+- Geen labels op kaarten die niet klikbaar zijn of niet als filter werken.
+- Maak niet alleen mooie claims, onderbouw alles met bewijs.
+
+---
+
+## Wat nemen we mee?
+
+Er zijn een paar belangrijke inzichten die we bij elke site terug zien komen. Dit zijn observaties waar we rekening mee gaan houden bij het ontwerpen van onze eigen etalagepagina.
+
+- Op de overzichtspagina worden de projecten consistent (als kaarten) gepresenteerd, met minimaal een afbeelding, titel en filters.
+- De etalagepagina is een one-pager.
+- Er worden filters gebruikt om de projecten te kunnen categoriseren.
+- De informatie op de detailpagina's wordt verhalend verteld.
+- Er is bewijsmateriaal zoals cijfers, foto's, documenten en opdrachtgevers om de informatie te ondersteunen en om te overtuigen.
+- Je kunt op de detailpagina in één oogopslag zien waar het project over gaat, met kort de nodige informatie en filters (bijvoorbeeld door middel van een banner en titel).
+- Er is genoeg contrast tussen voor- en achtergrond, de lettertypes zijn groot genoeg en leesbaar.
+- We letten op de hoeveelheid witruimte, kaders en buttons om onoverzichtelijkheid te voorkomen.
+- Consistentie in buttons en filters op het gebied van klikbaarheid.
+
+</details>
+
 # Doelgroep
 <details>
 <summary>Interviews</summary>
@@ -1176,251 +1326,3 @@ Er zijn een paar belangrijke inzichten die we bij elke site terug zien komen. Di
 - Consistentie in buttons en filters op het gebied van klikbaarheid.
 
 </details>
-
-<details>
-<summary>Toegankelijkheid</summary>
-
-## 1. Wat is toegankelijkheid 
-Toegankelijkheid in design is belangrijk om ervoor te zorgen dat zoveel mogelijk mensen een digitaal product kunnen gebruiken. Een toegankelijk ontwerp houdt rekening met mensen met verschillende beperkingen en behoeften, zodat zij een website of applicatie zo zelfstandig mogelijk kunnen gebruiken. 
-
-Toegankelijkheid is niet alleen belangrijk voor mensen met een permanente beperking. Ook tijdelijke of situationele omstandigheden kunnen invloed hebben op hoe iemand een product gebruikt. Denk bijvoorbeeld aan iemand die zijn arm heeft geblesseerd, een telefoon gebruikt in fel zonlicht of een video probeert te bekijken in een luidruchtige omgeving. 
-
-Je kunt dus ook tijdelijk of door je omgeving beperkt worden in de manier waarop je een product gebruikt. Door hier rekening mee te houden, maak je een ontwerp bruikbaar voor een grotere groep mensen. 
-
-## 2. Toegankelijkheid en gebruiksvriendelijkheid
-Toegankelijkheid en gebruiksvriendelijkheid lijken op elkaar, maar hebben allebei een eigen focus. 
-
-Toegankelijkheid richt zich op het wegnemen van barrières, zodat mensen met verschillende mogelijkheden een website of applicatie kunnen gebruiken. 
-
-Gebruiksvriendelijkheid richt zich op hoe gemakkelijk, efficiënt en prettig iemand een product kan gebruiken. Hierbij kijk je bijvoorbeeld naar de navigatie, de structuur en hoe snel iemand een bepaalde taak kan uitvoeren. 
-
-De begrippen overlappen elkaar, maar betekenen niet hetzelfde. Een website kan er overzichtelijk en gebruiksvriendelijk uitzien, maar alsnog ontoegankelijk zijn voor iemand die een screenreader gebruikt
-
-## 3. De vier kernprincipes van toegankelijkheid (WCAG
-De Web Content Accessibility Guidelines (WCAG) zijn internationale richtlijnen voor de toegankelijkheid van webcontent. Deze richtlijnen zijn opgebouwd rond vier belangrijke principes. 
-
-### 3.1 Waarneembaarheid
-Informatie en onderdelen van een interface moeten op verschillende manieren waarneembaar zijn. Niet iedere gebruiker kan bijvoorbeeld tekst, afbeeldingen of geluid op dezelfde manier waarnemen.
-
-Denk hierbij aan:
-
-- Voldoende contrast tussen tekst en achtergrond.
-
-- Leesbare tekst en een duidelijke lettergrootte.
-
-- Alternatieve teksten bij betekenisvolle afbeeldingen.
-
-- Ondertiteling of een transcript bij video's en audio.
-
-- Informatie niet alleen met kleur overbrengen.
-
-
-### 3.2 Bedienbaarheid
-Gebruikers moeten de interface en navigatie op verschillende manieren kunnen bedienen. Niet iedereen gebruikt een muis of touchscreen.
-
-Denk hierbij aan:
-
-- De website volledig met een toetsenbord kunnen bedienen.
-
-- Een duidelijke focusindicator laten zien wanneer iemand met het toetsenbord navigeert.
-
-- Voldoende grote en goed bereikbare interactieve elementen.
-
-- Geen functies aanbieden die alleen met een muis te gebruiken zijn.
-
-### 3.3 begrijpelijkheid
-De inhoud en functionaliteiten van een website moeten duidelijk en voorspelbaar zijn. Gebruikers moeten begrijpen waar ze zijn en hoe ze bepaalde acties kunnen uitvoeren.
-
-Denk hierbij aan:
-
-- Duidelijke en begrijpelijke teksten.
-
-- Een consistente navigatie en indeling.
-
-- Herkenbare knoppen en interactieve elementen.
-
-- Duidelijke foutmeldingen bij formulieren.
-
-
-### 3.4 robuustheid
-Content moet betrouwbaar werken met verschillende apparaten, browsers en hulpmiddelen. Denk hierbij aan assistieve technologieën, zoals screenreaders. 
-
-De website moet zo worden opgebouwd dat deze technologieën de inhoud en functionaliteiten goed kunnen herkennen en interpreteren. 
-
-Deze vier principes vormen de basis voor de WCAG-richtlijnen en helpen ontwerpers en ontwikkelaars om toegankelijkere websites te maken. 
-
-## 4. Toegankeliijkheid tijdens het ontwerpproces
-Het is belangrijk om vanaf het begin van het ontwerpproces rekening te houden met toegankelijkheid. Wanneer je dit pas achteraf controleert, kan het nodig zijn om grote delen van het ontwerp aan te passen.
-
-Tijdens het ontwerpen kun je bijvoorbeeld rekening houden met:
-
-- **Kleurcontrast:** Zorg voor voldoende contrast tussen tekst, achtergronden en interactieve elementen.
-
-- **Typografie:** Gebruik goed leesbare lettertypes en voldoende grote tekst.
-
-- **Afbeeldingen:** Gebruik alternatieve teksten voor afbeeldingen die belangrijke informatie overbrengen.
-
-- **Navigatie:** Zorg voor een duidelijke en logische structuur.
-
-- **Interactieve elementen:** Maak knoppen, links en formulieren herkenbaar en zorg dat ze met een toetsenbord te bedienen zijn.
-
-- **Feedback:** Geef duidelijke feedback wanneer iemand een actie uitvoert of een fout maakt. Vertrouw hierbij niet alleen op kleur.
-
-- **Animaties:** Houd rekening met gebruikers die gevoelig zijn voor beweging. Beperk onnodige animaties en respecteer waar mogelijk de instelling voor verminderde beweging.
-
-Ook bij het maken van een designsysteem is het belangrijk om toegankelijkheid mee te nemen. Denk bijvoorbeeld aan kleuren, tekstgroottes, buttons en verschillende statussen van interactieve elementen. Door hier vaste uitgangspunten voor te bepalen, kun je toegankelijkheid consistenter toepassen in het ontwerp.
-
-## 5. Ontwerpen voor verschillende gebruikers
-Niet iedereen gebruikt een website op dezelfde manier. Sommige mensen gebruiken een screenreader, anderen navigeren alleen met een toetsenbord of hebben moeite met kleine tekst en lage contrasten.
-
-Daarom is het belangrijk om tijdens het ontwerpproces rekening te houden met verschillende gebruikers en hun behoeften.
-
-Je kunt dit bijvoorbeeld doen door:
-
-- Interviews af te nemen met gebruikers met verschillende beperkingen.
-
-- Gebruikersscenario's op te stellen.
-
-- Een User Journey te maken en mogelijke obstakels in kaart te brengen.
-
-- Gebruikersonderzoeken en usabilitytests uit te voeren.
-
-Door gebruikers met verschillende behoeften bij het ontwerpproces te betrekken, kun je ontdekken waar iemand tegenaan loopt. Zo kun je problemen al vroeg herkennen en verbeteren.
-
-Wanneer het lastig is om gebruikers uit een bepaalde doelgroep te betrekken, kun je hulpmiddelen gebruiken om je meer in te leven in hun ervaringen. Een voorbeeld hiervan is Cards for Humanity: [https://cardsforhumanity.frog.c](https://cardsforhumanity.frog.co/)
-
-## 6. Zes ontwerpprincipes voor digitale toegankelijkheid
-Naast de vier WCAG-principes zijn er ook praktische ontwerpprincipes die kunnen helpen om toegankelijkheid mee te nemen tijdens het ontwerpproces.
-
-### 6.1 ontwerp voor mensen
-Betrek verschillende doelgroepen bij het ontwerpproces. Denk hierbij aan mensen met een visuele, auditieve, motorische of cognitieve beperking. Door interviews en gebruikerstests uit te voeren, kun je ontdekken welke obstakels gebruikers ervaren.
-
-### 6.2 Vind momenten van exclusie
-Kijk kritisch naar de manier waarop verschillende gebruikers door je product navigeren. Waar kunnen mensen tegen problemen aanlopen? Je kunt bijvoorbeeld een User Journey maken en deze bekijken vanuit het perspectief van verschillende gebruikers. 
-
-### 6.3 Kijk naar de situatie
-Niet alleen de gebruiker zelf, maar ook de omgeving kan invloed hebben op de ervaring.
-
-Denk bijvoorbeeld aan:
-
-- Een rustige of juist luidruchtige omgeving.
-
-- Fel zonlicht of een donkere omgeving.
-
-- Afleiding door een drukke omgeving.
-
-- Tijdsdruk, bijvoorbeeld in het openbaar vervoer.
-
-- Tijdelijke beperkingen, zoals een blessure.
-
-Door rekening te houden met verschillende situaties, kun je een ontwerp maken dat onder meer omstandigheden goed blijft werken.
-
-### 6.4 Bied een gelijkwaardige ervaring
-Zorg ervoor dat gebruikers dezelfde belangrijke informatie en functionaliteiten kunnen bereiken, ook wanneer zij het product op een andere manier gebruiken. 
-
-Denk bijvoorbeeld aan alt-teksten bij betekenisvolle afbeeldingen, ondertiteling bij video's en transcripten bij audio. Deze alternatieven moeten zoveel mogelijk dezelfde belangrijke informatie overbrengen als de oorspronkelijke content. 
-
-### 6.5 Houd het simpel en consistent
-Zorg voor een duidelijke structuur en maak het ontwerp niet onnodig ingewikkeld. Gebruikers moeten gemakkelijk kunnen begrijpen waar ze informatie kunnen vinden en hoe ze bepaalde acties uitvoeren. 
-
-Denk hierbij aan een duidelijke visuele hiërarchie, consistente navigatie, herkenbare patronen en begrijpelijke teksten. 
-
-### 6.6 Geef gebruikers controle
-Geef gebruikers waar mogelijk controle over hun eigen ervaring. Niet iedereen heeft dezelfde voorkeuren of behoeften.
-
-Denk bijvoorbeeld aan:
-
-- De mogelijkheid om tekst te vergroten.
-
-- Ondersteuning voor hoog contrast.
-
-- De mogelijkheid om animaties te verminderen.
-
-- Ondertiteling bij video's.
-
-Het is belangrijk dat je ontwerp ook goed samenwerkt met bestaande toegankelijkheidsinstellingen van apparaten en browsers.
-
-## 7. Toegankelijkheid testen
-Tijdens het ontwerpen en ontwikkelen van een website is het belangrijk om regelmatig te controleren of het ontwerp toegankelijk is. Je kunt namelijk niet altijd aan de buitenkant zien of een website voor iedereen goed te gebruiken is.
-
-Er zijn verschillende manieren om toegankelijkheid te controleren.
-
-**Automatische controles**
-
-Met online tools kun je bepaalde onderdelen van een website controleren. Denk bijvoorbeeld aan:
-
-- WAVE: controleert onder andere kleurcontrast, ontbrekende alt-teksten en mogelijke problemen in de structuur.
-
-- Lighthouse: heeft een toegankelijkheidscontrole waarmee je verschillende problemen kunt ontdekken.
-
-- WebAIM Contrast Checker: controleert of tekst en achtergrond voldoende contrast hebben.
-
-Deze tools kunnen helpen om problemen te ontdekken, maar kunnen niet alles controleren. Een tool kan bijvoorbeeld aangeven dat een afbeelding een alt-tekst heeft, maar niet beoordelen of die tekst ook daadwerkelijk een goede beschrijving is.
-
-**Handmatig testen**
-
-Naast automatische controles is het belangrijk om een website ook handmatig te testen. Dit kun je bijvoorbeeld doen door:
-
-- De website volledig met het toetsenbord te bedienen.
-
-- Te controleren of de focusvolgorde logisch is.
-
-- De website te bekijken met verschillende zoomniveaus.
-
-- Te controleren of informatie ook zonder kleur te begrijpen is.
-
-- Een screenreader te gebruiken.
-
-**Testen met gebruikers**
-
-Een andere belangrijke stap is het testen met echte gebruikers. Mensen met verschillende beperkingen kunnen tegen problemen aanlopen die je zelf misschien niet opmerkt.
-
-Door verschillende gebruikers bij het testen te betrekken, kun je ontdekken of de website daadwerkelijk prettig en toegankelijk te gebruiken is
-
-## 8. Verschil tussen toegankelijkheid en inclusief ontwerpen
-Toegankelijkheid en inclusiviteit zijn nauw met elkaar verbonden, maar betekenen niet helemaal hetzelfde. 
-
-Toegankelijk ontwerpen richt zich op het wegnemen van barrières die ervoor zorgen dat mensen een product niet kunnen gebruiken. Hierbij kun je denken aan de WCAG-richtlijnen, toetsenbordbediening, kleurcontrast en ondersteuning voor screenreaders. 
-
-Inclusief ontwerpen kijkt breder naar de diversiteit van gebruikers. Hierbij houd je niet alleen rekening met mensen met een beperking, maar ook met verschillen in bijvoorbeeld leeftijd, taal, digitale vaardigheden, cultuur en achtergrond. 
-
-Een website kan dus aan de toegankelijkheidsrichtlijnen voldoen, maar alsnog niet voor iedereen prettig of begrijpelijk zijn. Denk bijvoorbeeld aan een website die technisch toegankelijk is, maar ingewikkelde teksten gebruikt die voor sommige bezoekers moeilijk te begrijpen zijn. 
-
-Toegankelijkheid vormt daarmee een belangrijk onderdeel van inclusief ontwerpen. 
-
-## 9. Toepassing op de FDND website
-Voor de FDND-etalagewebsite is toegankelijkheid belangrijk, omdat de website door verschillende mensen bezocht kan worden. Denk aan studenten, docenten, mogelijke samenwerkingspartners en andere geïnteresseerden.
-
-Tijdens het ontwerpen moet daarom rekening worden gehouden met verschillende gebruikers en de manier waarop zij de website gebruiken.
-Door toegankelijkheid vanaf het begin mee te nemen in het ontwerp en dit tijdens het proces te blijven controleren, kan de FDND-website voor een bredere groep bezoekers prettig te gebruiken zijn.
-
-### Conclusie/concrete eisen
-
-- Een duidelijke en herkenbare navigatie.
-
-- Leesbare typografie en een logische hiërarchie.
-
-- Duidelijke knoppen en interactieve elementen.
-
-- Een consistente indeling van projectpagina's.
-
-- Rekening houden met toetsenbordbediening en screenreaders.
-
-- Animaties en overgangen op een manier toepassen die de gebruiker niet hindert.
-
-- Voldoende kleurcontrast, zoals verder uitgewerkt in het kleuronderzoek.
-
-
-
-## bronnen
-* Accessible Minds. (2025, 5 maart). Toegankelijk UX-ontwerp: 6 praktische technieken voor betere toegankelijkheid. https://accessibleminds.nl/nieuws/toegankelijke-ux-design-6-praktische-technieken-voor-een-toegankelijk-ontwerp  
-
-* Havinga, J. (z.d.). Het verschil tussen accessibility, toegankelijkheid en inclusie. Keen Public. https://www.keen.design/nl/keenpublic/blog/wat-is-het-verschil-tussen-accessibility-toegankelijkheid-en-inclusie  
-
-* Stichting Accessibility. (z.d.). UX design: Voor een toegankelijke en effectieve user experience. https://www.accessibility.nl/ux-design  
-
-* World Wide Web Consortium. (2023, 5 oktober). Web Content Accessibility Guidelines (WCAG) 2.2. https://www.w3.org/TR/WCAG22/  
-
-</details>
-
-
