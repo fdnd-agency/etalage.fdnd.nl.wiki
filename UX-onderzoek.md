@@ -1033,7 +1033,7 @@ Er zijn een paar belangrijke inzichten die we bij elke site terug zien komen. Di
 
 </details>
 
-# Doelgroep Onderzoek
+# Doelgroep
 <details>
 <summary>Interviews</summary>
 
