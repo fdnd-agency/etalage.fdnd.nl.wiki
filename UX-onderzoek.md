@@ -1,5 +1,5 @@
 
-# Kleur
+# Deskresearch
 <details>
 <summary><strong>Kleur</strong></summary>
 
@@ -242,7 +242,6 @@ Bij het verdere ontwerp wordt onderzocht hoe deze kleuren op een consistente man
 
 </details>
 
-# Typografie
 <details>
 <summary>Typografie</summary>
 
@@ -375,7 +374,6 @@ Anatomie van een font: <https://visme.co/blog/type-anatomy/>
 
 </details> 
 
-# Compositie
 <details>
 <summary>Compositie</summary>
 
@@ -489,7 +487,6 @@ Voor het maken van een website voor FDND gaan we verschillende principes van com
 - Johnson, R. (2026, 19 november). *How to Use the Gutenberg Diagram in UI/UX Design.* Three Seven Marketing. <https://www.threesevenmarketing.com/blog/the-gutenburg-diagram-in-design/>
 </details>
 
-# Responsive
 <details>
 <summary>Responsive</summary>
 
@@ -783,7 +780,6 @@ Dit komt uit een andere context, namelijk het Maatschappelijk Project van de opl
 </details>
 
 
-# Portofolio/case studies
 <details>
 <summary>Case studies</summary>
 # Casestudies etalagewebsite FDND
@@ -934,7 +930,6 @@ Er zijn een paar belangrijke inzichten die we bij elke site terug zien komen. Di
 
 </details>
 
-# Toegankelijkheid
 <details>
 <summary>Toegankelijkheid</summary>
 
