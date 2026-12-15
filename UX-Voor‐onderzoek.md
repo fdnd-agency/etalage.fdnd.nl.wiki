@@ -1074,6 +1074,7 @@ Er zijn een paar belangrijke inzichten die we bij elke site terug zien komen. Di
 
 <details>
 <summary>Opdrachtgever Desk research</summary>
+
 ## Hoe beoordelen opdrachtgevers een agency?
 
 Opdrachtgevers zitten meestal al in een vergevorderd stadium: ze weten voor welk project ze een agency willen inzetten. Ze beoordelen een agency op portfolio, case studies, visie en de samenwerking zelf.
