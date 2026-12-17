@@ -1111,6 +1111,237 @@ Er zijn een paar belangrijke inzichten die we bij elke site terug zien komen. Di
 </details>
 
 # Doelgroep
+
+<details>
+<summary>User Stories</summary>
+
+## Student binnen FDND
+
+*Kernbehoeften: eigen werk laten zien, regie over gegevens, overzicht in planning*
+
+| Ik wil... | Zodat... |
+|---|---|
+| de projecten waar ik aan heb gewerkt aan mijn vrienden laten zien | ik cool en succesvol overkom |
+| zien hoever ik ben in mijn sprint, wanneer sprint reviews zijn en hoeveel sprints ik nog te gaan heb | ik mijn schoolplanning hierop kan aanpassen |
+| zien wanneer ik vakantie heb | ik rekening kan houden met buitenschoolse activiteiten, zoals werk |
+| de projecten bekijken en mezelf informeren | ik kan bepalen aan welke projecten ik in de toekomst zou kunnen en willen werken |
+| mijn projecten laten zien aan potentiële stages of werkgevers | ik een grotere kans heb op een baan in dit vakgebied |
+| dat mijn naam en rol correct bij een project staan | mijn aandeel erkend wordt en ik het kan gebruiken in sollicitaties |
+| aangeven welke gegevens van mij openbaar worden getoond (naam, foto, links) | ik zelf bepaal wat er van mij online staat |
+| op een projectpagina doorklikken naar het portfolio of LinkedIn-profiel van teamleden | bezoekers direct contact met ons kunnen opnemen |
+| een directe, deelbare link per project hebben | ik mijn werk makkelijk kan delen op LinkedIn, in een cv of in een sollicitatiemail |
+| op een projectpagina screenshots, een demo of een video zien | ik het resultaat kan laten zien zonder eerst een site te hoeven openen |
+| terugvinden aan welk project ik heb gewerkt | ik dit ook op mijn eigen portfoliowebsite kan zetten |
+| kijken of de FDND-pagina goed werkt | de pagina toegankelijk is voor bezoekers |
+| doorklikken naar de live website of de repository van een project | ik kan zien hoe het resultaat en de code eruitzien |
+| projecten filteren op onderwerp, jaar of gebruikte technieken | ik snel projecten vind die passen bij wat ik wil leren |
+
+---
+
+## Student buiten FDND, binnen de HvA
+
+*Kernbehoeften: oriëntatie, samenwerking*
+
+| Ik wil... | Zodat... |
+|---|---|
+| mezelf informeren over het doel van FDND | ik duidelijkheid krijg over mijn overstapkeuze |
+| informatie opdoen over lopende projecten | ik in de toekomst met FDND kan samenwerken |
+
+---
+
+## Student buiten FDND, buiten de HvA
+
+*Kernbehoeften: inspiratie, oriëntatie, doorstuderen*
+
+| Ik wil... | Zodat... |
+|---|---|
+| bekijken wat de opleiding FDND allemaal doet | ik mezelf kan inspireren, aangezien ik een soortgelijke opleiding doe |
+| zien hoe ze binnen FDND werken | ik dezelfde methodes kan toepassen bij mijn eigen opleiding |
+| informatie opdoen over wat de opleiding FDND en het vakgebied inhouden | ik een potentiële studie- of carrièreswitch kan maken |
+| kijken of deze opleiding goed aansluit op mijn huidige mbo-opleiding | ik kan zien of ik hier misschien wil doorstuderen |
+
+---
+
+## Oud-student FDND
+
+*Kernbehoeften: terugvinden van eigen werk*
+
+| Ik wil... | Zodat... |
+|---|---|
+| mijn oude projecten kunnen terugzien | ik deze kan meenemen als ik op zoek ga naar een nieuwe baan |
+
+---
+
+## Ouder van een student
+
+*Kernbehoeften: inzicht, trots, voortgang*
+
+| Ik wil... | Zodat... |
+|---|---|
+| inzien waar mijn zoon/dochter aan heeft meegewerkt | ik mij kan verdiepen in hun werkveld |
+| gemakkelijk het werk van mijn zoon/dochter kunnen zien | ik het aan andere familieleden kan laten zien |
+| de jaarlijkse voortgang van de studenten binnen FDND bekijken | ik kan zien of de studenten veel leren en progressie maken tijdens de studie |
+
+---
+
+## Ouder van een (potentiële) nieuwe student
+
+*Kernbehoeften: informatie voor de studiekeuze*
+
+| Ik wil... | Zodat... |
+|---|---|
+| zien wat er bij de opleiding wordt gedaan | ik mijn kind kan ondersteunen in het maken van een studiekeuze |
+
+---
+
+## (Potentiële) nieuwe student
+
+*Kernbehoeften: duidelijkheid, sfeer, laagdrempelig contact*
+
+| Ik wil... | Zodat... |
+|---|---|
+| contact kunnen opnemen met de opleiding | ik mijn vragen kan stellen voordat ik een keuze maak |
+| eerdere projecten kunnen inzien | ik een goed idee krijg van wat ik zal leren |
+| weten wat de toelatingseisen en de aanmeldprocedure zijn | ik weet of en hoe ik kan overstappen |
+| het adres van de opleiding weten | ik kan bekijken of de reistijd haalbaar is |
+| meningen van FDND-studenten zien | ik een idee krijg van de sfeer |
+| zien wat ik na de opleiding kan | ik weet of het aansluit op mijn doel |
+| het lesprogramma per module kunnen inzien | ik kan beoordelen of de inhoud bij mij aansluit |
+| het lesprogramma per module kunnen inzien | ik kan beoordelen of de werkwijze bij mij aansluit |
+
+---
+
+## Externe opdrachtgever
+
+*Kernbehoeften: vertrouwen, verwachtingsmanagement, laagdrempelig contact*
+
+| Ik wil... | Zodat... |
+|---|---|
+| de projecten kunnen inzien | ik weet of we samen kunnen werken |
+| weten volgens welke methode de teams werken | ik weet of dat aansluit bij mijn eigen werkwijze |
+| zien hoe de teams werken | ik daaruit de discipline van de teams kan afleiden |
+| weten hoe ik een opdracht kan aanmelden | ik weet waar ik aan toe ben |
+| links naar eventuele live sites | ik het eindresultaat kan zien |
+| een duidelijk formulier | ik eenvoudig mijn ideeën en gegevens kan invullen |
+| weten welke programma's de studenten gebruiken voor het maken van hun sites | ik zeker weet dat dit aansluit bij mijn kennis en waarden |
+| per project zien welke student welke rol had | ik gericht met de juiste student contact kan opnemen |
+| weten wie de opleidingsleiders zijn | ik weet hoe ik deze personen kan bereiken |
+| weten wat het doel is van de FDND Agency | ik weet of dit aansluit bij mijn idealen |
+| inzien met wie FDND heeft samengewerkt | ik kan zien of we misschien samen een opdracht kunnen aangaan |
+| zien wat voor skills studenten leren | ik kan zien of mijn opdracht door deze opleiding uitgevoerd kan worden |
+| per project zien in welk opleidingsjaar het team zit | ik het niveau van het werk kan inschatten |
+
+---
+
+## Docent binnen FDND
+
+*Kernbehoeften: overzicht, zichtbaarheid, toegankelijkheid*
+
+| Ik wil... | Zodat... |
+|---|---|
+| een mooie projectenwebsite van de opleiding hebben | ik potentiële studenten kan overtuigen om bij onze opleiding te studeren |
+| zien aan welke projecten mijn studenten werken of hebben gewerkt | ik hun proces kan bijhouden |
+| dat de website toegankelijk is | iedereen hem makkelijk kan bezoeken |
+| onze projecten gemakkelijk kunnen bekijken | ik kan terugzien wat we tot nu toe hebben gemaakt |
+
+---
+
+## Docent buiten FDND (binnen en buiten de HvA)
+
+*Kernbehoeften: studenten goed kunnen adviseren*
+
+| Ik wil... | Zodat... |
+|---|---|
+| mijn studenten goed kunnen informeren over de opleiding | ik ze kan helpen met het maken van een studiekeuze |
+
+---
+
+## Collega (onderwijsbureau)
+
+*Kernbehoeften: overzicht van de voortgang*
+
+| Ik wil... | Zodat... |
+|---|---|
+| zien waar de studenten binnen FDND aan werken | ik de voortgang binnen de opleiding kan zien en bijhouden |
+
+---
+
+## Hobbyist
+
+*Kernbehoeften: inspiratie, ontdekken*
+
+| Ik wil... | Zodat... |
+|---|---|
+| projecten ontdekken en inspiratie opdoen | ik een nieuw project kan starten |
+| projecten ontdekken | ik kan kijken of er projecten zijn die ik kan uitbreiden of verbeteren |
+
+---
+
+## Open-source contributor
+
+*Kernbehoeften: snel kunnen inschatten, duidelijke instap*
+
+| Ik wil... | Zodat... |
+|---|---|
+| een link naar de GitHub-repo en duidelijke uitleg bij elk teamproject | ik in één oogopslag kan bepalen of het bij mij past |
+| informatie over de opdrachtgever | ik snel kan inzien of onze normen en waarden overeenkomen |
+| bondige informatie over het project | ik kan bepalen of ik wil meewerken aan het project |
+| per project zien hoe ik kan bijdragen | ik weet waar ik kan beginnen en onder welke voorwaarden |
+| weten welke programmeertalen en frameworks per project zijn gebruikt | ik weet of ik kan bijdragen |
+
+---
+
+## Bezoeker
+
+*Kernbehoeften: gebruiksgemak, vindbaarheid, sfeer*
+
+| Ik wil... | Zodat... |
+|---|---|
+| de website op mijn telefoon net zo goed kunnen gebruiken als op een computer | ik niet afhankelijk ben van een bepaald apparaat |
+| projecten kunnen doorzoeken op trefwoord | ik snel vind waar ik naar op zoek ben |
+| zien of een project nog loopt of is afgerond | ik weet of het al een eindresultaat heeft of nog in ontwikkeling is |
+| vragen kunnen stellen aan een chat | ik snel antwoord krijg op mijn vragen |
+| een FAQ-sectie | ik snel antwoord vind op mijn vragen |
+| per project lezen wat het probleem, de aanpak en het resultaat was | ik de waarde van het project begrijp en niet alleen het eindproduct zie |
+| dat de etalage een eigen stijl heeft | ik een indruk krijg van de FDND-sfeer |
+| een duidelijke kop over waar de website over gaat | ik niet overweldigd word |
+| dat de website meeschaalt | hij makkelijk te bekijken is op verschillende schermformaten |
+| veel foto's | ik een sfeerimpressie krijg en niet alleen afhankelijk ben van tekst |
+| de FDND-website bekijken op mijn telefoon | ik de site ook in drukke ruimtes zoals het openbaar vervoer kan bekijken |
+| de social media van FDND makkelijk kunnen vinden | ik een sfeerimpressie krijg van de opleiding/agency |
+
+---
+
+## Bezoeker met een beperking
+
+*Kernbehoeften: toegankelijkheid*
+
+| Ik wil... | Zodat... |
+|---|---|
+| dat de website toegankelijk is (toetsenbordnavigatie, goed contrast, alt-teksten) | ik alle projecten kan bekijken (dit past ook bij het doel van de opleiding zelf) |
+| als slechtziende bezoeker het lettertype kunnen vergroten of kleuren aanpassen | ik alles beter kan zien en lezen |
+
+---
+
+## Vriend/vriendin van een student
+
+*Kernbehoeften: betrokkenheid*
+
+| Ik wil... | Zodat... |
+|---|---|
+| mezelf verdiepen in het werkveld van mijn vriend/vriendin | ik kan meepraten over hun werkzaamheden |
+
+---
+
+## Internationale bezoeker
+
+*Kernbehoeften: taal*
+
+| Ik wil... | Zodat... |
+|---|---|
+| dat de website een Engelse vertaling biedt | ik de tekst kan lezen |
+
+</details>
 <details>
 <summary>Interviews</summary>
 
